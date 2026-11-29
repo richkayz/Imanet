@@ -1,0 +1,113 @@
+import type { ReactNode } from "react";
+import { Link } from "@tanstack/react-router";
+import { ArrowRight, ArrowUpRight, ChevronRight, Image, MessageCircle } from "lucide-react";
+import { Button } from "@/components/ui/button";
+import { portfolioProjects, products, whatsapp } from "@/lib/site-data";
+
+export function PageIntro({
+  label,
+  title,
+  children,
+}: {
+  label: string;
+  title: string;
+  children: ReactNode;
+}) {
+  return (
+    <section className="page-intro">
+      <div className="container fade-in">
+        <div className="breadcrumb">
+          <Link to="/">Home</Link>
+          <ChevronRight />
+          <span>{label}</span>
+        </div>
+        <span className="eyebrow">{label}</span>
+        <h1>{title}</h1>
+        <p>{children}</p>
+      </div>
+    </section>
+  );
+}
+export function ContactBand() {
+  return (
+    <section className="contact-band">
+      <div className="container">
+        <div>
+          <span className="eyebrow">BIG IDEAS START WITH A CONVERSATION</span>
+          <h2>Let’s bring your brand to life.</h2>
+          <p>A simple question. A fresh idea. Your next great project.</p>
+        </div>
+        <Button asChild variant="whatsapp" size="lg">
+          <a href={whatsapp()} target="_blank" rel="noreferrer">
+            <MessageCircle />
+            Let’s talk on WhatsApp
+            <ArrowUpRight />
+          </a>
+        </Button>
+      </div>
+    </section>
+  );
+}
+export function ProductCard({
+  product,
+  detailed = false,
+}: {
+  product: (typeof products)[number];
+  detailed?: boolean;
+}) {
+  return (
+    <article className="product-card">
+      <div className="product-image">
+        <img src={product.image} alt={product.name} width={1024} height={1024} loading="lazy" />
+        <span className="product-category">{product.category}</span>
+      </div>
+      <div className="product-body">
+        <h3>{product.name}</h3>
+        <span className="product-detail">{product.detail}</span>
+        {detailed && <p>{product.description}</p>}
+        <div className="product-footer">
+          <Button asChild variant="link" className="enquiry-link h-auto p-0">
+            <Link to="/quote" search={{ product: product.name }}>
+              Enquire now
+              <ArrowRight />
+            </Link>
+          </Button>
+          <Button asChild variant="ghost" size="icon" className="whatsapp-icon">
+            <a
+              href={whatsapp(
+                `Hello TestName, I’m interested in ${product.name}. Please share a quotation in UGX.`,
+              )}
+              target="_blank"
+              rel="noreferrer"
+              aria-label={`Enquire about ${product.name} on WhatsApp`}
+              title="Enquire on WhatsApp"
+            >
+              <MessageCircle />
+            </a>
+          </Button>
+        </div>
+      </div>
+    </article>
+  );
+}
+export function PhotoPlaceholder() {
+  return (
+    <div className="photo-placeholder">
+      <Image />
+      <span>Project photograph coming soon</span>
+    </div>
+  );
+}
+export function ProjectPhoto({ project }: { project: (typeof portfolioProjects)[number] }) {
+  return (
+    <div className="project-photo">
+      <img
+        src={project.image}
+        alt={project.name}
+        width={project.width}
+        height={project.height}
+        loading="lazy"
+      />
+    </div>
+  );
+}

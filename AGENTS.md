@@ -28,3 +28,8 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+- Keep page modules under `src/components/site` and route files thin; shared navigation and tools belong in the root shell for consistent transitions across all pages.
+- Enquiries and the receptionist are frontend-only demonstrations with in-memory state; no submission, file upload or conversation may silently persist or call a service.
+- Catalogue imagery is illustrative and distinct from the portfolio; the portfolio renders explicit placeholders until original customer photographs are provided.
+- Define shared visual styles and colour roles in `src/styles.css` and use Button variants for controls to keep the mobile and desktop presentation consistent.

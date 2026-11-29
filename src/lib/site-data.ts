@@ -1,0 +1,249 @@
+import {
+  Printer,
+  ScanLine,
+  Palette,
+  Package,
+  ShoppingBag,
+  BookOpen,
+  Tags,
+  Flag,
+  Truck,
+  Gift,
+} from "lucide-react";
+import studio from "@/assets/brand-studio.jpg";
+import bags from "@/assets/paper-bags.jpg";
+import menus from "@/assets/restaurant-menu.jpg";
+import merchandise from "@/assets/brand-merchandise.jpg";
+import restaurantMenus from "@/assets/portfolio/restaurant-menus.asset.json";
+import tumbler from "@/assets/portfolio/branded-tumbler.asset.json";
+import vehicle from "@/assets/portfolio/vehicle-branding.asset.json";
+import printedMenu from "@/assets/portfolio/printed-menu.asset.json";
+import wedding from "@/assets/portfolio/wedding-display.asset.json";
+import garage from "@/assets/portfolio/garage-display.asset.json";
+import flag from "@/assets/portfolio/feather-flag.asset.json";
+import brochure from "@/assets/portfolio/product-brochure.asset.json";
+import signage from "@/assets/portfolio/finance-signage.asset.json";
+import retailBag from "@/assets/portfolio/retail-paper-bag.asset.json";
+
+export { studio };
+export const whatsapp = (
+  message = "Hello TestName, I would like to enquire about your printing services.",
+) => `https://wa.me/256700000000?text=${encodeURIComponent(message)}`;
+export const navigation = [
+  { label: "Home", to: "/" },
+  { label: "Services", to: "/services" },
+  { label: "Products", to: "/products" },
+  { label: "Portfolio", to: "/portfolio" },
+  { label: "About us", to: "/about" },
+  { label: "Contact", to: "/contact" },
+] as const;
+export const services = [
+  {
+    name: "Commercial Printing",
+    icon: Printer,
+    description: "Brochures, company profiles and stationery with a finish that means business.",
+  },
+  {
+    name: "Digital Printing",
+    icon: ScanLine,
+    description: "Vibrant, precise printing for short runs and everyday essentials.",
+  },
+  {
+    name: "Corporate Branding",
+    icon: Palette,
+    description: "A consistent identity, brought to life across every brand touchpoint.",
+  },
+  {
+    name: "Packaging",
+    icon: Package,
+    description: "Thoughtfully made boxes that make the unboxing part of your story.",
+  },
+  {
+    name: "Paper Bags",
+    icon: ShoppingBag,
+    description: "Beautiful, sturdy bags tailored to your retail and hospitality brand.",
+  },
+  {
+    name: "Restaurant Menus",
+    icon: BookOpen,
+    description: "Beautiful menus, designed to be held, read and remembered.",
+  },
+  {
+    name: "Labels & Stickers",
+    icon: Tags,
+    description: "Custom shapes, durable materials and colour that stands out.",
+  },
+  {
+    name: "Signage & Banners",
+    icon: Flag,
+    description: "Big ideas made visible, from shopfronts to event displays.",
+  },
+  {
+    name: "Vehicle Branding",
+    icon: Truck,
+    description: "Turn every journey into an opportunity to get your brand noticed.",
+  },
+  {
+    name: "Promotional Merchandise",
+    icon: Gift,
+    description: "Useful, memorable branded gifts for your team and customers.",
+  },
+];
+export const products = [
+  {
+    name: "Branded paper bags",
+    category: "Packaging",
+    image: bags,
+    description: "A memorable carry-home experience. Custom sizes, handles and finishes.",
+    detail: "Custom sizes · Matte & gloss",
+  },
+  {
+    name: "Business cards & stationery",
+    category: "Printing",
+    image: studio,
+    description: "Make every introduction count with beautifully finished brand essentials.",
+    detail: "Premium paper · Full colour",
+  },
+  {
+    name: "Restaurant menus",
+    category: "Printing",
+    image: menus,
+    description: "A beautiful first impression before the first bite. Made for your table.",
+    detail: "Bound & folded · Durable finishes",
+  },
+  {
+    name: "Corporate gift sets",
+    category: "Merchandise",
+    image: merchandise,
+    description: "Everyday objects, extraordinary brand recall. Curated for your people.",
+    detail: "Custom branding · Gift-ready",
+  },
+  {
+    name: "Custom packaging boxes",
+    category: "Packaging",
+    image: studio,
+    description: "Protect your product and elevate your presentation with custom boxes.",
+    detail: "Bespoke dimensions · Quality board",
+  },
+  {
+    name: "Branded notebooks & mugs",
+    category: "Merchandise",
+    image: merchandise,
+    description: "Practical gifts that keep your business part of the everyday.",
+    detail: "Personalised sets · Team essentials",
+  },
+];
+export const portfolioProjects = [
+  {
+    name: "Restaurant menu collection",
+    category: "Printing",
+    image: restaurantMenus.url,
+    description:
+      "A coordinated collection of restaurant menus, with bold typography and a distinctive black-and-gold finish.",
+    format: "Restaurant stationery",
+    width: 1200,
+    height: 896,
+  },
+  {
+    name: "Branded corporate tumbler",
+    category: "Merchandise",
+    image: tumbler.url,
+    description:
+      "Corporate identity applied to a reusable travel tumbler, combining everyday utility with brand visibility.",
+    format: "Promotional merchandise",
+    width: 1280,
+    height: 965,
+  },
+  {
+    name: "Commercial fleet branding",
+    category: "Branding",
+    image: vehicle.url,
+    description:
+      "Large-format vehicle graphics that transform a commercial truck into a moving brand touchpoint.",
+    format: "Vehicle graphics",
+    width: 1280,
+    height: 954,
+  },
+  {
+    name: "A beautifully presented menu",
+    category: "Printing",
+    image: printedMenu.url,
+    description:
+      "Printed menu pages with a clean layout, food photography and carefully considered presentation.",
+    format: "Menu printing",
+    width: 1200,
+    height: 896,
+  },
+  {
+    name: "Wedding venue roll-up display",
+    category: "Signage",
+    image: wedding.url,
+    description:
+      "A portable roll-up display for a wedding venue, combining event imagery and clear service information.",
+    format: "Roll-up display",
+    width: 643,
+    height: 1600,
+  },
+  {
+    name: "Automotive business display",
+    category: "Signage",
+    image: garage.url,
+    description:
+      "A roll-up display featuring automotive services, business information and an eye-catching visual hierarchy.",
+    format: "Roll-up display",
+    width: 643,
+    height: 1600,
+  },
+  {
+    name: "Outdoor feather flag",
+    category: "Signage",
+    image: flag.url,
+    description:
+      "A tall feather flag with a high-contrast identity designed to catch attention outdoors.",
+    format: "Outdoor display",
+    width: 720,
+    height: 1456,
+  },
+  {
+    name: "Product information brochure",
+    category: "Printing",
+    image: brochure.url,
+    description:
+      "A colourful printed brochure combining product information, photography and a structured page layout.",
+    format: "Brochure printing",
+    width: 1200,
+    height: 896,
+  },
+  {
+    name: "Dimensional business signage",
+    category: "Signage",
+    image: signage.url,
+    description:
+      "A branded business sign with dimensional elements for a clear and recognisable presence.",
+    format: "Business signage",
+    width: 1200,
+    height: 896,
+  },
+  {
+    name: "Branded retail paper bag",
+    category: "Packaging",
+    image: retailBag.url,
+    description:
+      "A branded paper shopping bag with cord handles and a clean, understated retail identity.",
+    format: "Paper bag branding",
+    width: 896,
+    height: 1200,
+  },
+];
+export function pageHead(title: string, description: string) {
+  return {
+    meta: [
+      { title: `${title} | TestName Kampala` },
+      { name: "description", content: description },
+      { property: "og:title", content: `${title} | TestName Kampala` },
+      { property: "og:description", content: description },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary_large_image" },
+    ],
+  };
+}
