@@ -1,23 +1,15 @@
 import { Link } from "@tanstack/react-router";
 import {
+  ArrowDown,
   ArrowRight,
   ArrowUpRight,
-  BadgeCheck,
-  Building2,
-  CalendarDays,
-  Check,
-  Gauge,
-  Headphones,
-  Lightbulb,
+  BookOpen,
+  Boxes,
+  Flag,
+  Gift,
   MessageCircle,
-  Megaphone,
-  Palette,
-  PenTool,
-  Sparkles,
-  Trophy,
-  Users,
-  UtensilsCrossed,
-  Hotel,
+  Printer,
+  Truck,
 } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import {
@@ -33,51 +25,62 @@ import wedding from "@/assets/portfolio/wedding-display.asset.json";
 import brochure from "@/assets/portfolio/product-brochure.asset.json";
 import retailBag from "@/assets/portfolio/retail-paper-bag.asset.json";
 import tumbler from "@/assets/portfolio/branded-tumbler.asset.json";
+import flag from "@/assets/portfolio/feather-flag.asset.json";
+import printedMenu from "@/assets/portfolio/printed-menu.asset.json";
 import { ContactBand, ProductCard } from "./shared";
 
 const stats = [
-  { icon: Headphones, value: "24/7", label: "WhatsApp support" },
-  { icon: Users, value: "500+", label: "Happy clients" },
-  { icon: Trophy, value: "10+", label: "Years in business" },
+  { value: "24/7", label: "WhatsApp support" },
+  { value: "500+", label: "Happy clients" },
+  { value: "10+", label: "Years in business" },
+];
+
+const ribbon = [
+  "Offset printing",
+  "Custom packaging",
+  "Restaurant menus",
+  "Signage & banners",
+  "Vehicle branding",
+  "Merchandise",
+];
+
+const shortcuts = [
+  { icon: Printer, label: "Printing" },
+  { icon: Boxes, label: "Packaging" },
+  { icon: BookOpen, label: "Menus" },
+  { icon: Flag, label: "Signage" },
+  { icon: Truck, label: "Vehicles" },
+  { icon: Gift, label: "Gifts" },
+];
+
+const services = [
+  { name: "Commercial Printing", text: "Brochures, company profiles and stationery with a finish that means business.", image: brochure.url },
+  { name: "Custom Packaging", text: "Bags, boxes and cups that make every hand-over part of your brand story.", image: retailBag.url },
+  { name: "Restaurant Menus", text: "Menus designed to be held, read and remembered, in durable finishes.", image: restaurantMenus.url },
+  { name: "Signage & Banners", text: "Roll-ups, flags and shopfront signs that get you noticed from afar.", image: wedding.url },
+  { name: "Vehicle Branding", text: "Large-format graphics that turn every journey into a moving advert.", image: vehicle.url },
+  { name: "Promotional Merchandise", text: "Tumblers, bottles and gifts that keep your brand in everyday use.", image: tumbler.url },
 ];
 
 const pillars = [
-  { icon: Gauge, title: "Speed", text: "Realistic, reliable turnaround times so your print arrives when you need it." },
-  { icon: BadgeCheck, title: "Quality", text: "Premium materials and careful finishing, at competitive and transparent prices." },
-  { icon: Trophy, title: "Expertise", text: "An experienced Kampala team that knows print, packaging and branding inside out." },
-  { icon: Lightbulb, title: "Innovative", text: "Modern equipment and fresh ideas for designs that help your brand stand out." },
-];
-
-const serviceTiles = [
-  { name: "Commercial Printing", image: brochure.url },
-  { name: "Custom Packaging", image: retailBag.url },
-  { name: "Restaurant Menus", image: restaurantMenus.url },
-  { name: "Signage & Banners", image: wedding.url },
-  { name: "Vehicle Branding", image: vehicle.url },
-  { name: "Promotional Merchandise", image: tumbler.url },
+  { title: "Speed", text: "Realistic, reliable turnaround so your print arrives when you need it." },
+  { title: "Quality", text: "Premium materials and careful finishing at transparent prices." },
+  { title: "Expertise", text: "A Kampala team that knows print, packaging and branding inside out." },
+  { title: "Innovation", text: "Modern equipment and fresh ideas that help your brand stand out." },
 ];
 
 const audiences = [
-  { icon: Hotel, title: "Hotels & Hospitality", text: "Room collateral, signage and guest amenities that feel premium." },
-  { icon: UtensilsCrossed, title: "Restaurants & Cafés", text: "Menus, cups, bags and boxes that carry your brand to every table." },
-  { icon: CalendarDays, title: "Events & Exhibitions", text: "Roll-ups, flags and displays that get you noticed on the day." },
-  { icon: Building2, title: "Corporate & Enterprises", text: "Stationery, profiles and gifts that keep your brand consistent." },
-];
-
-const strengths = [
-  "All printing jobs",
-  "Fast turnaround",
-  "Custom design support",
-  "Competitive pricing",
-  "High-quality finishing",
-  "Low minimum orders",
+  { title: "Hotels & Hospitality", text: "Room collateral, signage and guest amenities." },
+  { title: "Restaurants & Cafés", text: "Menus, cups, bags and boxes for every table." },
+  { title: "Events & Exhibitions", text: "Roll-ups, flags and displays for the big day." },
+  { title: "Corporate & Enterprises", text: "Stationery, profiles and gifts, consistently on-brand." },
 ];
 
 const branding = [
-  { icon: PenTool, title: "Logo Design Package", text: "A distinctive logo with variations ready for print and screen." },
-  { icon: Megaphone, title: "Social Media Design", text: "On-brand artwork for your posts, adverts and campaigns." },
-  { icon: Lightbulb, title: "Brand Consultancy", text: "Practical advice on how your brand should look and speak." },
-  { icon: Palette, title: "Brand Identity Package", text: "Colours, type and stationery brought together as one system." },
+  { title: "Logo Design", text: "A distinctive mark with variations ready for print and screen." },
+  { title: "Brand Identity", text: "Colours, type and stationery brought together as one system." },
+  { title: "Social Media Design", text: "On-brand artwork for posts, adverts and campaigns." },
+  { title: "Brand Consultancy", text: "Practical advice on how your brand should look and speak." },
 ];
 
 const faqs = [
@@ -88,81 +91,193 @@ const faqs = [
   { q: "How do I get a quote?", a: "Send us a message on WhatsApp or fill in the quote form with your product, quantity and deadline." },
 ];
 
-function SectionHead({ eyebrow, title, text, center = true }: { eyebrow: string; title: string; text?: string; center?: boolean }) {
-  return (
-    <div className={center ? "home-head home-head-center" : "home-head"}>
-      <span className="eyebrow">{eyebrow}</span>
-      <h2 className="section-title">{title}</h2>
-      {text ? <p>{text}</p> : null}
-    </div>
-  );
-}
+const showcase = [
+  { name: "Fleet branding", image: vehicle.url, className: "mosaic-wide" },
+  { name: "Wedding roll-up", image: wedding.url, className: "mosaic-tall" },
+  { name: "Restaurant menus", image: printedMenu.url, className: "" },
+  { name: "Feather flag", image: flag.url, className: "mosaic-tall" },
+  { name: "Finance signage", image: studio, className: "" },
+];
 
 export function HomePage() {
   return (
     <>
-      <section className="hero">
-        <div className="container hero-grid">
-          <div className="hero-content fade-in">
-            <div className="hero-kicker">Offset &amp; digital printing in Kampala</div>
+      <section className="ed-hero">
+        <div className="container ed-hero-grid">
+          <div className="ed-hero-copy fade-in">
+            <span className="ed-kicker">
+              <span className="ed-dot" /> Kampala print &amp; branding studio
+            </span>
             <h1>
-              Printing &amp; Packaging That Strengthens <span>Your Brand</span>
+              Print that
+              <br />
+              makes brands
+              <br />
+              <em>unforgettable.</em>
             </h1>
-            <p className="hero-description">
-              TestName is Kampala’s printing and packaging partner, delivering offset printing,
-              digital printing, custom packaging and corporate branding to businesses across Uganda.
+            <p>
+              Offset and digital printing, custom packaging, signage and corporate branding for
+              businesses across Uganda — finished with care, delivered on time.
             </p>
-            <div className="hero-actions">
-              <Button asChild variant="hero" size="lg">
-                <Link to="/products">
-                  Explore more
+            <div className="ed-hero-actions">
+              <Link to="/quote" className="quote-cta">
+                <span>Request a quotation</span>
+                <span className="quote-cta-icon">
                   <ArrowUpRight />
-                </Link>
-              </Button>
-              <Button asChild variant="whatsapp" size="lg">
+                </span>
+              </Link>
+              <Button asChild variant="light" size="lg">
                 <a href={whatsapp()} target="_blank" rel="noreferrer">
                   <MessageCircle />
-                  WhatsApp now
+                  WhatsApp us
                 </a>
               </Button>
             </div>
-            <p className="hero-proof">Free quotation • Design support • Delivery in Kampala</p>
-            <div className="hero-stats">
+            <dl className="ed-stats">
               {stats.map((s) => (
                 <div key={s.label}>
-                  <s.icon />
-                  <strong>{s.value}</strong>
-                  <small>{s.label}</small>
+                  <dt>{s.value}</dt>
+                  <dd>{s.label}</dd>
                 </div>
               ))}
+            </dl>
+          </div>
+          <div className="ed-hero-visual" aria-hidden="false">
+            <figure className="ed-frame ed-frame-main">
+              <img
+                src={heroPhoto}
+                alt="Branded paper bag, coffee cups, box and business cards in matching blue and violet"
+                width={1024}
+                height={1024}
+                fetchPriority="high"
+              />
+            </figure>
+            <figure className="ed-frame ed-frame-a">
+              <img src={bambooPhoto} alt="Explore Uganda bamboo bottles" width={600} height={600} />
+            </figure>
+            <figure className="ed-frame ed-frame-b">
+              <img src={restaurantMenus.url} alt="Black and gold restaurant menus" width={600} height={450} />
+            </figure>
+            <div className="ed-badge">
+              <strong>Free</strong>
+              <span>quotation &amp; design support</span>
             </div>
+            <span className="ed-crop ed-crop-tl" />
+            <span className="ed-crop ed-crop-br" />
           </div>
-          <div className="hero-visual">
-            <img
-              src={heroPhoto}
-              alt="Branded paper bag, coffee cups, box and business cards in matching blue and violet"
-              width={1024}
-              height={1024}
-              fetchPriority="high"
-            />
+        </div>
+        <a href="#services" className="ed-scroll" aria-label="Scroll to services">
+          <ArrowDown />
+        </a>
+      </section>
+
+      <div className="ed-ribbon" aria-hidden="true">
+        <div className="ed-ribbon-track">
+          {ribbon.map((r) => (
+            <span key={r}>
+              {r}
+              <i>✦</i>
+            </span>
+          ))}
+        </div>
+      </div>
+
+      <section className="app-shortcuts container" aria-label="Service shortcuts">
+        {shortcuts.map((s) => (
+          <Link key={s.label} to="/services" className="app-shortcut">
+            <span>
+              <s.icon />
+            </span>
+            {s.label}
+          </Link>
+        ))}
+      </section>
+
+      <section id="services" className="ed-section">
+        <div className="container">
+          <div className="ed-head">
+            <span className="eyebrow">01 — What we do</span>
+            <h2>
+              Everything your brand needs,
+              <em> printed under one roof.</em>
+            </h2>
           </div>
+          <ol className="numbered-services">
+            {services.map((s, i) => (
+              <li key={s.name}>
+                <Link to="/services" className="numbered-row">
+                  <span className="num">{String(i + 1).padStart(2, "0")}</span>
+                  <span className="numbered-title">{s.name}</span>
+                  <span className="numbered-text">{s.text}</span>
+                  <img src={s.image} alt="" loading="lazy" />
+                  <ArrowUpRight className="numbered-arrow" />
+                </Link>
+              </li>
+            ))}
+          </ol>
         </div>
       </section>
 
-      <section className="section">
-        <div className="container about-block">
-          <img className="about-image" src={bambooPhoto} alt="Personalised Explore Uganda bamboo bottles printed by TestName" width={1024} height={1024} loading="lazy" />
-          <div className="about-copy">
-            <span className="eyebrow">YOUR TRUSTED PRINTING PRESS</span>
-            <h2>A leading printing &amp; packaging partner in Kampala.</h2>
-            <p>
-              From business cards and brochures to custom boxes, paper bags and signage, we handle
-              every job in-house with care, so your brand looks consistent everywhere it appears.
-            </p>
-            <div className="about-points">
-              <span><Check />Free quotation</span>
-              <span><Check />Design support</span>
-              <span><Check />Quality guaranteed</span>
+      <section className="bleed">
+        <img src={vehicle.url} alt="A commercial truck branded by TestName" loading="lazy" />
+        <div className="bleed-copy container">
+          <span className="eyebrow">Vehicle branding</span>
+          <h2>
+            Your brand,
+            <br />
+            <em>on the move.</em>
+          </h2>
+          <Button asChild variant="light">
+            <Link to="/portfolio">
+              See the work
+              <ArrowUpRight />
+            </Link>
+          </Button>
+        </div>
+      </section>
+
+      <section className="ed-section ed-paper">
+        <div className="container">
+          <div className="rail-head">
+            <div className="ed-head">
+              <span className="eyebrow">02 — Popular products</span>
+              <h2>
+                Made to make <em>an impression.</em>
+              </h2>
+            </div>
+            <Link to="/products" className="text-link">
+              View all products
+              <ArrowRight />
+            </Link>
+          </div>
+        </div>
+        <div className="product-rail">
+          {products.map((product) => (
+            <ProductCard key={product.name} product={product} />
+          ))}
+        </div>
+      </section>
+
+      <section className="ed-section">
+        <div className="container split-editorial">
+          <div className="overlap-stack">
+            <img className="overlap-back" src={bambooPhoto} alt="Personalised bamboo bottles printed by TestName" loading="lazy" />
+            <img className="overlap-front" src={tumbler.url} alt="A blue branded insulated tumbler" loading="lazy" />
+            <span className="overlap-tag">Real work · Kampala</span>
+          </div>
+          <div>
+            <span className="eyebrow">03 — The TestName difference</span>
+            <h2 className="ed-title">
+              Why businesses <em>choose us.</em>
+            </h2>
+            <div className="pillar-list">
+              {pillars.map((p, i) => (
+                <div key={p.title}>
+                  <span>{String(i + 1).padStart(2, "0")}</span>
+                  <h3>{p.title}</h3>
+                  <p>{p.text}</p>
+                </div>
+              ))}
             </div>
             <Button asChild variant="outline">
               <Link to="/about">
@@ -174,99 +289,60 @@ export function HomePage() {
         </div>
       </section>
 
-      <section className="section section-soft">
+      <section className="ed-section ed-navy">
         <div className="container">
-          <SectionHead eyebrow="THE TESTNAME DIFFERENCE" title="Why choose TestName for printing?" />
-          <div className="pillar-grid">
-            {pillars.map((p) => (
-              <div key={p.title} className="pillar">
-                <span className="soft-icon"><p.icon /></span>
-                <h3>{p.title}</h3>
-                <p>{p.text}</p>
-              </div>
-            ))}
+          <div className="rail-head">
+            <div className="ed-head">
+              <span className="eyebrow">04 — Selected work</span>
+              <h2>
+                The print is <em>the proof.</em>
+              </h2>
+            </div>
+            <Link to="/portfolio" className="text-link">
+              Full portfolio
+              <ArrowRight />
+            </Link>
           </div>
-        </div>
-      </section>
-
-      <section className="section">
-        <div className="container">
-          <SectionHead eyebrow="WHAT WE DO" title="Our services" text="Everything your brand needs, printed and finished under one roof." />
-          <div className="service-tiles">
-            {serviceTiles.map((s) => (
-              <Link to="/services" key={s.name} className="service-tile">
+          <div className="mosaic">
+            {showcase.map((s) => (
+              <Link key={s.name} to="/portfolio" className={`mosaic-item ${s.className}`}>
                 <img src={s.image} alt={s.name} loading="lazy" />
-                <span>
-                  {s.name}
-                  <ArrowUpRight />
-                </span>
+                <span>{s.name}</span>
               </Link>
             ))}
           </div>
         </div>
       </section>
 
-      <section className="section section-soft">
+      <section className="ed-section">
         <div className="container">
-          <SectionHead eyebrow="INDUSTRIES" title="Who we serve" />
-          <div className="pillar-grid">
+          <span className="eyebrow">05 — Who we serve</span>
+          <ul className="type-list">
             {audiences.map((a) => (
-              <div key={a.title} className="pillar">
-                <span className="soft-icon"><a.icon /></span>
+              <li key={a.title}>
                 <h3>{a.title}</h3>
                 <p>{a.text}</p>
-              </div>
+              </li>
             ))}
-          </div>
+          </ul>
         </div>
       </section>
 
-      <section className="section">
-        <div className="container">
-          <div className="section-header">
-            <div>
-              <span className="eyebrow">FEATURED PRODUCTS</span>
-              <h2>Popular with our clients</h2>
-            </div>
-            <Link to="/products" className="text-link">
-              View all products
-              <ArrowRight />
-            </Link>
-          </div>
-          <div className="products-grid">
-            {products.slice(0, 4).map((product) => (
-              <ProductCard key={product.name} product={product} />
-            ))}
-          </div>
-        </div>
-      </section>
-
-      <section className="section section-soft">
-        <div className="container about-block">
-          <div className="about-copy">
-            <span className="eyebrow">ABOUT US</span>
-            <h2>Print done properly, from first proof to final finish.</h2>
-            <p>
-              We combine thoughtful design, quality materials and attention to detail to help
-              Ugandan businesses stand out.
+      <section className="ed-section ed-paper">
+        <div className="container branding-split">
+          <div>
+            <span className="eyebrow">06 — Branding</span>
+            <h2 className="ed-title">
+              Boost your brand with <em>thoughtful design.</em>
+            </h2>
+            <p className="ed-lead">
+              Before anything is printed, it has to look right. Our designers shape identities that
+              work on paper, packaging and screen.
             </p>
-            <ul className="strength-list">
-              {strengths.map((s) => (
-                <li key={s}><Check />{s}</li>
-              ))}
-            </ul>
           </div>
-          <img className="about-image" src={studio} alt="Dimensional business signage made by TestName" width={1536} height={1024} loading="lazy" />
-        </div>
-      </section>
-
-      <section className="section">
-        <div className="container">
-          <SectionHead eyebrow="BRANDING" title="Boost your brand with our branding services" />
-          <div className="pillar-grid">
+          <div className="branding-grid">
             {branding.map((b) => (
-              <div key={b.title} className="pillar">
-                <span className="soft-icon"><b.icon /></span>
+              <div key={b.title}>
                 <h3>{b.title}</h3>
                 <p>{b.text}</p>
               </div>
@@ -275,9 +351,15 @@ export function HomePage() {
         </div>
       </section>
 
-      <section className="section section-soft">
-        <div className="container faq-wrap">
-          <SectionHead eyebrow="FAQ" title="Frequently asked questions" />
+      <section className="ed-section">
+        <div className="container faq-split">
+          <div>
+            <span className="eyebrow">07 — FAQ</span>
+            <h2 className="ed-title">
+              Good <em>questions.</em>
+            </h2>
+            <p className="ed-lead">Still curious? Message us on WhatsApp any time.</p>
+          </div>
           <Accordion type="single" collapsible className="faq-list">
             {faqs.map((f) => (
               <AccordionItem key={f.q} value={f.q}>
@@ -286,7 +368,6 @@ export function HomePage() {
               </AccordionItem>
             ))}
           </Accordion>
-          <p className="faq-note"><Sparkles /> Still have questions? Message us on WhatsApp.</p>
         </div>
       </section>
       <ContactBand />

@@ -34,11 +34,11 @@ export function PortfolioPage() {
           <div className="portfolio-grid">
             {portfolioProjects
               .filter((project) => category === "All projects" || project.category === category)
-              .map((project) => (
+              .map((project, index) => (
                 <Button
                   key={project.name}
                   variant="ghost"
-                  className="portfolio-item"
+                  className={`portfolio-item ${project.height > project.width ? "is-tall" : index % 3 === 0 ? "is-wide" : ""}`}
                   onClick={() => setSelected(project)}
                   aria-label={`Preview ${project.name}`}
                 >
