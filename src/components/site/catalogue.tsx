@@ -63,7 +63,7 @@ export function ProductsPage() {
             </div>
           )}
           <p className="form-demo-note mt-7">
-            Illustrative product imagery. Every project is quoted individually in UGX.
+            Photos from our own work. Every project is quoted individually in UGX.
           </p>
         </div>
       </section>

@@ -10,10 +10,7 @@ import {
   Truck,
   Gift,
 } from "lucide-react";
-import studio from "@/assets/brand-studio.jpg";
-import bags from "@/assets/paper-bags.jpg";
-import menus from "@/assets/restaurant-menu.jpg";
-import merchandise from "@/assets/brand-merchandise.jpg";
+import bamboo from "@/assets/portfolio/bamboo-bottles.asset.json";
 import restaurantMenus from "@/assets/portfolio/restaurant-menus.asset.json";
 import tumbler from "@/assets/portfolio/branded-tumbler.asset.json";
 import vehicle from "@/assets/portfolio/vehicle-branding.asset.json";
@@ -25,7 +22,8 @@ import brochure from "@/assets/portfolio/product-brochure.asset.json";
 import signage from "@/assets/portfolio/finance-signage.asset.json";
 import retailBag from "@/assets/portfolio/retail-paper-bag.asset.json";
 
-export { studio };
+export const studio = signage.url;
+export const heroPhoto = bamboo.url;
 export const whatsapp = (
   message = "Hello TestName, I would like to enquire about your printing services.",
 ) => `https://wa.me/256700000000?text=${encodeURIComponent(message)}`;
@@ -93,42 +91,42 @@ export const products = [
   {
     name: "Branded paper bags",
     category: "Packaging",
-    image: bags,
+    image: retailBag.url,
     description: "A memorable carry-home experience. Custom sizes, handles and finishes.",
     detail: "Custom sizes · Matte & gloss",
   },
   {
     name: "Business cards & stationery",
     category: "Printing",
-    image: studio,
+    image: brochure.url,
     description: "Make every introduction count with beautifully finished brand essentials.",
     detail: "Premium paper · Full colour",
   },
   {
     name: "Restaurant menus",
     category: "Printing",
-    image: menus,
+    image: restaurantMenus.url,
     description: "A beautiful first impression before the first bite. Made for your table.",
     detail: "Bound & folded · Durable finishes",
   },
   {
     name: "Corporate gift sets",
     category: "Merchandise",
-    image: merchandise,
+    image: bamboo.url,
     description: "Everyday objects, extraordinary brand recall. Curated for your people.",
     detail: "Custom branding · Gift-ready",
   },
   {
     name: "Custom packaging boxes",
     category: "Packaging",
-    image: studio,
+    image: retailBag.url,
     description: "Protect your product and elevate your presentation with custom boxes.",
     detail: "Bespoke dimensions · Quality board",
   },
   {
     name: "Branded notebooks & mugs",
     category: "Merchandise",
-    image: merchandise,
+    image: tumbler.url,
     description: "Practical gifts that keep your business part of the everyday.",
     detail: "Personalised sets · Team essentials",
   },

@@ -53,7 +53,7 @@ export function AboutPage() {
           <img
             className="about-image"
             src={studio}
-            alt="Illustrative premium paper, packaging and brand stationery"
+            alt="Dimensional business signage made by TestName"
             width={1536}
             height={1024}
             loading="lazy"

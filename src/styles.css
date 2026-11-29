@@ -1832,7 +1832,12 @@ img {
   width: 100%;
   max-width: 580px;
   margin-inline: auto;
-  filter: drop-shadow(0 30px 40px color-mix(in oklab, var(--primary) 25%, transparent));
+  max-width: 440px;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  background: var(--background);
+  border-radius: 28px;
+  box-shadow: var(--shadow-brand), 0 30px 60px -20px color-mix(in oklab, var(--primary) 30%, transparent);
   animation: hero-float 6s ease-in-out infinite;
 }
 .hero-orb {

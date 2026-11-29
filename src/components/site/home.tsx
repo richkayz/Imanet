@@ -12,8 +12,7 @@ import {
   Truck,
 } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import heroPackaging from "@/assets/hero-packaging.png";
-import { products, portfolioProjects, services, studio, whatsapp } from "@/lib/site-data";
+import { products, portfolioProjects, services, studio, heroPhoto, whatsapp } from "@/lib/site-data";
 import { ContactBand, ProjectPhoto, ProductCard } from "./shared";
 
 export function HomePage() {
@@ -60,8 +59,8 @@ export function HomePage() {
           </div>
           <div className="hero-visual">
             <img
-              src={heroPackaging}
-              alt="Illustrative branded paper bag, cups, takeaway box and business cards"
+              src={heroPhoto}
+              alt="Personalised Explore Uganda bamboo bottles printed by TestName"
               width={1024}
               height={1024}
               fetchPriority="high"
@@ -168,7 +167,7 @@ export function HomePage() {
           <img
             className="about-image"
             src={studio}
-            alt="Illustrative collection of premium printing and packaging finishes"
+            alt="Dimensional business signage made by TestName"
             width={1536}
             height={1024}
             loading="lazy"
