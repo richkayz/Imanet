@@ -4,8 +4,8 @@
 @custom-variant dark (&:is(.dark *));
 
 @theme inline {
-  --font-sans: "DM Sans", sans-serif;
-  --font-display: "Manrope", sans-serif;
+  --font-sans: "Poppins", sans-serif;
+  --font-display: "Poppins", sans-serif;
   --radius-sm: 4px;
   --radius-md: 6px;
   --radius-lg: 8px;
@@ -36,16 +36,16 @@
 }
 :root {
   --background: oklch(1 0 0);
-  --foreground: oklch(0.235 0.038 260);
+  --foreground: oklch(0.18 0.02 280);
   --card: oklch(1 0 0);
-  --primary: oklch(0.535 0.225 262);
+  --primary: oklch(0.52 0.27 293);
   --inverse: oklch(1 0 0);
-  --navy: oklch(0.205 0.043 259);
-  --secondary: oklch(0.972 0.004 255);
+  --navy: oklch(0.25 0.1 285);
+  --secondary: oklch(0.975 0.008 285);
   --muted-foreground: oklch(0.52 0.025 258);
-  --accent: oklch(0.955 0.024 259);
+  --accent: oklch(0.95 0.03 290);
   --destructive: oklch(0.58 0.22 25);
-  --border: oklch(0.919 0.009 255);
+  --border: oklch(0.92 0.015 285);
   --whatsapp: oklch(0.54 0.143 153);
   --hero-shade: linear-gradient(
     90deg,
@@ -56,6 +56,10 @@
   --shadow-card: 0 6px 26px oklch(0.2 0.03 258 / 0.04);
   --shadow-float: 0 8px 35px oklch(0.2 0.03 258 / 0.16);
   --radius: 0.5rem;
+  --brand-blue: oklch(0.62 0.2 250);
+  --gradient-brand: linear-gradient(90deg, var(--primary), var(--brand-blue));
+  --gradient-soft: linear-gradient(135deg, oklch(0.97 0.015 290), oklch(0.97 0.02 245));
+  --shadow-brand: 0 10px 28px -10px color-mix(in oklab, var(--primary) 55%, transparent);
 }
 * {
   border-color: var(--border);
@@ -1724,4 +1728,231 @@ img {
   .hero {
     min-height: 520px;
   }
+}
+
+/* Reference-inspired look: light lavender canvas, violet-to-blue gradient accents, bold Poppins */
+.text-gradient {
+  background: var(--gradient-brand);
+  background-clip: text;
+  color: transparent;
+}
+.top-strip {
+  background: var(--gradient-brand);
+  font-weight: 600;
+}
+.top-strip span {
+  opacity: 1;
+}
+.site-header {
+  background: var(--secondary);
+  border-bottom: none;
+}
+.nav-link {
+  font-size: 14px;
+  font-weight: 600;
+}
+.nav-link[data-active="true"]::after {
+  display: none;
+}
+.brand-mark {
+  background: var(--gradient-brand);
+  color: var(--inverse);
+  border-radius: 12px;
+  padding: 6px;
+}
+.brand-mark svg {
+  width: 26px;
+  height: 26px;
+}
+.hero {
+  min-height: 640px;
+  background: var(--secondary);
+  color: var(--foreground);
+}
+.hero::after {
+  content: "";
+  position: absolute;
+  inset: 0 -10% 10% 55%;
+  background: var(--gradient-soft);
+  border-radius: 50%;
+  z-index: 0;
+}
+.hero-grid {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: 1.05fr 1fr;
+  align-items: center;
+  gap: 40px;
+}
+.hero-content {
+  padding-block: 70px;
+}
+.hero-kicker {
+  color: var(--primary);
+  font-size: 13px;
+  letter-spacing: 0.5px;
+  opacity: 1;
+}
+.hero-kicker::before {
+  background: var(--gradient-brand);
+}
+.hero h1 {
+  font-size: 58px;
+  font-weight: 800;
+  line-height: 1.12;
+  margin: 18px 0 24px;
+}
+.hero h1 span {
+  background: var(--gradient-brand);
+  background-clip: text;
+  color: transparent;
+}
+.hero-description {
+  font-size: 16px;
+  line-height: 1.7;
+  max-width: 480px;
+  opacity: 1;
+  color: var(--muted-foreground);
+}
+.hero-actions {
+  margin-top: 34px;
+}
+.hero-actions a {
+  min-height: 52px;
+  font-size: 14px;
+}
+.hero-proof {
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--muted-foreground);
+  opacity: 1;
+}
+.hero-visual img {
+  width: 100%;
+  max-width: 580px;
+  margin-inline: auto;
+  filter: drop-shadow(0 30px 40px color-mix(in oklab, var(--primary) 25%, transparent));
+  animation: hero-float 6s ease-in-out infinite;
+}
+.hero-orb {
+  position: absolute;
+  border-radius: 50%;
+  background: var(--gradient-brand);
+  z-index: 1;
+}
+.hero-orb-a { width: 18px; height: 18px; top: 9%; left: 46%; }
+.hero-orb-b { width: 30px; height: 30px; bottom: 16%; left: 44%; }
+.hero-orb-c { width: 14px; height: 14px; top: 30%; right: 8%; }
+@keyframes hero-float {
+  50% { transform: translateY(-14px); }
+}
+.trust-bar {
+  border: none;
+  background: var(--secondary);
+  padding-bottom: 40px;
+}
+.trust-inner {
+  background: var(--gradient-brand);
+  border-radius: 24px;
+  padding: 26px 30px;
+  color: var(--inverse);
+  box-shadow: var(--shadow-brand);
+}
+.trust-item {
+  border-right-color: color-mix(in oklab, var(--inverse) 25%, transparent);
+}
+.trust-icon {
+  display: grid;
+  place-items: center;
+  width: 46px;
+  height: 46px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  background: color-mix(in oklab, var(--inverse) 18%, transparent);
+}
+.trust-item svg {
+  color: var(--inverse);
+  width: 22px;
+  height: 22px;
+}
+.trust-item strong {
+  font-size: 16px;
+  font-weight: 700;
+}
+.trust-item p {
+  color: var(--inverse);
+  opacity: 0.85;
+  font-size: 12px;
+}
+.section-header h2,
+.section-title {
+  font-size: 38px;
+  font-weight: 800;
+}
+.eyebrow {
+  font-size: 12px;
+}
+.shortcut,
+.product-card,
+.testimonial {
+  border-radius: 20px;
+  background: var(--background);
+}
+.shortcut:hover,
+.product-card:hover {
+  box-shadow: var(--shadow-brand);
+}
+.shortcut-icon {
+  background: var(--gradient-brand);
+  color: var(--inverse);
+  border-radius: 50%;
+}
+.shortcut strong {
+  font-size: 14px;
+}
+.value-grid > div {
+  background: var(--background);
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  padding: 32px 28px;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+.value-grid > div:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-brand);
+}
+.value-grid svg {
+  box-sizing: content-box;
+  padding: 14px;
+  border-radius: 50%;
+  background: var(--gradient-brand);
+  color: var(--inverse);
+}
+.contact-band {
+  background: var(--gradient-brand);
+}
+.page-intro {
+  background: var(--gradient-soft);
+}
+@media (max-width: 1150px) {
+  .hero h1 { font-size: 46px; }
+}
+@media (max-width: 800px) {
+  .hero { min-height: 0; }
+  .hero::after { inset: 45% -30% -10% 10%; }
+  .hero-grid { grid-template-columns: 1fr; gap: 0; }
+  .hero-content { padding-block: 40px 10px; }
+  .hero-visual img { max-width: 360px; }
+  .trust-inner { border-radius: 20px; gap: 18px; }
+  .trust-item { border-right: none; justify-content: start; }
+  .section-header h2, .section-title { font-size: 28px; }
+}
+@media (max-width: 520px) {
+  .hero h1 { font-size: 34px; }
+  .hero-description { font-size: 14px; }
+  .hero-orb { display: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .hero-visual img { animation: none; }
 }

@@ -4,17 +4,16 @@ import {
   ArrowUpRight,
   BadgeCheck,
   Check,
-  CheckCircle2,
   Clock3,
   Handshake,
   MessageCircle,
   ShieldCheck,
-  Sparkles,
   Star,
   Truck,
 } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import { products, portfolioProjects, services, studio } from "@/lib/site-data";
+import heroPackaging from "@/assets/hero-packaging.png";
+import { products, portfolioProjects, services, studio, whatsapp } from "@/lib/site-data";
 import { ContactBand, ProjectPhoto, ProductCard } from "./shared";
 
 export function HomePage() {
@@ -29,72 +28,59 @@ export function HomePage() {
   return (
     <>
       <section className="hero">
-        <img
-          className="hero-image"
-          src={studio}
-          alt="Premium printed stationery, packaging and a branded paper bag"
-          width={1536}
-          height={1024}
-          fetchPriority="high"
-        />
-        <div className="container hero-content fade-in">
-          <div className="hero-kicker">YOUR BRAND. BEAUTIFULLY BROUGHT TO LIFE.</div>
-          <h1>
-            Premium printing.
-            <br />
-            Exceptional branding.
-            <br />
-            <span>Made for your business.</span>
-          </h1>
-          <p className="hero-description">
-            From the first business card to the complete brand experience. We turn your ideas into
-            print that makes an impression.
-          </p>
-          <div className="hero-actions">
-            <Button asChild variant="hero" size="lg">
-              <Link to="/services">
-                Explore services
-                <ArrowUpRight />
-              </Link>
-            </Button>
-            <Button asChild variant="light" size="lg">
-              <Link to="/quote">
-                Request a quote
-                <ArrowRight />
-              </Link>
-            </Button>
+        <span className="hero-orb hero-orb-a" aria-hidden="true" />
+        <span className="hero-orb hero-orb-b" aria-hidden="true" />
+        <span className="hero-orb hero-orb-c" aria-hidden="true" />
+        <div className="container hero-grid">
+          <div className="hero-content fade-in">
+            <div className="hero-kicker">Your printing partner in Kampala</div>
+            <h1>
+              Premium Printing &amp; Branding That Strengthens <span>Your Brand</span>
+            </h1>
+            <p className="hero-description">
+              From the first business card to the complete brand experience, TestName delivers
+              offset and digital printing, custom packaging and corporate branding to businesses
+              across Uganda.
+            </p>
+            <div className="hero-actions">
+              <Button asChild variant="hero" size="lg">
+                <Link to="/products">
+                  Explore more
+                  <ArrowUpRight />
+                </Link>
+              </Button>
+              <Button asChild variant="whatsapp" size="lg">
+                <a href={whatsapp()} target="_blank" rel="noreferrer">
+                  <MessageCircle />
+                  WhatsApp now
+                </a>
+              </Button>
+            </div>
+            <p className="hero-proof">Free quotation • Fast turnaround • Quality guaranteed</p>
           </div>
-          <div className="hero-proof">
-            <span>
-              <CheckCircle2 />
-              Quality without compromise
-            </span>
-            <span>
-              <CheckCircle2 />
-              Crafted in Kampala
-            </span>
+          <div className="hero-visual">
+            <img
+              src={heroPackaging}
+              alt="Illustrative branded paper bag, cups, takeaway box and business cards"
+              width={1024}
+              height={1024}
+              fetchPriority="high"
+            />
           </div>
         </div>
-        <span className="hero-label">Small details. Lasting impressions.</span>
       </section>
       <div className="trust-bar">
         <div className="container trust-inner">
           {[
-            { icon: BadgeCheck, title: "Premium quality", text: "In every detail, every time" },
-            {
-              icon: Sparkles,
-              title: "Made for your brand",
-              text: "Custom solutions, not templates",
-            },
-            { icon: Truck, title: "Reliable delivery", text: "Your deadlines matter to us" },
-            {
-              icon: Handshake,
-              title: "A partner, not just a printer",
-              text: "Here from idea to finish",
-            },
+            { icon: Clock3, title: "Fast", text: "Turnaround you can plan around" },
+            { icon: BadgeCheck, title: "Premium", text: "Quality in every detail" },
+            { icon: Truck, title: "Reliable", text: "Delivery across Kampala" },
+            { icon: Handshake, title: "Personal", text: "A partner from idea to finish" },
           ].map((item) => (
             <div className="trust-item" key={item.title}>
-              <item.icon />
+              <span className="trust-icon">
+                <item.icon />
+              </span>
               <div>
                 <strong>{item.title}</strong>
                 <p>{item.text}</p>
@@ -223,7 +209,9 @@ export function HomePage() {
       <section className="section">
         <div className="container">
           <span className="eyebrow">THE TESTNAME DIFFERENCE</span>
-          <h2 className="section-title">Good work. Great relationships.</h2>
+          <h2 className="section-title">
+            Why choose <span className="text-gradient">TestName</span>?
+          </h2>
           <div className="value-grid">
             {[
               {
