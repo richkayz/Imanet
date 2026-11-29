@@ -106,18 +106,19 @@ export function HomePage() {
         <div className="container ed-hero-grid">
           <div className="ed-hero-copy fade-in">
             <span className="ed-kicker">
-              <span className="ed-dot" /> Kampala print &amp; branding studio
+              <span className="ed-dot" /> Kampala · Print · Packaging · Branding
             </span>
             <h1>
-              Print that
+              We make
               <br />
-              makes brands
+              your brand
               <br />
-              <em>unforgettable.</em>
+              <em>impossible to ignore.</em>
             </h1>
             <p>
-              Offset and digital printing, custom packaging, signage and corporate branding for
-              businesses across Uganda — finished with care, delivered on time.
+              A Kampala studio for commercial printing, packaging and corporate branding. Design,
+              press, finishing and installation handled under one roof, from a single business card
+              to a full fleet of branded trucks.
             </p>
             <div className="ed-hero-actions">
               <Link to="/quote" className="quote-cta">

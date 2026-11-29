@@ -2284,3 +2284,4 @@ main { overflow-x: clip; }
 .portfolio-item { border: 0; background: var(--paper); }
 .portfolio-item .project-photo { padding: 0; border: 0; border-radius: 0; background: transparent; aspect-ratio: auto; }
 .portfolio-item .project-photo img { object-fit: cover !important; max-height: none; }
+.ed-hero-copy > p { max-width: 520px; }
