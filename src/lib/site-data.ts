@@ -21,9 +21,11 @@ import flag from "@/assets/portfolio/feather-flag.asset.json";
 import brochure from "@/assets/portfolio/product-brochure.asset.json";
 import signage from "@/assets/portfolio/finance-signage.asset.json";
 import retailBag from "@/assets/portfolio/retail-paper-bag.asset.json";
+import packagingCollection from "@/assets/portfolio/packaging-collection.asset.json";
 
 export const studio = signage.url;
-export const heroPhoto = bamboo.url;
+export const heroPhoto = packagingCollection.url;
+export const bambooPhoto = bamboo.url;
 export const whatsapp = (
   message = "Hello TestName, I would like to enquire about your printing services.",
 ) => `https://wa.me/256700000000?text=${encodeURIComponent(message)}`;

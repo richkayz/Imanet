@@ -3,43 +3,114 @@ import {
   ArrowRight,
   ArrowUpRight,
   BadgeCheck,
+  Building2,
+  CalendarDays,
   Check,
-  Clock3,
-  Handshake,
+  Gauge,
+  Headphones,
+  Lightbulb,
   MessageCircle,
-  ShieldCheck,
-  Star,
-  Truck,
+  Megaphone,
+  Palette,
+  PenTool,
+  Sparkles,
+  Trophy,
+  Users,
+  UtensilsCrossed,
+  Hotel,
 } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import { products, portfolioProjects, services, studio, heroPhoto, whatsapp } from "@/lib/site-data";
-import { ContactBand, ProjectPhoto, ProductCard } from "./shared";
+import {
+  Accordion,
+  AccordionContent,
+  AccordionItem,
+  AccordionTrigger,
+} from "@/components/ui/accordion";
+import { products, heroPhoto, bambooPhoto, studio, whatsapp } from "@/lib/site-data";
+import restaurantMenus from "@/assets/portfolio/restaurant-menus.asset.json";
+import vehicle from "@/assets/portfolio/vehicle-branding.asset.json";
+import wedding from "@/assets/portfolio/wedding-display.asset.json";
+import brochure from "@/assets/portfolio/product-brochure.asset.json";
+import retailBag from "@/assets/portfolio/retail-paper-bag.asset.json";
+import tumbler from "@/assets/portfolio/branded-tumbler.asset.json";
+import { ContactBand, ProductCard } from "./shared";
+
+const stats = [
+  { icon: Headphones, value: "24/7", label: "WhatsApp support" },
+  { icon: Users, value: "500+", label: "Happy clients" },
+  { icon: Trophy, value: "10+", label: "Years in business" },
+];
+
+const pillars = [
+  { icon: Gauge, title: "Speed", text: "Realistic, reliable turnaround times so your print arrives when you need it." },
+  { icon: BadgeCheck, title: "Quality", text: "Premium materials and careful finishing, at competitive and transparent prices." },
+  { icon: Trophy, title: "Expertise", text: "An experienced Kampala team that knows print, packaging and branding inside out." },
+  { icon: Lightbulb, title: "Innovative", text: "Modern equipment and fresh ideas for designs that help your brand stand out." },
+];
+
+const serviceTiles = [
+  { name: "Commercial Printing", image: brochure.url },
+  { name: "Custom Packaging", image: retailBag.url },
+  { name: "Restaurant Menus", image: restaurantMenus.url },
+  { name: "Signage & Banners", image: wedding.url },
+  { name: "Vehicle Branding", image: vehicle.url },
+  { name: "Promotional Merchandise", image: tumbler.url },
+];
+
+const audiences = [
+  { icon: Hotel, title: "Hotels & Hospitality", text: "Room collateral, signage and guest amenities that feel premium." },
+  { icon: UtensilsCrossed, title: "Restaurants & Cafés", text: "Menus, cups, bags and boxes that carry your brand to every table." },
+  { icon: CalendarDays, title: "Events & Exhibitions", text: "Roll-ups, flags and displays that get you noticed on the day." },
+  { icon: Building2, title: "Corporate & Enterprises", text: "Stationery, profiles and gifts that keep your brand consistent." },
+];
+
+const strengths = [
+  "All printing jobs",
+  "Fast turnaround",
+  "Custom design support",
+  "Competitive pricing",
+  "High-quality finishing",
+  "Low minimum orders",
+];
+
+const branding = [
+  { icon: PenTool, title: "Logo Design Package", text: "A distinctive logo with variations ready for print and screen." },
+  { icon: Megaphone, title: "Social Media Design", text: "On-brand artwork for your posts, adverts and campaigns." },
+  { icon: Lightbulb, title: "Brand Consultancy", text: "Practical advice on how your brand should look and speak." },
+  { icon: Palette, title: "Brand Identity Package", text: "Colours, type and stationery brought together as one system." },
+];
+
+const faqs = [
+  { q: "How long does printing take?", a: "Most jobs are ready in 3 to 10 working days depending on the product, quantity and finish. Tell us your deadline and we will plan around it." },
+  { q: "Do you help with design?", a: "Yes. Our team can design from scratch or refine your existing artwork so it prints perfectly." },
+  { q: "Is there a minimum order?", a: "We keep minimums low so small businesses can order too. Minimums vary by product; ask us for a quote." },
+  { q: "Do you deliver?", a: "We deliver across Kampala and can arrange delivery to other parts of Uganda." },
+  { q: "How do I get a quote?", a: "Send us a message on WhatsApp or fill in the quote form with your product, quantity and deadline." },
+];
+
+function SectionHead({ eyebrow, title, text, center = true }: { eyebrow: string; title: string; text?: string; center?: boolean }) {
+  return (
+    <div className={center ? "home-head home-head-center" : "home-head"}>
+      <span className="eyebrow">{eyebrow}</span>
+      <h2 className="section-title">{title}</h2>
+      {text ? <p>{text}</p> : null}
+    </div>
+  );
+}
 
 export function HomePage() {
-  const shortcuts = [
-    services[0],
-    services[2],
-    services[3],
-    services[4],
-    services[7],
-    services[9],
-  ].filter((item) => item !== undefined);
   return (
     <>
       <section className="hero">
-        <span className="hero-orb hero-orb-a" aria-hidden="true" />
-        <span className="hero-orb hero-orb-b" aria-hidden="true" />
-        <span className="hero-orb hero-orb-c" aria-hidden="true" />
         <div className="container hero-grid">
           <div className="hero-content fade-in">
-            <div className="hero-kicker">Your printing partner in Kampala</div>
+            <div className="hero-kicker">Offset &amp; digital printing in Kampala</div>
             <h1>
-              Premium Printing &amp; Branding That Strengthens <span>Your Brand</span>
+              Printing &amp; Packaging That Strengthens <span>Your Brand</span>
             </h1>
             <p className="hero-description">
-              From the first business card to the complete brand experience, TestName delivers
-              offset and digital printing, custom packaging and corporate branding to businesses
-              across Uganda.
+              TestName is Kampala’s printing and packaging partner, delivering offset printing,
+              digital printing, custom packaging and corporate branding to businesses across Uganda.
             </p>
             <div className="hero-actions">
               <Button asChild variant="hero" size="lg">
@@ -55,12 +126,21 @@ export function HomePage() {
                 </a>
               </Button>
             </div>
-            <p className="hero-proof">Free quotation • Fast turnaround • Quality guaranteed</p>
+            <p className="hero-proof">Free quotation • Design support • Delivery in Kampala</p>
+            <div className="hero-stats">
+              {stats.map((s) => (
+                <div key={s.label}>
+                  <s.icon />
+                  <strong>{s.value}</strong>
+                  <small>{s.label}</small>
+                </div>
+              ))}
+            </div>
           </div>
           <div className="hero-visual">
             <img
               src={heroPhoto}
-              alt="Personalised Explore Uganda bamboo bottles printed by TestName"
+              alt="Branded paper bag, coffee cups, box and business cards in matching blue and violet"
               width={1024}
               height={1024}
               fetchPriority="high"
@@ -68,57 +148,85 @@ export function HomePage() {
           </div>
         </div>
       </section>
-      <div className="trust-bar">
-        <div className="container trust-inner">
-          {[
-            { icon: Clock3, title: "Fast", text: "Turnaround you can plan around" },
-            { icon: BadgeCheck, title: "Premium", text: "Quality in every detail" },
-            { icon: Truck, title: "Reliable", text: "Delivery across Kampala" },
-            { icon: Handshake, title: "Personal", text: "A partner from idea to finish" },
-          ].map((item) => (
-            <div className="trust-item" key={item.title}>
-              <span className="trust-icon">
-                <item.icon />
-              </span>
-              <div>
-                <strong>{item.title}</strong>
-                <p>{item.text}</p>
-              </div>
+
+      <section className="section">
+        <div className="container about-block">
+          <img className="about-image" src={bambooPhoto} alt="Personalised Explore Uganda bamboo bottles printed by TestName" width={1024} height={1024} loading="lazy" />
+          <div className="about-copy">
+            <span className="eyebrow">YOUR TRUSTED PRINTING PRESS</span>
+            <h2>A leading printing &amp; packaging partner in Kampala.</h2>
+            <p>
+              From business cards and brochures to custom boxes, paper bags and signage, we handle
+              every job in-house with care, so your brand looks consistent everywhere it appears.
+            </p>
+            <div className="about-points">
+              <span><Check />Free quotation</span>
+              <span><Check />Design support</span>
+              <span><Check />Quality guaranteed</span>
             </div>
-          ))}
+            <Button asChild variant="outline">
+              <Link to="/about">
+                About TestName
+                <ArrowUpRight />
+              </Link>
+            </Button>
+          </div>
         </div>
-      </div>
+      </section>
+
+      <section className="section section-soft">
+        <div className="container">
+          <SectionHead eyebrow="THE TESTNAME DIFFERENCE" title="Why choose TestName for printing?" />
+          <div className="pillar-grid">
+            {pillars.map((p) => (
+              <div key={p.title} className="pillar">
+                <span className="soft-icon"><p.icon /></span>
+                <h3>{p.title}</h3>
+                <p>{p.text}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
       <section className="section">
         <div className="container">
-          <div className="section-header">
-            <div>
-              <span className="eyebrow">ONE PARTNER. ENDLESS POSSIBILITIES.</span>
-              <h2>What can we create for you?</h2>
-            </div>
-            <Link to="/services" className="text-link">
-              All services
-              <ArrowRight />
-            </Link>
-          </div>
-          <div className="shortcuts">
-            {shortcuts.map((service) => (
-              <Link to="/services" key={service.name} className="shortcut">
-                <div className="shortcut-icon">
-                  <service.icon />
-                </div>
-                <strong>{service.name}</strong>
+          <SectionHead eyebrow="WHAT WE DO" title="Our services" text="Everything your brand needs, printed and finished under one roof." />
+          <div className="service-tiles">
+            {serviceTiles.map((s) => (
+              <Link to="/services" key={s.name} className="service-tile">
+                <img src={s.image} alt={s.name} loading="lazy" />
+                <span>
+                  {s.name}
+                  <ArrowUpRight />
+                </span>
               </Link>
             ))}
           </div>
         </div>
       </section>
+
       <section className="section section-soft">
+        <div className="container">
+          <SectionHead eyebrow="INDUSTRIES" title="Who we serve" />
+          <div className="pillar-grid">
+            {audiences.map((a) => (
+              <div key={a.title} className="pillar">
+                <span className="soft-icon"><a.icon /></span>
+                <h3>{a.title}</h3>
+                <p>{a.text}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section className="section">
         <div className="container">
           <div className="section-header">
             <div>
-              <span className="eyebrow">THOUGHTFULLY MADE. BEAUTIFULLY FINISHED.</span>
-              <h2>Everyday essentials. Elevated.</h2>
-              <p>Discover a few favourites from our print and branding collection.</p>
+              <span className="eyebrow">FEATURED PRODUCTS</span>
+              <h2>Popular with our clients</h2>
             </div>
             <Link to="/products" className="text-link">
               View all products
@@ -132,162 +240,53 @@ export function HomePage() {
           </div>
         </div>
       </section>
-      <section className="section">
-        <div className="container">
-          <div className="section-header">
-            <div>
-              <span className="eyebrow">IDEAS INTO IMPACT</span>
-              <h2>A closer look at our work.</h2>
-            </div>
-            <Link to="/portfolio" className="text-link">
-              Our portfolio
-              <ArrowRight />
-            </Link>
-          </div>
-          <div className="portfolio-grid">
-            {[portfolioProjects[0], portfolioProjects[2]]
-              .filter((project) => project !== undefined)
-              .map((project) => (
-                <Link to="/portfolio" className="portfolio-item" key={project.name}>
-                  <ProjectPhoto project={project} />
-                  <div className="portfolio-caption">
-                    <div>
-                      <small>{project.category}</small>
-                      <h3>{project.name}</h3>
-                    </div>
-                    <ArrowUpRight className="size-5" />
-                  </div>
-                </Link>
-              ))}
-          </div>
-        </div>
-      </section>
+
       <section className="section section-soft">
         <div className="container about-block">
-          <img
-            className="about-image"
-            src={studio}
-            alt="Dimensional business signage made by TestName"
-            width={1536}
-            height={1024}
-            loading="lazy"
-          />
           <div className="about-copy">
-            <span className="eyebrow">KAMPALA ROOTS. EXCEPTIONAL STANDARDS.</span>
-            <h2>
-              More than ink on paper.
-              <br />A partner in your growth.
-            </h2>
+            <span className="eyebrow">ABOUT US</span>
+            <h2>Print done properly, from first proof to final finish.</h2>
             <p>
-              At TestName, we believe a great brand deserves a great finish. We combine thoughtful
-              design, quality materials and attention to detail to help businesses stand out.
+              We combine thoughtful design, quality materials and attention to detail to help
+              Ugandan businesses stand out.
             </p>
-            <p>
-              Whether you’re starting something new or taking your business further, we’re here to
-              make your next impression your best one.
-            </p>
-            <div className="about-points">
-              <span>
-                <Check />
-                Personal attention
-              </span>
-              <span>
-                <Check />
-                Quality craftsmanship
-              </span>
-            </div>
-            <Button asChild variant="outline">
-              <Link to="/about">
-                Meet TestName
-                <ArrowUpRight />
-              </Link>
-            </Button>
+            <ul className="strength-list">
+              {strengths.map((s) => (
+                <li key={s}><Check />{s}</li>
+              ))}
+            </ul>
           </div>
+          <img className="about-image" src={studio} alt="Dimensional business signage made by TestName" width={1536} height={1024} loading="lazy" />
         </div>
       </section>
+
       <section className="section">
         <div className="container">
-          <span className="eyebrow">THE TESTNAME DIFFERENCE</span>
-          <h2 className="section-title">
-            Why choose <span className="text-gradient">TestName</span>?
-          </h2>
-          <div className="value-grid">
-            {[
-              {
-                icon: ShieldCheck,
-                title: "Quality you can feel",
-                text: "From paper selection to the final finish, we care about the details that make your brand look and feel exceptional.",
-              },
-              {
-                icon: Clock3,
-                title: "Care from start to finish",
-                text: "Clear communication, considered production and a team that treats your project with the attention it deserves.",
-              },
-              {
-                icon: MessageCircle,
-                title: "A real conversation",
-                text: "No complicated process. Just friendly, practical advice and the right printing solution for your business.",
-              },
-            ].map((item) => (
-              <div key={item.title}>
-                <item.icon />
-                <h3>{item.title}</h3>
-                <p>{item.text}</p>
+          <SectionHead eyebrow="BRANDING" title="Boost your brand with our branding services" />
+          <div className="pillar-grid">
+            {branding.map((b) => (
+              <div key={b.title} className="pillar">
+                <span className="soft-icon"><b.icon /></span>
+                <h3>{b.title}</h3>
+                <p>{b.text}</p>
               </div>
             ))}
           </div>
         </div>
       </section>
+
       <section className="section section-soft">
-        <div className="container">
-          <div className="section-header">
-            <div>
-              <span className="eyebrow">A GOOD IMPRESSION GOES A LONG WAY</span>
-              <h2>What our clients could say.</h2>
-              <p>Illustrative testimonials for this design preview.</p>
-            </div>
-          </div>
-          <div className="testimonial-grid">
-            {[
-              {
-                quote:
-                  "The attention to detail made all the difference. Our packaging finally feels like our brand.",
-                initials: "AN",
-                name: "Amina N.",
-                role: "Retail business owner",
-              },
-              {
-                quote:
-                  "From the menus to the finishing, everything felt considered. A lovely experience from start to finish.",
-                initials: "DK",
-                name: "Daniel K.",
-                role: "Restaurant manager",
-              },
-              {
-                quote:
-                  "A team that listens, understands the brief and brings it to life. We love our new stationery.",
-                initials: "SN",
-                name: "Sarah N.",
-                role: "Marketing lead",
-              },
-            ].map((item) => (
-              <article key={item.name} className="testimonial">
-                <div className="stars">
-                  {Array.from({ length: 5 }, (_, i) => (
-                    <Star key={i} />
-                  ))}
-                </div>
-                <blockquote>“{item.quote}”</blockquote>
-                <div className="testimonial-person">
-                  <span className="testimonial-avatar">{item.initials}</span>
-                  <div>
-                    <strong>{item.name}</strong>
-                    <small>{item.role}</small>
-                  </div>
-                </div>
-              </article>
+        <div className="container faq-wrap">
+          <SectionHead eyebrow="FAQ" title="Frequently asked questions" />
+          <Accordion type="single" collapsible className="faq-list">
+            {faqs.map((f) => (
+              <AccordionItem key={f.q} value={f.q}>
+                <AccordionTrigger>{f.q}</AccordionTrigger>
+                <AccordionContent>{f.a}</AccordionContent>
+              </AccordionItem>
             ))}
-          </div>
+          </Accordion>
+          <p className="faq-note"><Sparkles /> Still have questions? Message us on WhatsApp.</p>
         </div>
       </section>
       <ContactBand />
