@@ -8,3 +8,7 @@
 
 - [x] Showcase the nine supplied images on the homepage, services and products.
 - [x] Verify the new images, product enquiries and mobile layouts.
+
+- [x] Improve search metadata and business information for public pages.
+- [x] Install a router-derived sitemap and declare it to crawlers.
+- [x] Verify page metadata and sitemap; document the future domain update.

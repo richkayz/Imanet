@@ -33,3 +33,6 @@ use the editor.
 - Enquiries and the receptionist are frontend-only demonstrations with in-memory state; no submission, file upload or conversation may silently persist or call a service.
 - Site imagery uses only the owner's real work photographs (Lovable asset pointers under src/assets/portfolio); no AI-generated images, because the owner wants realistic photos.
 - Define shared visual styles and colour roles in `src/styles.css` and use Button variants for controls to keep the mobile and desktop presentation consistent.
+
+- Keep the public origin in src/lib/seo.ts shared by canonical URLs, Open Graph URLs, business schema and the router-derived sitemap; update the robots.txt sitemap declaration with domain changes to avoid conflicting search identities.
+- Every route must declare staticData.sitemap; derive public sitemap paths from the router and omit lastmod without authoritative page-specific dates.

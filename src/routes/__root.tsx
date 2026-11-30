@@ -13,6 +13,7 @@ import { useEffect, type ReactNode } from "react";
 import appCss from "../styles.css?url";
 import { reportLovableError } from "../lib/lovable-error-reporting";
 import { SiteHeader, SiteFooter, SiteTools } from "@/components/site/layout";
+import { businessSchema, SITE_ORIGIN } from "@/lib/seo";
 
 function NotFoundComponent() {
   return (
@@ -75,6 +76,7 @@ function ErrorComponent({ error, reset }: ErrorComponentProps) {
 }
 
 export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()({
+  staticData: { sitemap: false },
   head: () => ({
     // Replace these placeholders with the app's name and description when first building the app.
     // Each content route, / included, must still set its own head(). Never add og:image or
@@ -82,17 +84,8 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "IMANET Concepts | Printing & Branding Kampala" },
-      {
-        name: "description",
-        content: "Premium printing and thoughtful branding, made in Kampala.",
-      },
       { name: "author", content: "IMANET Concepts" },
-      { property: "og:title", content: "IMANET Concepts | Printing & Branding Kampala" },
-      {
-        property: "og:description",
-        content: "Premium printing and thoughtful branding, made in Kampala.",
-      },
+      { property: "og:site_name", content: "IMANET Concepts" },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
     ],
@@ -107,6 +100,18 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       {
         rel: "stylesheet",
         href: "https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Instrument+Serif:ital@0;1&display=swap",
+      },
+    ],
+    scripts: [
+      { type: "application/ld+json", children: JSON.stringify(businessSchema) },
+      {
+        type: "application/ld+json",
+        children: JSON.stringify({
+          "@context": "https://schema.org",
+          "@type": "WebSite",
+          name: "IMANET Concepts",
+          url: SITE_ORIGIN,
+        }),
       },
     ],
   }),

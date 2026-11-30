@@ -1,3 +1,4 @@
+import { siteUrl } from "./seo";
 import {
   Printer,
   ScanLine,
@@ -319,15 +320,19 @@ export const portfolioProjects = [
     height: 1200,
   },
 ];
-export function pageHead(title: string, description: string) {
+export function pageHead(title: string, description: string, path: string) {
   return {
     meta: [
-      { title: `${title} | IMANET Concepts Kampala` },
+      { title: `${title} | IMANET Concepts` },
       { name: "description", content: description },
-      { property: "og:title", content: `${title} | IMANET Concepts Kampala` },
+      { property: "og:title", content: `${title} | IMANET Concepts` },
       { property: "og:description", content: description },
       { property: "og:type", content: "website" },
+      { property: "og:url", content: siteUrl(path) },
+      { name: "twitter:title", content: `${title} | IMANET Concepts` },
+      { name: "twitter:description", content: description },
       { name: "twitter:card", content: "summary_large_image" },
     ],
+    links: [{ rel: "canonical", href: siteUrl(path) }],
   };
 }

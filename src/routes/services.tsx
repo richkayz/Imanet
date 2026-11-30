@@ -2,10 +2,12 @@ import { createFileRoute } from "@tanstack/react-router";
 import { ServicesPage } from "@/components/site/company";
 import { pageHead } from "@/lib/site-data";
 export const Route = createFileRoute("/services")({
+  staticData: { sitemap: true },
   head: () =>
     pageHead(
-      "Printing & Branding Services",
-      "Explore commercial printing, digital printing, branding, packaging, menus, signage and merchandise from IMANET Concepts Kampala.",
+      "Printing, Packaging & Corporate Branding Services",
+      "Explore commercial and digital printing, custom packaging, signage, vehicle branding, uniforms and promotional merchandise from IMANET Concepts.",
+      "/services",
     ),
   component: ServicesPage,
 });
