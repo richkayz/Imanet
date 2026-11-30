@@ -9,6 +9,7 @@ import {
   Flag,
   Truck,
   Gift,
+  Shirt,
 } from "lucide-react";
 import bamboo from "@/assets/portfolio/bamboo-bottles.asset.json";
 import restaurantMenus from "@/assets/portfolio/restaurant-menus.asset.json";
@@ -22,6 +23,27 @@ import brochure from "@/assets/portfolio/product-brochure.asset.json";
 import signage from "@/assets/portfolio/finance-signage.asset.json";
 import retailBag from "@/assets/portfolio/retail-paper-bag.asset.json";
 import heroPackaging from "@/assets/portfolio/hero-packaging.asset.json";
+import corporateMerchandise from "@/assets/portfolio/corporate-merchandise.asset.json";
+import hospitalityUniforms from "@/assets/portfolio/hospitality-uniforms.asset.json";
+import corporateWaistcoats from "@/assets/portfolio/corporate-waistcoats.asset.json";
+import paperBags from "@/assets/portfolio/paper-bag-collection.asset.json";
+import kwanjulaPackaging from "@/assets/portfolio/kwanjula-gift-packaging.asset.json";
+import workwear from "@/assets/portfolio/workwear-uniforms.asset.json";
+import businessPackaging from "@/assets/portfolio/business-packaging.asset.json";
+import bluePackaging from "@/assets/portfolio/blue-packaging-set.asset.json";
+import ceramicMug from "@/assets/portfolio/branded-ceramic-mug.asset.json";
+
+export const workPhotos = {
+  corporateMerchandise: corporateMerchandise.url,
+  hospitalityUniforms: hospitalityUniforms.url,
+  corporateWaistcoats: corporateWaistcoats.url,
+  paperBags: paperBags.url,
+  kwanjulaPackaging: kwanjulaPackaging.url,
+  workwear: workwear.url,
+  businessPackaging: businessPackaging.url,
+  bluePackaging: bluePackaging.url,
+  ceramicMug: ceramicMug.url,
+};
 
 export const studio = signage.url;
 export const heroPhoto = heroPackaging.url;
@@ -41,59 +63,86 @@ export const services = [
   {
     name: "Commercial Printing",
     icon: Printer,
+    image: brochure.url,
+    imageAlt: "A printed product information brochure",
     description: "Brochures, company profiles and stationery with a finish that means business.",
   },
   {
     name: "Digital Printing",
     icon: ScanLine,
+    image: printedMenu.url,
+    imageAlt: "Full-colour printed restaurant menu pages",
     description: "Vibrant, precise printing for short runs and everyday essentials.",
   },
   {
     name: "Corporate Branding",
     icon: Palette,
+    image: corporateMerchandise.url,
+    imageAlt: "Branded pens and a personalised travel tumbler",
     description: "A consistent identity, brought to life across every brand touchpoint.",
   },
   {
     name: "Packaging",
     icon: Package,
+    image: bluePackaging.url,
+    imageAlt: "Coordinated branded cups, paper bag and takeaway box",
     description: "Thoughtfully made boxes that make the unboxing part of your story.",
   },
   {
     name: "Paper Bags",
     icon: ShoppingBag,
+    image: paperBags.url,
+    imageAlt: "A collection of printed paper shopping bags",
     description: "Beautiful, sturdy bags tailored to your retail and hospitality brand.",
   },
   {
     name: "Restaurant Menus",
     icon: BookOpen,
+    image: restaurantMenus.url,
+    imageAlt: "Black-and-gold bound restaurant menus",
     description: "Beautiful menus, designed to be held, read and remembered.",
   },
   {
     name: "Labels & Stickers",
     icon: Tags,
+    image: undefined,
+    imageAlt: undefined,
     description: "Custom shapes, durable materials and colour that stands out.",
   },
   {
     name: "Signage & Banners",
     icon: Flag,
+    image: signage.url,
+    imageAlt: "Dimensional Green Gold Finance business signage",
     description: "Big ideas made visible, from shopfronts to event displays.",
   },
   {
     name: "Vehicle Branding",
     icon: Truck,
+    image: vehicle.url,
+    imageAlt: "Printed commercial truck graphics",
     description: "Turn every journey into an opportunity to get your brand noticed.",
   },
   {
     name: "Promotional Merchandise",
     icon: Gift,
+    image: ceramicMug.url,
+    imageAlt: "KPRA branded ceramic mug",
     description: "Useful, memorable branded gifts for your team and customers.",
+  },
+  {
+    name: "Corporate Uniforms & Workwear",
+    icon: Shirt,
+    image: workwear.url,
+    imageAlt: "Company coveralls and branded work shirts",
+    description: "Branded uniforms, hospitality wear and practical workwear for a recognisable team.",
   },
 ];
 export const products = [
   {
     name: "Branded paper bags",
     category: "Packaging",
-    image: retailBag.url,
+    image: paperBags.url,
     description: "A memorable carry-home experience. Custom sizes, handles and finishes.",
     detail: "Custom sizes · Matte & gloss",
   },
@@ -121,16 +170,51 @@ export const products = [
   {
     name: "Custom packaging boxes",
     category: "Packaging",
-    image: retailBag.url,
+    image: businessPackaging.url,
     description: "Protect your product and elevate your presentation with custom boxes.",
     detail: "Bespoke dimensions · Quality board",
   },
   {
-    name: "Branded notebooks & mugs",
+    name: "Branded ceramic mugs",
     category: "Merchandise",
-    image: tumbler.url,
-    description: "Practical gifts that keep your business part of the everyday.",
-    detail: "Personalised sets · Team essentials",
+    image: ceramicMug.url,
+    description: "Custom-printed ceramic mugs that put your brand on every desk and coffee table.",
+    detail: "Custom artwork · Everyday essentials",
+  },
+  {
+    name: "Hospitality uniforms",
+    category: "Merchandise",
+    image: hospitalityUniforms.url,
+    description: "Coordinated branded uniforms for restaurants, cafés and hospitality teams.",
+    detail: "Team branding · Hospitality wear",
+  },
+  {
+    name: "Corporate waistcoats",
+    category: "Merchandise",
+    image: corporateWaistcoats.url,
+    description: "Smart, coordinated waistcoats for customer-facing staff and event teams.",
+    detail: "Coordinated styles · Team identity",
+  },
+  {
+    name: "Company workwear",
+    category: "Merchandise",
+    image: workwear.url,
+    description: "Company coveralls and branded work shirts for teams on the job.",
+    detail: "Branded shirts · Coveralls",
+  },
+  {
+    name: "Kwanjula gift packaging",
+    category: "Packaging",
+    image: kwanjulaPackaging.url,
+    description: "Personalised presentation bags and gift packaging for introduction ceremonies and celebrations.",
+    detail: "Personalised artwork · Occasion packaging",
+  },
+  {
+    name: "Branded pens & tumblers",
+    category: "Merchandise",
+    image: corporateMerchandise.url,
+    description: "Useful promotional pieces, finished with your business name and identity.",
+    detail: "Custom branding · Corporate giveaways",
   },
 ];
 export const portfolioProjects = [

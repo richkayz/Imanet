@@ -18,15 +18,12 @@ import {
   AccordionItem,
   AccordionTrigger,
 } from "@/components/ui/accordion";
-import { products, heroPhoto, bambooPhoto, studio, whatsapp } from "@/lib/site-data";
+import { products, heroPhoto, bambooPhoto, workPhotos, whatsapp } from "@/lib/site-data";
 import restaurantMenus from "@/assets/portfolio/restaurant-menus.asset.json";
 import vehicle from "@/assets/portfolio/vehicle-branding.asset.json";
 import wedding from "@/assets/portfolio/wedding-display.asset.json";
 import brochure from "@/assets/portfolio/product-brochure.asset.json";
-import retailBag from "@/assets/portfolio/retail-paper-bag.asset.json";
 import tumbler from "@/assets/portfolio/branded-tumbler.asset.json";
-import flag from "@/assets/portfolio/feather-flag.asset.json";
-import printedMenu from "@/assets/portfolio/printed-menu.asset.json";
 import { ContactBand, ProductCard } from "./shared";
 
 const stats = [
@@ -55,11 +52,12 @@ const shortcuts = [
 
 const services = [
   { name: "Commercial Printing", text: "Brochures, company profiles and stationery with a finish that means business.", image: brochure.url },
-  { name: "Custom Packaging", text: "Bags, boxes and cups that make every hand-over part of your brand story.", image: retailBag.url },
+  { name: "Custom Packaging", text: "Bags, boxes and cups that make every hand-over part of your brand story.", image: workPhotos.businessPackaging },
   { name: "Restaurant Menus", text: "Menus designed to be held, read and remembered, in durable finishes.", image: restaurantMenus.url },
   { name: "Signage & Banners", text: "Roll-ups, flags and shopfront signs that get you noticed from afar.", image: wedding.url },
   { name: "Vehicle Branding", text: "Large-format graphics that turn every journey into a moving advert.", image: vehicle.url },
-  { name: "Promotional Merchandise", text: "Tumblers, bottles and gifts that keep your brand in everyday use.", image: tumbler.url },
+  { name: "Promotional Merchandise", text: "Tumblers, pens and gifts that keep your brand in everyday use.", image: workPhotos.corporateMerchandise },
+  { name: "Corporate Uniforms", text: "Hospitality uniforms and workwear that bring your team’s identity together.", image: workPhotos.hospitalityUniforms },
 ];
 
 const pillars = [
@@ -92,11 +90,13 @@ const faqs = [
 ];
 
 const showcase = [
-  { name: "Fleet branding", image: vehicle.url, className: "mosaic-wide" },
-  { name: "Wedding roll-up", image: wedding.url, className: "mosaic-tall" },
-  { name: "Restaurant menus", image: printedMenu.url, className: "" },
-  { name: "Feather flag", image: flag.url, className: "mosaic-tall" },
-  { name: "Finance signage", image: studio, className: "" },
+  { name: "Hospitality uniforms", image: workPhotos.hospitalityUniforms, className: "mosaic-wide" },
+  { name: "Corporate waistcoats", image: workPhotos.corporateWaistcoats, className: "mosaic-tall" },
+  { name: "Branded paper bags", image: workPhotos.paperBags, className: "" },
+  { name: "Company workwear", image: workPhotos.workwear, className: "" },
+  { name: "Kwanjula gift packaging", image: workPhotos.kwanjulaPackaging, className: "mosaic-wide" },
+  { name: "Business packaging", image: workPhotos.businessPackaging, className: "" },
+  { name: "Corporate merchandise", image: workPhotos.corporateMerchandise, className: "" },
 ];
 
 export function HomePage() {
@@ -198,11 +198,11 @@ export function HomePage() {
           <ol className="numbered-services">
             {services.map((s, i) => (
               <li key={s.name}>
-                <Link to="/services" className="numbered-row">
+                <Link to="/services" className="numbered-row numbered-row-with-photo">
                   <span className="num">{String(i + 1).padStart(2, "0")}</span>
                   <span className="numbered-title">{s.name}</span>
                   <span className="numbered-text">{s.text}</span>
-                  <img src={s.image} alt="" loading="lazy" />
+                  <img src={s.image} alt={s.name} loading="lazy" />
                   <ArrowUpRight className="numbered-arrow" />
                 </Link>
               </li>
@@ -298,7 +298,7 @@ export function HomePage() {
           </div>
           <div className="mosaic">
             {showcase.map((s) => (
-              <Link key={s.name} to="/portfolio" className={`mosaic-item ${s.className}`}>
+              <Link key={s.name} to="/products" className={`mosaic-item work-mosaic-item ${s.className}`}>
                 <img src={s.image} alt={s.name} loading="lazy" />
                 <span>{s.name}</span>
               </Link>

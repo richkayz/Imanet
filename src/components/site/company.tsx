@@ -22,6 +22,11 @@ export function ServicesPage() {
         <div className="container service-grid">
           {services.map((service) => (
             <article key={service.name} className="service-card">
+              {service.image && (
+                <div className="service-work-photo">
+                  <img src={service.image} alt={service.imageAlt} loading="lazy" />
+                </div>
+              )}
               <div className="shortcut-icon">
                 <service.icon />
               </div>
