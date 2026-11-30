@@ -5,7 +5,7 @@ export const Route = createFileRoute("/services")({
   head: () =>
     pageHead(
       "Printing & Branding Services",
-      "Explore commercial printing, digital printing, branding, packaging, menus, signage and merchandise from TestName Kampala.",
+      "Explore commercial printing, digital printing, branding, packaging, menus, signage and merchandise from IMANET Concepts Kampala.",
     ),
   component: ServicesPage,
 });

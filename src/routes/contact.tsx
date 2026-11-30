@@ -5,7 +5,7 @@ export const Route = createFileRoute("/contact")({
   head: () =>
     pageHead(
       "Contact Our Kampala Team",
-      "Start a conversation about your next printing or branding project with TestName in Kampala, Uganda.",
+      "Start a conversation about your next printing or branding project with IMANET Concepts in Kampala, Uganda.",
     ),
   component: ContactPage,
 });

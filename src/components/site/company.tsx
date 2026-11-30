@@ -45,7 +45,7 @@ export function AboutPage() {
   return (
     <>
       <PageIntro label="About us" title="Good people. Beautiful print.">
-        We’re TestName — your Kampala-based printing and branding partner. We care about your
+        We’re IMANET Concepts — your Kampala-based printing and branding partner. We care about your
         business, your ideas and every little detail.
       </PageIntro>
       <section className="section">
@@ -53,7 +53,7 @@ export function AboutPage() {
           <img
             className="about-image"
             src={studio}
-            alt="Dimensional business signage made by TestName"
+            alt="Dimensional business signage made by IMANET Concepts"
             width={1536}
             height={1024}
             loading="lazy"

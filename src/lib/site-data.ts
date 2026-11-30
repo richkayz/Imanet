@@ -27,8 +27,8 @@ export const studio = signage.url;
 export const heroPhoto = packagingCollection.url;
 export const bambooPhoto = bamboo.url;
 export const whatsapp = (
-  message = "Hello TestName, I would like to enquire about your printing services.",
-) => `https://wa.me/256700000000?text=${encodeURIComponent(message)}`;
+  message = "Hello IMANET Concepts, I would like to enquire about your printing services.",
+) => `https://wa.me/256703779656?text=${encodeURIComponent(message)}`;
 export const navigation = [
   { label: "Home", to: "/" },
   { label: "Services", to: "/services" },
@@ -238,9 +238,9 @@ export const portfolioProjects = [
 export function pageHead(title: string, description: string) {
   return {
     meta: [
-      { title: `${title} | TestName Kampala` },
+      { title: `${title} | IMANET Concepts Kampala` },
       { name: "description", content: description },
-      { property: "og:title", content: `${title} | TestName Kampala` },
+      { property: "og:title", content: `${title} | IMANET Concepts Kampala` },
       { property: "og:description", content: description },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },

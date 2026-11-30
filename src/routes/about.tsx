@@ -5,7 +5,7 @@ export const Route = createFileRoute("/about")({
   head: () =>
     pageHead(
       "About Our Print Studio",
-      "Meet TestName, your Kampala printing and branding partner, and discover our quality commitment and considered production process.",
+      "Meet IMANET Concepts, your Kampala printing and branding partner, and discover our quality commitment and considered production process.",
     ),
   component: AboutPage,
 });

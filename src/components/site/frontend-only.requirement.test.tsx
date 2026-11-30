@@ -33,7 +33,7 @@ describe("Enquiries are frontend demonstrations and do not send or store custome
       screen.getByRole("link", { name: "Continue on WhatsApp" }).getAttribute("href") ?? "",
     );
     expect(url.hostname).toBe("wa.me");
-    expect(url.pathname).toBe("/256700000000");
+    expect(url.pathname).toBe("/256703779656");
     expect(url.searchParams.get("text")).toContain("Quantity: 500");
     expect(url.searchParams.get("text")).toContain("Artwork selected locally: artwork.pdf");
     expect(fetchSpy).not.toHaveBeenCalled();

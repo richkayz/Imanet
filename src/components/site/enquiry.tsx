@@ -30,8 +30,8 @@ export function EnquiryForm({
     event.preventDefault();
     const data = new FormData(event.currentTarget);
     const message = isQuote
-      ? `Hello TestName, please quote in UGX.\nName: ${data.get("name")}\nPhone: ${data.get("phone")}\nProduct: ${data.get("product")}\nQuantity: ${data.get("quantity")}\nSpecifications: ${data.get("specifications")}\nAdditional information: ${data.get("additional")}\n${filename ? `Artwork selected locally: ${filename}. I will attach it separately.` : ""}`
-      : `Hello TestName,\nName: ${data.get("name")}\nPhone: ${data.get("phone")}\nEmail: ${data.get("email")}\nMessage: ${data.get("message")}`;
+      ? `Hello IMANET Concepts, please quote in UGX.\nName: ${data.get("name")}\nPhone: ${data.get("phone")}\nProduct: ${data.get("product")}\nQuantity: ${data.get("quantity")}\nSpecifications: ${data.get("specifications")}\nAdditional information: ${data.get("additional")}\n${filename ? `Artwork selected locally: ${filename}. I will attach it separately.` : ""}`
+      : `Hello IMANET Concepts,\nName: ${data.get("name")}\nPhone: ${data.get("phone")}\nEmail: ${data.get("email")}\nMessage: ${data.get("message")}`;
     setHandover(message);
     setSubmitted(true);
   }
@@ -180,7 +180,7 @@ export function QuotePage({ initialProduct = "" }: { initialProduct?: string }) 
             <p>All quotations are prepared in Ugandan Shillings (UGX).</p>
             <Button asChild variant="whatsapp">
               <a
-                href={whatsapp("Hello TestName, I would like help preparing a printing quote.")}
+                href={whatsapp("Hello IMANET Concepts, I would like help preparing a printing quote.")}
                 target="_blank"
                 rel="noreferrer"
               >
@@ -188,7 +188,7 @@ export function QuotePage({ initialProduct = "" }: { initialProduct?: string }) 
                 Ask us on WhatsApp
               </a>
             </Button>
-            <p className="form-demo-note mt-5">Sample WhatsApp number: +256 700 000 000</p>
+            <p className="form-demo-note mt-5">WhatsApp: +256 703 779 656</p>
           </aside>
         </div>
       </section>
@@ -223,14 +223,14 @@ export function ContactPage() {
                 <Phone />
                 <div>
                   <h3>Call or WhatsApp</h3>
-                  <a href="tel:+256700000000">+256 700 000 000</a>
+                  <a href="tel:+256703779656">+256 703 779 656</a>
                 </div>
               </div>
               <div className="contact-detail">
                 <Mail />
                 <div>
                   <h3>Email us</h3>
-                  <a href="mailto:hello@testname.ug">hello@testname.ug</a>
+                  <a href="mailto:hello@imanetconcepts.ug">hello@imanetconcepts.ug</a>
                 </div>
               </div>
             </div>

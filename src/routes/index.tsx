@@ -8,7 +8,7 @@ export const Route = createFileRoute("/")({
   head: () =>
     pageHead(
       "Premium Printing & Branding",
-      "TestName brings your brand to life with premium printing, custom packaging and corporate branding in Kampala, Uganda.",
+      "IMANET Concepts brings your brand to life with premium printing, custom packaging and corporate branding in Kampala, Uganda.",
     ),
   component: HomePage,
 });

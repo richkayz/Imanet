@@ -11,7 +11,7 @@ export function Assistant() {
   const [messages, setMessages] = useState<Message[]>([
     {
       role: "assistant",
-      text: "Hello! Welcome to TestName. I’m your printing assistant. What would you like to create today?",
+      text: "Hello! Welcome to IMANET Concepts. I’m your printing assistant. What would you like to create today?",
     },
   ]);
   const end = useRef<HTMLDivElement>(null);
@@ -58,7 +58,7 @@ export function Assistant() {
           onClick={() => setOpen(!open)}
         >
           <Bot />
-          <span className="assistant-label">Ask TestName</span>
+          <span className="assistant-label">Ask IMANET Concepts</span>
           <span className="status-dot" />
         </Button>
         <Button asChild variant="whatsapp" className="float-whatsapp">
@@ -78,7 +78,7 @@ export function Assistant() {
           <div className="chat-header">
             <Bot />
             <div>
-              <h2>TestName assistant</h2>
+              <h2>IMANET Concepts assistant</h2>
               <p>Your 24-hour printing receptionist</p>
             </div>
             <Button

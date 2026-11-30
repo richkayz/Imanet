@@ -82,13 +82,13 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "TestName | Printing & Branding Kampala" },
+      { title: "IMANET Concepts | Printing & Branding Kampala" },
       {
         name: "description",
         content: "Premium printing and thoughtful branding, made in Kampala.",
       },
-      { name: "author", content: "TestName" },
-      { property: "og:title", content: "TestName | Printing & Branding Kampala" },
+      { name: "author", content: "IMANET Concepts" },
+      { property: "og:title", content: "IMANET Concepts | Printing & Branding Kampala" },
       {
         property: "og:description",
         content: "Premium printing and thoughtful branding, made in Kampala.",

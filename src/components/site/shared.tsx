@@ -75,7 +75,7 @@ export function ProductCard({
           <Button asChild variant="ghost" size="icon" className="whatsapp-icon">
             <a
               href={whatsapp(
-                `Hello TestName, I’m interested in ${product.name}. Please share a quotation in UGX.`,
+                `Hello IMANET Concepts, I’m interested in ${product.name}. Please share a quotation in UGX.`,
               )}
               target="_blank"
               rel="noreferrer"

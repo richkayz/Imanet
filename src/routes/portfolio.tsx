@@ -5,7 +5,7 @@ export const Route = createFileRoute("/portfolio")({
   head: () =>
     pageHead(
       "Our Printing Portfolio",
-      "Explore original printing, packaging, vehicle branding, signage and merchandise photographs from TestName’s project collection.",
+      "Explore original printing, packaging, vehicle branding, signage and merchandise photographs from IMANET Concepts’ project collection.",
     ),
   component: PortfolioPage,
 });

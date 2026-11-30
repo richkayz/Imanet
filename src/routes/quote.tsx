@@ -7,7 +7,7 @@ export const Route = createFileRoute("/quote")({
   head: () =>
     pageHead(
       "Request a Printing Quote",
-      "Prepare a tailored printing enquiry with TestName Kampala. Share your product, quantity, specifications and artwork preferences.",
+      "Prepare a tailored printing enquiry with IMANET Concepts Kampala. Share your product, quantity, specifications and artwork preferences.",
     ),
   component: QuoteRoute,
 });

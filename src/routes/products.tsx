@@ -5,7 +5,7 @@ export const Route = createFileRoute("/products")({
   head: () =>
     pageHead(
       "Print & Branding Catalogue",
-      "Discover custom paper bags, business stationery, restaurant menus, packaging and branded gifts from TestName.",
+      "Discover custom paper bags, business stationery, restaurant menus, packaging and branded gifts from IMANET Concepts.",
     ),
   component: ProductsPage,
 });

@@ -220,7 +220,7 @@ export function HomePage() {
       </section>
 
       <section className="bleed">
-        <img src={vehicle.url} alt="A commercial truck branded by TestName" loading="lazy" />
+        <img src={vehicle.url} alt="A commercial truck branded by IMANET Concepts" loading="lazy" />
         <div className="bleed-copy container">
           <span className="eyebrow">Vehicle branding</span>
           <h2>
@@ -262,12 +262,12 @@ export function HomePage() {
       <section className="ed-section">
         <div className="container split-editorial">
           <div className="overlap-stack">
-            <img className="overlap-back" src={bambooPhoto} alt="Personalised bamboo bottles printed by TestName" loading="lazy" />
+            <img className="overlap-back" src={bambooPhoto} alt="Personalised bamboo bottles printed by IMANET Concepts" loading="lazy" />
             <img className="overlap-front" src={tumbler.url} alt="A blue branded insulated tumbler" loading="lazy" />
             <span className="overlap-tag">Real work · Kampala</span>
           </div>
           <div>
-            <span className="eyebrow">03 — The TestName difference</span>
+            <span className="eyebrow">03 — The IMANET Concepts difference</span>
             <h2 className="ed-title">
               Why businesses <em>choose us.</em>
             </h2>
@@ -282,7 +282,7 @@ export function HomePage() {
             </div>
             <Button asChild variant="outline">
               <Link to="/about">
-                About TestName
+                About IMANET Concepts
                 <ArrowUpRight />
               </Link>
             </Button>

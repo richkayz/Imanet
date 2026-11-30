@@ -20,13 +20,13 @@ import { Assistant } from "./assistant";
 
 export function Logo() {
   return (
-    <Link to="/" className="brand" aria-label="TestName home">
+    <Link to="/" className="brand" aria-label="IMANET Concepts home">
       <span className="brand-mark">
         <Layers />
       </span>
       <div>
         <div className="brand-name">
-          Test<span>Name</span>
+          IMANET <span>Concepts</span>
           <span>.</span>
         </div>
         <div className="brand-caption">PRINTING & BRANDING</div>
@@ -48,11 +48,11 @@ export function SiteHeader() {
           <div className="flex gap-6">
             <span>
               <Mail />
-              hello@testname.ug
+              hello@imanetconcepts.ug
             </span>
             <span>
               <Phone />
-              +256 700 000 000
+              +256 703 779 656
             </span>
           </div>
         </div>
@@ -166,19 +166,19 @@ export function SiteFooter() {
                 <MapPin />
                 Kampala, Uganda
               </span>
-              <a href="tel:+256700000000">
+              <a href="tel:+256703779656">
                 <Phone />
-                +256 700 000 000
+                +256 703 779 656
               </a>
-              <a href="mailto:hello@testname.ug">
+              <a href="mailto:hello@imanetconcepts.ug">
                 <Mail />
-                hello@testname.ug
+                hello@imanetconcepts.ug
               </a>
             </div>
           </div>
         </div>
         <div className="footer-bottom">
-          <span>© 2026 TestName. All rights reserved.</span>
+          <span>© 2026 IMANET Concepts. All rights reserved.</span>
           <span>Made with care. Printed with purpose.</span>
         </div>
       </div>
