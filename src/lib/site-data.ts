@@ -21,10 +21,10 @@ import flag from "@/assets/portfolio/feather-flag.asset.json";
 import brochure from "@/assets/portfolio/product-brochure.asset.json";
 import signage from "@/assets/portfolio/finance-signage.asset.json";
 import retailBag from "@/assets/portfolio/retail-paper-bag.asset.json";
-import packagingCollection from "@/assets/portfolio/packaging-collection.asset.json";
+import heroPackaging from "@/assets/portfolio/hero-packaging.asset.json";
 
 export const studio = signage.url;
-export const heroPhoto = packagingCollection.url;
+export const heroPhoto = heroPackaging.url;
 export const bambooPhoto = bamboo.url;
 export const whatsapp = (
   message = "Hello IMANET Concepts, I would like to enquire about your printing services.",

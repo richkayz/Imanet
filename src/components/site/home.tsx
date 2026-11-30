@@ -144,27 +144,19 @@ export function HomePage() {
             </dl>
           </div>
           <div className="ed-hero-visual" aria-hidden="false">
-            <figure className="ed-frame ed-frame-main">
+            <figure className="ed-frame ed-frame-main ed-frame-cut">
               <img
                 src={heroPhoto}
-                alt="Branded paper bag, coffee cups, box and business cards in matching blue and violet"
-                width={1024}
-                height={1024}
+                alt="Branded paper bag, coffee cups and a takeaway box in matching blue artwork"
+                width={1287}
+                height={1222}
                 fetchPriority="high"
               />
-            </figure>
-            <figure className="ed-frame ed-frame-a">
-              <img src={bambooPhoto} alt="Explore Uganda bamboo bottles" width={600} height={600} />
-            </figure>
-            <figure className="ed-frame ed-frame-b">
-              <img src={restaurantMenus.url} alt="Black and gold restaurant menus" width={600} height={450} />
             </figure>
             <div className="ed-badge">
               <strong>Free</strong>
               <span>quotation &amp; design support</span>
             </div>
-            <span className="ed-crop ed-crop-tl" />
-            <span className="ed-crop ed-crop-br" />
           </div>
         </div>
         <a href="#services" className="ed-scroll" aria-label="Scroll to services">
