@@ -116,9 +116,9 @@ export function HomePage() {
               <em>impossible to ignore.</em>
             </h1>
             <p>
-              A Kampala studio for commercial printing, packaging and corporate branding. Design,
-              press, finishing and installation handled under one roof, from a single business card
-              to a full fleet of branded trucks.
+              From the first handshake to the next big launch, give people a reason to remember
+              your brand. We bring your ideas to life through standout print, custom packaging and
+              corporate branding — designed, produced and finished under one roof in Kampala.
             </p>
             <div className="ed-hero-actions">
               <Link to="/quote" className="quote-cta">
