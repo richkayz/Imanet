@@ -106,7 +106,7 @@ export function HomePage() {
         <div className="container ed-hero-grid">
           <div className="ed-hero-copy fade-in">
             <span className="ed-kicker">
-              <span className="ed-dot" /> Kampala · Print · Packaging · Branding
+              <span className="ed-dot" /> IMANET Concepts · Crafted in Kampala
             </span>
             <h1>
               We make
