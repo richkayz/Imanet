@@ -106,7 +106,7 @@ export function HomePage() {
         <div className="container ed-hero-grid">
           <div className="ed-hero-copy fade-in">
             <span className="ed-kicker">
-              <span className="ed-dot" /> IMANET Concepts · Crafted in Kampala
+              <span className="ed-dot" /> IMANET Concepts · Ideas made tangible
             </span>
             <h1>
               We make
@@ -118,7 +118,7 @@ export function HomePage() {
             <p>
               From the first handshake to the next big launch, give people a reason to remember
               your brand. We bring your ideas to life through standout print, custom packaging and
-              corporate branding — designed, produced and finished under one roof in Kampala.
+              corporate branding — designed, produced and finished under one roof.
             </p>
             <div className="ed-hero-actions">
               <Link to="/quote" className="quote-cta">
