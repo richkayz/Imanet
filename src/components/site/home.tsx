@@ -20,7 +20,6 @@ import {
 } from "@/components/ui/accordion";
 import { products, heroPhoto, bambooPhoto, workPhotos, whatsapp } from "@/lib/site-data";
 import restaurantMenus from "@/assets/portfolio/restaurant-menus.asset.json";
-import vehicle from "@/assets/portfolio/vehicle-branding.asset.json";
 import wedding from "@/assets/portfolio/wedding-display.asset.json";
 import brochure from "@/assets/portfolio/product-brochure.asset.json";
 import tumbler from "@/assets/portfolio/branded-tumbler.asset.json";
@@ -29,7 +28,7 @@ import { ContactBand, ProductCard } from "./shared";
 const stats = [
   { value: "24/7", label: "WhatsApp support" },
   { value: "500+", label: "Happy clients" },
-  { value: "10+", label: "Years in business" },
+  { value: "9+", label: "Years in business" },
 ];
 
 const ribbon = [
@@ -55,7 +54,7 @@ const services = [
   { name: "Custom Packaging", text: "Bags, boxes and cups that make every hand-over part of your brand story.", image: workPhotos.businessPackaging },
   { name: "Restaurant Menus", text: "Menus designed to be held, read and remembered, in durable finishes.", image: restaurantMenus.url },
   { name: "Signage & Banners", text: "Roll-ups, flags and shopfront signs that get you noticed from afar.", image: wedding.url },
-  { name: "Vehicle Branding", text: "Large-format graphics that turn every journey into a moving advert.", image: vehicle.url },
+  { name: "Vehicle Branding", text: "Large-format graphics that turn every journey into a moving advert.", image: workPhotos.tileAdhesiveTruck },
   { name: "Promotional Merchandise", text: "Tumblers, pens and gifts that keep your brand in everyday use.", image: workPhotos.corporateMerchandise },
   { name: "Corporate Uniforms", text: "Hospitality uniforms and workwear that bring your team’s identity together.", image: workPhotos.hospitalityUniforms },
 ];
@@ -90,6 +89,10 @@ const faqs = [
 ];
 
 const showcase = [
+  { name: "Elgon Bottling truck branding", image: workPhotos.elgonWaterTruck, className: "mosaic-wide" },
+  { name: "On the go retail display", image: workPhotos.onTheGoWallDisplay, className: "mosaic-tall" },
+  { name: "Restaurant packaging set", image: workPhotos.restaurantPackagingSet, className: "" },
+  { name: "Real Magic truck branding", image: workPhotos.realMagicTruck, className: "" },
   { name: "Hospitality uniforms", image: workPhotos.hospitalityUniforms, className: "mosaic-wide" },
   { name: "Corporate waistcoats", image: workPhotos.corporateWaistcoats, className: "mosaic-tall" },
   { name: "Branded paper bags", image: workPhotos.paperBags, className: "" },
@@ -116,9 +119,10 @@ export function HomePage() {
               <em>impossible to ignore.</em>
             </h1>
             <p>
-              From the first handshake to the next big launch, give people a reason to remember
-              your brand. We bring your ideas to life through standout print, custom packaging and
-              corporate branding — designed, produced and finished under one roof.
+              Give your business unmatched visibility everywhere, with bold corporate branding and
+              high-impact truck graphics, backed by custom packaging, promotional materials,
+              corporate uniforms and branded safety wear. Whether on the road, on the shelf or on
+              the job, let your brand do the talking.
             </p>
             <div className="ed-hero-actions">
               <Link to="/quote" className="quote-cta">
@@ -212,7 +216,7 @@ export function HomePage() {
       </section>
 
       <section className="bleed">
-        <img src={vehicle.url} alt="A commercial truck branded by IMANET Concepts" loading="lazy" />
+        <img src={workPhotos.globalPaintsTruck} alt="Global Paints truck branded by IMANET Concepts" loading="lazy" />
         <div className="bleed-copy container">
           <span className="eyebrow">Vehicle branding</span>
           <h2>

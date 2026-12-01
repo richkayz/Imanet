@@ -33,8 +33,27 @@ import workwear from "@/assets/portfolio/workwear-uniforms.asset.json";
 import businessPackaging from "@/assets/portfolio/business-packaging.asset.json";
 import bluePackaging from "@/assets/portfolio/blue-packaging-set.asset.json";
 import ceramicMug from "@/assets/portfolio/branded-ceramic-mug.asset.json";
+import globalPaintsTruck from "@/assets/portfolio/global-paints-truck.asset.json";
+import tileAdhesiveTruck from "@/assets/portfolio/tile-adhesive-truck.asset.json";
+import realMagicTruck from "@/assets/portfolio/real-magic-truck.asset.json";
+import elgonWaterTruck from "@/assets/portfolio/elgon-water-truck.asset.json";
+import restaurantPackagingSet from "@/assets/portfolio/restaurant-packaging-set.asset.json";
+import cafeShopfrontSignage from "@/assets/portfolio/cafe-shopfront-signage.asset.json";
+import energyStoreSignage from "@/assets/portfolio/energy-store-signage.asset.json";
+import onTheGoWallDisplay from "@/assets/portfolio/on-the-go-wall-display.asset.json";
+import menuBookCollection from "@/assets/portfolio/menu-book-collection.asset.json";
 
 export const workPhotos = {
+  globalPaintsTruck: globalPaintsTruck.url,
+  tileAdhesiveTruck: tileAdhesiveTruck.url,
+  realMagicTruck: realMagicTruck.url,
+  elgonWaterTruck: elgonWaterTruck.url,
+  restaurantPackagingSet: restaurantPackagingSet.url,
+  cafeShopfrontSignage: cafeShopfrontSignage.url,
+  energyStoreSignage: energyStoreSignage.url,
+  onTheGoWallDisplay: onTheGoWallDisplay.url,
+  menuBookCollection: menuBookCollection.url,
+
   corporateMerchandise: corporateMerchandise.url,
   hospitalityUniforms: hospitalityUniforms.url,
   corporateWaistcoats: corporateWaistcoats.url,
@@ -85,8 +104,8 @@ export const services = [
   {
     name: "Packaging",
     icon: Package,
-    image: bluePackaging.url,
-    imageAlt: "Coordinated branded cups, paper bag and takeaway box",
+    image: restaurantPackagingSet.url,
+    imageAlt: "Bajuka Restaurant branded pizza box, paper bag and takeaway boxes",
     description: "Thoughtfully made boxes that make the unboxing part of your story.",
   },
   {
@@ -113,15 +132,15 @@ export const services = [
   {
     name: "Signage & Banners",
     icon: Flag,
-    image: signage.url,
-    imageAlt: "Dimensional Green Gold Finance business signage",
+    image: energyStoreSignage.url,
+    imageAlt: "Illuminated ENERGY signage inside a convenience store",
     description: "Big ideas made visible, from shopfronts to event displays.",
   },
   {
     name: "Vehicle Branding",
     icon: Truck,
-    image: vehicle.url,
-    imageAlt: "Printed commercial truck graphics",
+    image: globalPaintsTruck.url,
+    imageAlt: "Global Paints delivery truck with full-body branding",
     description: "Turn every journey into an opportunity to get your brand noticed.",
   },
   {
@@ -136,7 +155,7 @@ export const services = [
     icon: Shirt,
     image: workwear.url,
     imageAlt: "Company coveralls and branded work shirts",
-    description: "Branded uniforms, hospitality wear and practical workwear for a recognisable team.",
+    description: "Branded uniforms, hospitality wear, workwear and safety wear for a team people recognise on the job.",
   },
 ];
 export const products = [
@@ -157,7 +176,7 @@ export const products = [
   {
     name: "Restaurant menus",
     category: "Printing",
-    image: restaurantMenus.url,
+    image: menuBookCollection.url,
     description: "A beautiful first impression before the first bite. Made for your table.",
     detail: "Bound & folded · Durable finishes",
   },
@@ -171,7 +190,7 @@ export const products = [
   {
     name: "Custom packaging boxes",
     category: "Packaging",
-    image: businessPackaging.url,
+    image: restaurantPackagingSet.url,
     description: "Protect your product and elevate your presentation with custom boxes.",
     detail: "Bespoke dimensions · Quality board",
   },
@@ -219,6 +238,96 @@ export const products = [
   },
 ];
 export const portfolioProjects = [
+  {
+    name: "Global Paints fleet truck",
+    category: "Branding",
+    image: globalPaintsTruck.url,
+    description:
+      "Full-body truck branding with product range, bold colour blocking and a logo visible from across the road.",
+    format: "Truck branding",
+    width: 1600,
+    height: 901,
+  },
+  {
+    name: "Tile adhesive trailer graphics",
+    category: "Branding",
+    image: tileAdhesiveTruck.url,
+    description:
+      "Large-format side graphics turning a heavy trailer into a product billboard for a construction brand.",
+    format: "Truck branding",
+    width: 1448,
+    height: 1086,
+  },
+  {
+    name: "Real Magic delivery truck",
+    category: "Branding",
+    image: realMagicTruck.url,
+    description:
+      "High-impact beverage branding wrapped around an open-sided delivery truck.",
+    format: "Truck branding",
+    width: 1448,
+    height: 1086,
+  },
+  {
+    name: "Elgon Bottling Company truck",
+    category: "Branding",
+    image: elgonWaterTruck.url,
+    description:
+      "Clean, product-led water truck graphics with contact details for distribution on every route.",
+    format: "Truck branding",
+    width: 1600,
+    height: 901,
+  },
+  {
+    name: "Restaurant packaging set",
+    category: "Packaging",
+    image: restaurantPackagingSet.url,
+    description:
+      "A matching set of pizza boxes, kraft bags and takeaway boxes carrying one restaurant identity.",
+    format: "Custom packaging",
+    width: 1498,
+    height: 1050,
+  },
+  {
+    name: "Café shopfront signage",
+    category: "Signage",
+    image: cafeShopfrontSignage.url,
+    description:
+      "Exterior shopfront signage and window graphics for a roadside café.",
+    format: "Shopfront signage",
+    width: 1600,
+    height: 900,
+  },
+  {
+    name: "Illuminated store signage",
+    category: "Signage",
+    image: energyStoreSignage.url,
+    description:
+      "Bold illuminated letters and bright interior branding for a convenience store.",
+    format: "Interior signage",
+    width: 1600,
+    height: 900,
+  },
+  {
+    name: "On the go wall display",
+    category: "Signage",
+    image: onTheGoWallDisplay.url,
+    description:
+      "A branded retail wall display with dimensional lettering and product shelving.",
+    format: "Retail display",
+    width: 900,
+    height: 1600,
+  },
+  {
+    name: "Bound menu books",
+    category: "Printing",
+    image: menuBookCollection.url,
+    description:
+      "Hard-cover menu books with gold corners and full-colour food photography inside.",
+    format: "Menu printing",
+    width: 720,
+    height: 1280,
+  },
   {
     name: "Restaurant menu collection",
     category: "Printing",
