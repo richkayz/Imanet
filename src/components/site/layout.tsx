@@ -6,7 +6,6 @@ import {
   FileText,
   Grid2X2,
   Home,
-  Layers,
   Mail,
   MapPin,
   Menu,
@@ -17,20 +16,12 @@ import {
 import { Button } from "@/components/ui/button";
 import { navigation, whatsapp } from "@/lib/site-data";
 import { Assistant } from "./assistant";
+import logoAsset from "@/assets/brand/imanet-logo.webp.asset.json";
 
 export function Logo() {
   return (
     <Link to="/" className="brand" aria-label="IMANET Concepts home">
-      <span className="brand-mark">
-        <Layers />
-      </span>
-      <div>
-        <div className="brand-name">
-          IMANET <span>Concepts</span>
-          <span>.</span>
-        </div>
-        <div className="brand-caption">PRINTING & BRANDING</div>
-      </div>
+      <img src={logoAsset.url} alt="IMANET Concepts" className="brand-logo" width={1920} height={640} />
     </Link>
   );
 }

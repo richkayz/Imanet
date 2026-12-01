@@ -36,3 +36,4 @@ use the editor.
 
 - Keep the public origin in src/lib/seo.ts shared by canonical URLs, Open Graph URLs, business schema and the router-derived sitemap; update the robots.txt sitemap declaration with domain changes to avoid conflicting search identities.
 - Every route must declare staticData.sitemap; derive public sitemap paths from the router and omit lastmod without authoritative page-specific dates.
+- Brand colours come from the IMANET logo: navy as primary and gold as the highlight (the --brand-blue token now holds gold); keep that pairing.

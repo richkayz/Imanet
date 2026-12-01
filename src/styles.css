@@ -39,12 +39,12 @@
   --background: oklch(1 0 0);
   --foreground: oklch(0.18 0.02 280);
   --card: oklch(1 0 0);
-  --primary: oklch(0.52 0.23 263);
+  --primary: oklch(0.34 0.14 268);
   --inverse: oklch(1 0 0);
-  --navy: oklch(0.19 0.055 266);
+  --navy: oklch(0.2 0.08 270);
   --secondary: oklch(0.982 0.005 270);
   --muted-foreground: oklch(0.52 0.025 258);
-  --accent: oklch(0.95 0.03 262);
+  --accent: oklch(0.96 0.035 85);
   --destructive: oklch(0.58 0.22 25);
   --border: oklch(0.9 0.012 266);
   --whatsapp: oklch(0.54 0.143 153);
@@ -57,13 +57,14 @@
   --shadow-card: 0 6px 26px oklch(0.2 0.03 258 / 0.04);
   --shadow-float: 0 8px 35px oklch(0.2 0.03 258 / 0.16);
   --radius: 0.5rem;
-  --brand-blue: oklch(0.62 0.2 252);
+  --brand-blue: oklch(0.76 0.15 76);
+  --gold: oklch(0.7 0.15 70);
   --paper: oklch(0.972 0.01 85);
-  --navy-soft: oklch(0.26 0.06 266);
+  --navy-soft: oklch(0.27 0.09 270);
   --line-inverse: oklch(1 0 0 / 0.14);
   --shadow-photo: 0 30px 60px -25px oklch(0.12 0.05 266 / 0.55);
-  --gradient-brand: linear-gradient(90deg, var(--primary), var(--brand-blue));
-  --gradient-soft: linear-gradient(135deg, oklch(0.97 0.015 290), oklch(0.97 0.02 245));
+  --gradient-brand: linear-gradient(90deg, var(--navy), var(--primary));
+  --gradient-soft: linear-gradient(135deg, oklch(0.975 0.02 85), oklch(0.97 0.015 265));
   --shadow-brand: 0 10px 28px -10px color-mix(in oklab, var(--primary) 55%, transparent);
 }
 * {
@@ -2356,3 +2357,10 @@ main { overflow-x: clip; }
 .contact-band .contact-band-call { background: transparent; color: #fff; border-color: rgb(255 255 255 / 0.35); }
 .contact-band .contact-band-call:hover { background: rgb(255 255 255 / 0.1); color: #fff; }
 @media (max-width: 640px) { .contact-band-actions { flex-direction: column; width: 100%; } .contact-band-actions > * { width: 100%; } }
+
+/* Logo image */
+.brand-logo { height: 58px; width: auto; display: block; }
+.site-footer .brand { background: var(--inverse); border-radius: 12px; padding: 8px 14px; }
+.site-footer .brand-logo { height: 52px; }
+.site-footer h3 { color: var(--brand-blue); }
+@media (max-width: 800px) { .brand-logo { height: 40px; } }
