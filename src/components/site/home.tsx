@@ -199,6 +199,39 @@ export function HomePage() {
               <em> printed under one roof.</em>
             </h2>
           </div>
+        </div>
+
+        <div className="ed-showcase">
+          <div className="container ed-showcase-inner">
+            <div className="ed-showcase-copy">
+              <span className="eyebrow">Bound menu books</span>
+              <h3>
+                Menus people <em>want to hold.</em>
+              </h3>
+              <p>
+                Hard-cover books, gold-trimmed corners and full-colour food photography — printed so
+                the first page a guest opens already feels worth ordering from.
+              </p>
+              <Button asChild variant="light">
+                <Link to="/products/$slug" params={{ slug: "restaurant-menus" }}>
+                  Explore menu printing
+                  <ArrowRight />
+                </Link>
+              </Button>
+            </div>
+            <figure className="ed-showcase-frame">
+              <img
+                src={workPhotos.menuBookCollection}
+                alt="An open restaurant menu book with gold corners and full-colour food photography, resting on a stack of bound menus"
+                width={720}
+                height={1280}
+                loading="lazy"
+              />
+            </figure>
+          </div>
+        </div>
+
+        <div className="container">
           <ol className="numbered-services">
             {services.map((s, i) => (
               <li key={s.name}>
