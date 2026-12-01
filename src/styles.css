@@ -2360,6 +2360,21 @@ main { overflow-x: clip; }
 
 /* Logo image */
 .brand-logo { height: 58px; width: auto; display: block; }
+
+/* Wide screens: let the hero picture grow with the viewport instead of stopping at 1240px. */
+@media (min-width: 1440px) {
+  .ed-hero { min-height: min(92vh, 980px); }
+  .ed-hero .container { width: min(1520px, calc(100% - 120px)); }
+  .ed-hero-grid { grid-template-columns: 0.85fr 1.45fr; gap: 64px; }
+  .ed-hero-visual { margin-right: calc(-1 * max(60px, (100vw - 1520px) / 2)); }
+  .ed-hero-visual .ed-badge { left: -52px; }
+}
+@media (min-width: 1800px) {
+  .ed-hero .container { width: min(1760px, calc(100% - 160px)); }
+  .ed-hero-grid { grid-template-columns: 0.78fr 1.62fr; gap: 72px; }
+  .ed-hero-visual { margin-right: calc(-1 * max(80px, (100vw - 1760px) / 2)); }
+  .ed-hero-visual .ed-badge { left: -56px; }
+}
 .site-footer .brand { background: var(--inverse); border-radius: 12px; padding: 8px 14px; }
 .site-footer .brand-logo { height: 52px; }
 .site-footer h3 { color: var(--brand-blue); }
