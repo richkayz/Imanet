@@ -2,6 +2,7 @@ import type { ReactNode } from "react";
 import { Link } from "@tanstack/react-router";
 import { ArrowRight, ArrowUpRight, ChevronRight, Image, MessageCircle, Phone } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import { slugify } from "@/lib/details";
 import { portfolioProjects, products, whatsapp } from "@/lib/site-data";
 
 export function PageIntro({
@@ -77,13 +78,17 @@ export function ProductCard({
         <span className="product-category">{product.category}</span>
       </div>
       <div className="product-body">
-        <h3>{product.name}</h3>
+        <h3>
+          <Link to="/products/$slug" params={{ slug: slugify(product.name) }} className="product-title-link">
+            {product.name}
+          </Link>
+        </h3>
         <span className="product-detail">{product.detail}</span>
         {detailed && <p>{product.description}</p>}
         <div className="product-footer">
           <Button asChild variant="link" className="enquiry-link h-auto p-0">
-            <Link to="/quote" search={{ product: product.name }}>
-              Enquire now
+            <Link to="/products/$slug" params={{ slug: slugify(product.name) }}>
+              View details
               <ArrowRight />
             </Link>
           </Button>

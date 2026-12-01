@@ -9,6 +9,7 @@ import {
 } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { services, studio } from "@/lib/site-data";
+import { slugify } from "@/lib/details";
 import { ContactBand, PageIntro } from "./shared";
 
 export function ServicesPage() {
@@ -33,8 +34,8 @@ export function ServicesPage() {
               <h2>{service.name}</h2>
               <p>{service.description}</p>
               <Button variant="link" className="h-auto p-0 text-xs" asChild>
-                <Link to="/quote" search={{ product: service.name }}>
-                  Discuss your project
+                <Link to="/services/$slug" params={{ slug: slugify(service.name) }}>
+                  Explore {service.name}
                   <ArrowRight />
                 </Link>
               </Button>
