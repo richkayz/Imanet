@@ -5,7 +5,6 @@ import {
   ArrowUpRight,
   BookOpen,
   Boxes,
-  Check,
   Flag,
   Gift,
   MessageCircle,
@@ -139,10 +138,6 @@ export function HomePage() {
                 </a>
               </Button>
             </div>
-            <p className="ed-hero-note">
-              <Check />
-              Free quotation &amp; design support
-            </p>
             <dl className="ed-stats">
               {stats.map((s) => (
                 <div key={s.label}>
@@ -156,12 +151,16 @@ export function HomePage() {
             <figure className="ed-frame ed-frame-main ed-frame-cut">
               <img
                 src={heroPhoto}
-                alt="Global Paints branded truck alongside matching cups, box and gift bag printed by IMANET Concepts"
-                width={1800}
-                height={1120}
+                alt="Branded paper bag, coffee cups and a takeaway box in matching blue artwork"
+                width={1287}
+                height={1222}
                 fetchPriority="high"
               />
             </figure>
+            <div className="ed-badge">
+              <strong>Free</strong>
+              <span>quotation &amp; design support</span>
+            </div>
           </div>
         </div>
         <a href="#services" className="ed-scroll" aria-label="Scroll to services">
