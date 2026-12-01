@@ -151,9 +151,9 @@ export function HomePage() {
             <figure className="ed-frame ed-frame-main ed-frame-cut">
               <img
                 src={heroPhoto}
-                alt="Branded paper bag, coffee cups and a takeaway box in matching blue artwork"
-                width={1287}
-                height={1222}
+                alt="A Global Paints branded truck beside matching blue cups, a takeaway box and a paper bag printed Celebrating 50 Years"
+                width={1744}
+                height={1185}
                 fetchPriority="high"
               />
             </figure>
