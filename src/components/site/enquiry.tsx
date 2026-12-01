@@ -13,7 +13,7 @@ import {
 } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { services, whatsapp } from "@/lib/site-data";
-import { PageIntro } from "./shared";
+import { ContactBand, PageIntro } from "./shared";
 
 export function EnquiryForm({
   kind,
@@ -192,6 +192,7 @@ export function QuotePage({ initialProduct = "" }: { initialProduct?: string }) 
           </aside>
         </div>
       </section>
+      <ContactBand showQuote={false} />
     </>
   );
 }
@@ -253,6 +254,7 @@ export function ContactPage() {
           </aside>
         </div>
       </section>
+      <ContactBand />
     </>
   );
 }

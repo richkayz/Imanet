@@ -2351,3 +2351,8 @@ main { overflow-x: clip; }
   .numbered-row-with-photo:hover { padding-inline: 0; }
   .numbered-row-with-photo:hover .numbered-title { translate: none; }
 }
+
+.contact-band-actions { display: flex; flex-wrap: wrap; gap: 0.75rem; }
+.contact-band .contact-band-call { background: transparent; color: #fff; border-color: rgb(255 255 255 / 0.35); }
+.contact-band .contact-band-call:hover { background: rgb(255 255 255 / 0.1); color: #fff; }
+@media (max-width: 640px) { .contact-band-actions { flex-direction: column; width: 100%; } .contact-band-actions > * { width: 100%; } }

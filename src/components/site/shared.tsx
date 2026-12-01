@@ -1,6 +1,6 @@
 import type { ReactNode } from "react";
 import { Link } from "@tanstack/react-router";
-import { ArrowRight, ArrowUpRight, ChevronRight, Image, MessageCircle } from "lucide-react";
+import { ArrowRight, ArrowUpRight, ChevronRight, Image, MessageCircle, Phone } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { portfolioProjects, products, whatsapp } from "@/lib/site-data";
 
@@ -28,7 +28,7 @@ export function PageIntro({
     </section>
   );
 }
-export function ContactBand() {
+export function ContactBand({ showQuote = true }: { showQuote?: boolean }) {
   return (
     <section className="contact-band">
       <div className="container">
@@ -37,13 +37,28 @@ export function ContactBand() {
           <h2>Let’s bring your brand to life.</h2>
           <p>A simple question. A fresh idea. Your next great project.</p>
         </div>
-        <Button asChild variant="whatsapp" size="lg">
-          <a href={whatsapp()} target="_blank" rel="noreferrer">
-            <MessageCircle />
-            Let’s talk on WhatsApp
-            <ArrowUpRight />
-          </a>
-        </Button>
+        <div className="contact-band-actions">
+          {showQuote && (
+            <Button asChild size="lg">
+              <Link to="/quote">
+                Get a free quote
+                <ArrowUpRight />
+              </Link>
+            </Button>
+          )}
+          <Button asChild variant="whatsapp" size="lg">
+            <a href={whatsapp()} target="_blank" rel="noreferrer">
+              <MessageCircle />
+              Talk on WhatsApp
+            </a>
+          </Button>
+          <Button asChild variant="outline" size="lg" className="contact-band-call">
+            <a href="tel:+256703779656">
+              <Phone />
+              Call +256 703 779 656
+            </a>
+          </Button>
+        </div>
       </div>
     </section>
   );
