@@ -2071,7 +2071,7 @@ em, .ed-hero em { font-family: var(--font-serif); font-style: italic; font-weigh
   background-size: 80px 80px; opacity: 0.35;
   mask-image: linear-gradient(90deg, transparent, black 60%);
 }
-.ed-hero-grid { position: relative; display: grid; grid-template-columns: 1.05fr 1fr; gap: 64px; align-items: center; }
+.ed-hero-grid { position: relative; display: grid; grid-template-columns: 0.95fr 1.15fr; gap: 48px; align-items: center; }
 .ed-kicker { display: inline-flex; align-items: center; gap: 10px; font-size: 12px; letter-spacing: 3px; text-transform: uppercase; color: color-mix(in oklab, var(--inverse) 75%, transparent); }
 .ed-dot { width: 8px; height: 8px; border-radius: 99px; background: var(--brand-blue); box-shadow: 0 0 0 6px color-mix(in oklab, var(--brand-blue) 25%, transparent); }
 .ed-hero h1 { font-size: clamp(48px, 7.2vw, 104px); line-height: 0.95; font-weight: 800; letter-spacing: -0.04em; margin: 26px 0 26px; }
@@ -2090,7 +2090,7 @@ em, .ed-hero em { font-family: var(--font-serif); font-style: italic; font-weigh
 .ed-stats dt { font-size: 34px; font-weight: 700; letter-spacing: -0.02em; }
 .ed-stats dd { margin: 2px 0 0; font-size: 12px; color: color-mix(in oklab, var(--inverse) 60%, transparent); }
 
-.ed-hero-visual { position: relative; aspect-ratio: 1 / 1.05; }
+.ed-hero-visual { position: relative; aspect-ratio: 16 / 10; }
 .ed-frame { position: absolute; margin: 0; overflow: hidden; border-radius: 22px; box-shadow: var(--shadow-photo); background: var(--inverse); }
 .ed-frame img { width: 100%; height: 100%; object-fit: cover; transition: transform 1.2s cubic-bezier(.2,.7,.2,1); }
 .ed-frame:hover img { transform: scale(1.06); }
@@ -2103,19 +2103,18 @@ em, .ed-hero em { font-family: var(--font-serif); font-style: italic; font-weigh
   background: radial-gradient(46% 46% at 52% 50%, color-mix(in oklab, var(--brand-blue) 60%, transparent), transparent 72%);
   filter: blur(52px);
 }
-.ed-frame-cut { inset: 0 0 6% 0; background: transparent; box-shadow: none; overflow: visible; border-radius: 0; }
-.ed-hero-visual .ed-badge { left: -6%; right: auto; top: 2%; bottom: auto; }
+.ed-frame-cut { inset: -8% -10% -8% -16%; background: transparent; box-shadow: none; overflow: visible; border-radius: 0; }
 .ed-frame-cut img {
   width: 100%; height: 100%; object-fit: contain;
   filter: drop-shadow(0 34px 46px color-mix(in oklab, var(--navy) 70%, transparent));
 }
 .ed-frame-cut:hover img { transform: none; }
-.ed-badge {
-  position: absolute; right: 2%; bottom: 8%; padding: 16px 20px; border-radius: 18px; max-width: 190px;
-  background: var(--inverse); color: var(--navy); box-shadow: var(--shadow-photo);
+.ed-hero-note {
+  display: flex; align-items: center; gap: 10px; margin: 26px 0 0;
+  font-size: 13px; font-weight: 600; letter-spacing: 0.4px;
+  color: color-mix(in oklab, var(--inverse) 82%, transparent);
 }
-.ed-badge strong { display: block; font-family: var(--font-serif); font-style: italic; font-weight: 400; font-size: 34px; line-height: 1; color: var(--primary); }
-.ed-badge span { font-size: 12px; font-weight: 600; }
+.ed-hero-note svg { width: 18px; height: 18px; color: var(--brand-blue); }
 .ed-crop { position: absolute; width: 28px; height: 28px; border-color: color-mix(in oklab, var(--inverse) 50%, transparent); }
 .ed-crop-tl { left: 8%; top: 0; border-left: 1px solid; border-top: 1px solid; }
 .ed-crop-br { right: 3%; bottom: 10%; border-right: 1px solid; border-bottom: 1px solid; display: none; }

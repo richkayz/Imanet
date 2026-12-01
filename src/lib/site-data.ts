@@ -23,7 +23,7 @@ import flag from "@/assets/portfolio/feather-flag.asset.json";
 import brochure from "@/assets/portfolio/product-brochure.asset.json";
 import signage from "@/assets/portfolio/finance-signage.asset.json";
 import retailBag from "@/assets/portfolio/retail-paper-bag.asset.json";
-import heroPackaging from "@/assets/portfolio/hero-packaging.asset.json";
+import heroCollage from "@/assets/portfolio/hero-collage.asset.json";
 import corporateMerchandise from "@/assets/portfolio/corporate-merchandise.asset.json";
 import hospitalityUniforms from "@/assets/portfolio/hospitality-uniforms.asset.json";
 import corporateWaistcoats from "@/assets/portfolio/corporate-waistcoats.asset.json";
@@ -66,7 +66,7 @@ export const workPhotos = {
 };
 
 export const studio = signage.url;
-export const heroPhoto = heroPackaging.url;
+export const heroPhoto = heroCollage.url;
 export const bambooPhoto = bamboo.url;
 export const whatsapp = (
   message = "Hello IMANET Concepts, I would like to enquire about your printing services.",
