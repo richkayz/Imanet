@@ -41,6 +41,16 @@ import cafeShopfrontSignage from "@/assets/portfolio/cafe-shopfront-signage.asse
 import energyStoreSignage from "@/assets/portfolio/energy-store-signage.asset.json";
 import onTheGoWallDisplay from "@/assets/portfolio/on-the-go-wall-display.asset.json";
 import menuBookCollection from "@/assets/portfolio/menu-book-collection.asset.json";
+import astelaNeon from "@/assets/portfolio/astela-neon-sign.png.asset.json";
+import coughSyrup from "@/assets/portfolio/cough-syrup-packaging.png.asset.json";
+import boxPyramid from "@/assets/portfolio/packaging-box-pyramid.png.asset.json";
+import dryCleanersSign from "@/assets/portfolio/dry-cleaners-signboard.png.asset.json";
+import herbalDisplay from "@/assets/portfolio/herbal-product-display.png.asset.json";
+import signageCutouts from "@/assets/portfolio/signage-cutouts.png.asset.json";
+import clinicSignage from "@/assets/portfolio/clinic-garden-signage.png.asset.json";
+import promoVan from "@/assets/portfolio/promotional-van.png.asset.json";
+import gadgetBags from "@/assets/portfolio/gadget-shop-bags.png.asset.json";
+import safetyGear from "@/assets/portfolio/safety-gear.png.asset.json";
 import receptionSign from "@/assets/portfolio/reception-sign.png.asset.json";
 import stationerySuite from "@/assets/portfolio/stationery-suite.png.asset.json";
 import largeFormatPrinter from "@/assets/portfolio/large-format-printer.png.asset.json";
@@ -127,8 +137,8 @@ export const services = [
   {
     name: "Labels & Stickers",
     icon: Tags,
-    image: undefined,
-    imageAlt: undefined,
+    image: herbalDisplay.url,
+    imageAlt: "Printed labels and boxes for a herbal product range",
     description: "Custom shapes, durable materials and colour that stands out.",
   },
   {
@@ -240,6 +250,106 @@ export const products = [
   },
 ];
 export const portfolioProjects = [
+  {
+    name: "Enkuuka promotional van",
+    category: "Branding",
+    image: promoVan.url,
+    description:
+      "Full vehicle branding for an end-of-year Enkuuka promotion, turning a van into a moving event poster.",
+    format: "Vehicle branding",
+    width: 768,
+    height: 512,
+  },
+  {
+    name: "Astela neon sign",
+    category: "Signage",
+    image: astelaNeon.url,
+    description:
+      "An illuminated neon sign that keeps the brand glowing and visible long after dark.",
+    format: "Neon signage",
+    width: 543,
+    height: 724,
+  },
+  {
+    name: "DoctorPlus clinic signage",
+    category: "Signage",
+    image: clinicSignage.url,
+    description:
+      "Outdoor clinic signage set into the landscape for a welcoming, easy-to-find entrance.",
+    format: "Outdoor signage",
+    width: 543,
+    height: 724,
+  },
+  {
+    name: "Cut-out logo signage",
+    category: "Signage",
+    image: signageCutouts.url,
+    description:
+      "Precision cut-out logo lettering for DoctorPlus and Moonlight, ready for wall mounting.",
+    format: "Dimensional lettering",
+    width: 600,
+    height: 656,
+  },
+  {
+    name: "Dapper Dry Cleaners signboard",
+    category: "Signage",
+    image: dryCleanersSign.url,
+    description:
+      "A clean, bold shop signboard that tells passers-by exactly what the business does.",
+    format: "Shop signboard",
+    width: 543,
+    height: 724,
+  },
+  {
+    name: "FAMO Engineering safety gear",
+    category: "Merchandise",
+    image: safetyGear.url,
+    description:
+      "Branded hi-vis vests, helmets and workwear for an engineering crew on site.",
+    format: "Safety wear",
+    width: 768,
+    height: 512,
+  },
+  {
+    name: "Medicine packaging and labels",
+    category: "Packaging",
+    image: coughSyrup.url,
+    description:
+      "Bottle labels and a matching printed carton for a cough syrup, clear, compliant and shelf-ready.",
+    format: "Product packaging",
+    width: 656,
+    height: 600,
+  },
+  {
+    name: "Herbal product display",
+    category: "Packaging",
+    image: herbalDisplay.url,
+    description:
+      "Branded boxes and labels for a herbal remedy range, finished to stand out on the shelf.",
+    format: "Product packaging",
+    width: 543,
+    height: 724,
+  },
+  {
+    name: "Custom printed boxes",
+    category: "Packaging",
+    image: boxPyramid.url,
+    description:
+      "A colourful range of custom printed boxes in different sizes and designs.",
+    format: "Box printing",
+    width: 627,
+    height: 627,
+  },
+  {
+    name: "Gadget shop paper bags",
+    category: "Packaging",
+    image: gadgetBags.url,
+    description:
+      "Full-colour branded carrier bags with QR code and contacts for a phone and gadget shop.",
+    format: "Paper bag branding",
+    width: 768,
+    height: 512,
+  },
   {
     name: "Spice Diana concert truck",
     category: "Branding",
