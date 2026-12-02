@@ -67,7 +67,7 @@ const services = [
   { name: "Custom Packaging", text: "Paper bags, boxes and cups that make every hand-over part of your brand story.", image: workPhotos.businessPackaging },
   { name: "Restaurant Menus", text: "Menus designed to be held, read and remembered, in durable finishes.", image: restaurantMenus.url },
   { name: "Signage & Banners", text: "Flags, shopfront signs and lettering that get you noticed from afar.", image: workPhotos.energyStoreSignage },
-  { name: "Vehicle Branding", text: "Large-format graphics that turn every journey into a moving advert.", image: workPhotos.tileAdhesiveTruck },
+  { name: "Vehicle Branding", text: "Large-format graphics that turn every journey into a moving advert.", image: workPhotos.tunafesTruck },
   { name: "Promotional Merchandise", text: "Tumblers, pens and gifts that keep your brand in everyday use.", image: workPhotos.corporateMerchandise },
   { name: "Corporate Uniforms", text: "Hospitality uniforms and workwear that bring your team’s identity together.", image: workPhotos.hospitalityUniforms },
 ];
@@ -91,13 +91,16 @@ const showcase = [
   { name: "Elgon Bottling truck branding", image: workPhotos.elgonWaterTruck, className: "mosaic-wide" },
   { name: "On the go retail display", image: workPhotos.onTheGoWallDisplay, className: "mosaic-tall" },
   { name: "Restaurant packaging set", image: workPhotos.restaurantPackagingSet, className: "" },
-  { name: "Real Magic truck branding", image: workPhotos.realMagicTruck, className: "" },
+  { name: "Tunafes advertising truck", image: workPhotos.tunafesTruck, className: "" },
+  { name: "Splash Kachupa event tent", image: workPhotos.brandedEventTent, className: "mosaic-wide" },
+  { name: "Promotional banners and flags", image: workPhotos.bannersFlagsLineup, className: "" },
+  { name: "Tile adhesive shop display", image: workPhotos.tileAdhesiveDisplay, className: "mosaic-tall" },
   { name: "Hospitality uniforms", image: workPhotos.hospitalityUniforms, className: "mosaic-wide" },
   { name: "Corporate waistcoats", image: workPhotos.corporateWaistcoats, className: "mosaic-tall" },
   { name: "Branded paper bags", image: workPhotos.paperBags, className: "" },
-  { name: "Company workwear", image: workPhotos.workwear, className: "" },
+  { name: "Branded safety gear", image: workPhotos.uipeSafetyGear, className: "" },
   { name: "Kwanjula gift packaging", image: workPhotos.kwanjulaPackaging, className: "mosaic-wide" },
-  { name: "Business packaging", image: workPhotos.businessPackaging, className: "" },
+  { name: "Beblu pizza boxes", image: workPhotos.pizzaBoxBranding, className: "" },
   { name: "Corporate merchandise", image: workPhotos.corporateMerchandise, className: "" },
 ];
 

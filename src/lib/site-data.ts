@@ -65,6 +65,15 @@ import tshirtPrinting from "@/assets/portfolio/tshirt-printing.png.asset.json";
 import takeawayPackaging from "@/assets/portfolio/takeaway-packaging.png.asset.json";
 import pharmacyBag from "@/assets/portfolio/pharmacy-bag.png.asset.json";
 import concertTruck from "@/assets/portfolio/concert-truck.png.asset.json";
+import brandedEventTent from "@/assets/portfolio/branded-event-tent.png.asset.json";
+import tileAdhesiveDisplay from "@/assets/portfolio/tile-adhesive-display.png.asset.json";
+import pizzaBoxBranding from "@/assets/portfolio/pizza-box-branding.png.asset.json";
+import whiteGiftBags from "@/assets/portfolio/white-gift-bags.png.asset.json";
+import famoSafetyGear from "@/assets/portfolio/famo-safety-gear.png.asset.json";
+import printerServicing from "@/assets/portfolio/printer-servicing.png.asset.json";
+import bannersFlagsLineup from "@/assets/portfolio/banners-flags-lineup.png.asset.json";
+import tunafesTruck from "@/assets/portfolio/tunafes-truck.png.asset.json";
+import uipeSafetyGear from "@/assets/portfolio/uipe-safety-gear.png.asset.json";
 import yellowBag from "@/assets/portfolio/yellow-shopping-bag.png.asset.json";
 
 export const workPhotos = {
@@ -87,6 +96,15 @@ export const workPhotos = {
   businessPackaging: businessPackaging.url,
   bluePackaging: bluePackaging.url,
   ceramicMug: ceramicMug.url,
+  brandedEventTent: brandedEventTent.url,
+  tileAdhesiveDisplay: tileAdhesiveDisplay.url,
+  pizzaBoxBranding: pizzaBoxBranding.url,
+  whiteGiftBags: whiteGiftBags.url,
+  famoSafetyGear: famoSafetyGear.url,
+  printerServicing: printerServicing.url,
+  bannersFlagsLineup: bannersFlagsLineup.url,
+  tunafesTruck: tunafesTruck.url,
+  uipeSafetyGear: uipeSafetyGear.url,
 };
 
 export const studio = signage.url;
@@ -255,6 +273,96 @@ export const products = [
   },
 ];
 export const portfolioProjects = [
+  {
+    name: "Splash Kachupa event tent and backdrop",
+    category: "Branding",
+    image: brandedEventTent.url,
+    description:
+      "A branded pop-up tent, counter and wall backdrop that turn a product launch into a full brand experience.",
+    format: "Event branding",
+    width: 762,
+    height: 516,
+  },
+  {
+    name: "Tile adhesive shop display",
+    category: "Signage",
+    image: tileAdhesiveDisplay.url,
+    description:
+      "A branded shelf display with a printed header board that sells the product right at the point of purchase.",
+    format: "Point-of-sale display",
+    width: 543,
+    height: 724,
+  },
+  {
+    name: "Beblu pizza box branding",
+    category: "Packaging",
+    image: pizzaBoxBranding.url,
+    description:
+      "Printed pizza boxes that carry the restaurant's brand to every door.",
+    format: "Food packaging",
+    width: 620,
+    height: 635,
+  },
+  {
+    name: "Branded white gift bags",
+    category: "Packaging",
+    image: whiteGiftBags.url,
+    description:
+      "Clean white paper gift bags printed with the client's logo for events and retail.",
+    format: "Paper bags",
+    width: 554,
+    height: 710,
+  },
+  {
+    name: "FAMO Engineering branded safety gear",
+    category: "Merchandise",
+    image: famoSafetyGear.url,
+    description:
+      "Reflective workwear and helmets branded for an engineering crew on site.",
+    format: "Branded safety wear",
+    width: 768,
+    height: 512,
+  },
+  {
+    name: "Office printer servicing",
+    category: "Printing",
+    image: printerServicing.url,
+    description:
+      "Our technician servicing an office printer so your daily printing keeps running smoothly.",
+    format: "Printer support",
+    width: 768,
+    height: 512,
+  },
+  {
+    name: "Promotional banners and flags",
+    category: "Signage",
+    image: bannersFlagsLineup.url,
+    description:
+      "A lineup of roll-up banners and feather flags printed for outdoor and indoor promotions.",
+    format: "Banners & flags",
+    width: 768,
+    height: 512,
+  },
+  {
+    name: "Tunafes advertising truck",
+    category: "Branding",
+    image: tunafesTruck.url,
+    description:
+      "Full truck branding that turns every delivery route into a moving advert.",
+    format: "Vehicle branding",
+    width: 1016,
+    height: 387,
+  },
+  {
+    name: "UIPE corporate safety gear",
+    category: "Merchandise",
+    image: uipeSafetyGear.url,
+    description:
+      "A matching set of branded coveralls, reflector vests and helmets for a corporate team.",
+    format: "Branded safety wear",
+    width: 768,
+    height: 512,
+  },
   {
     name: "Travel roll-up banners",
     category: "Printing",
