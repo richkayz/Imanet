@@ -41,6 +41,16 @@ import cafeShopfrontSignage from "@/assets/portfolio/cafe-shopfront-signage.asse
 import energyStoreSignage from "@/assets/portfolio/energy-store-signage.asset.json";
 import onTheGoWallDisplay from "@/assets/portfolio/on-the-go-wall-display.asset.json";
 import menuBookCollection from "@/assets/portfolio/menu-book-collection.asset.json";
+import receptionSign from "@/assets/portfolio/reception-sign.png.asset.json";
+import stationerySuite from "@/assets/portfolio/stationery-suite.png.asset.json";
+import largeFormatPrinter from "@/assets/portfolio/large-format-printer.png.asset.json";
+import gentsHubSignage from "@/assets/portfolio/gents-hub-signage.png.asset.json";
+import schoolSignboard from "@/assets/portfolio/school-signboard.png.asset.json";
+import tshirtPrinting from "@/assets/portfolio/tshirt-printing.png.asset.json";
+import takeawayPackaging from "@/assets/portfolio/takeaway-packaging.png.asset.json";
+import pharmacyBag from "@/assets/portfolio/pharmacy-bag.png.asset.json";
+import concertTruck from "@/assets/portfolio/concert-truck.png.asset.json";
+import yellowBag from "@/assets/portfolio/yellow-shopping-bag.png.asset.json";
 
 export const workPhotos = {
   globalPaintsTruck: globalPaintsTruck.url,
@@ -89,8 +99,8 @@ export const services = [
   {
     name: "Large Format Printing",
     icon: Printer,
-    image: wedding.url,
-    imageAlt: "A large printed roll-up banner at a wedding",
+    image: largeFormatPrinter.url,
+    imageAlt: "Large format printer producing a full-colour ice cream banner",
     description: "Roll-up banners, billboards, wall graphics and backdrops printed big, bold and sharp.",
   },
   {
@@ -124,8 +134,8 @@ export const services = [
   {
     name: "Signage & Banners",
     icon: Flag,
-    image: energyStoreSignage.url,
-    imageAlt: "Illuminated ENERGY signage inside a convenience store",
+    image: gentsHubSignage.url,
+    imageAlt: "Installing The Gent's Hub shopfront signage",
     description: "Big ideas made visible, from shopfronts to event displays.",
   },
   {
@@ -161,7 +171,7 @@ export const products = [
   {
     name: "Business cards & stationery",
     category: "Printing",
-    image: brochure.url,
+    image: stationerySuite.url,
     description: "Make every introduction count with beautifully finished brand essentials.",
     detail: "Premium paper · Full colour",
   },
@@ -230,6 +240,106 @@ export const products = [
   },
 ];
 export const portfolioProjects = [
+  {
+    name: "Spice Diana concert truck",
+    category: "Branding",
+    image: concertTruck.url,
+    description:
+      "Event truck branding that keeps a concert promotion visible long after sunset.",
+    format: "Truck branding",
+    width: 834,
+    height: 472,
+  },
+  {
+    name: "Corporate stationery suite",
+    category: "Printing",
+    image: stationerySuite.url,
+    description:
+      "Letterheads, business cards, envelopes and folders finished in one consistent identity.",
+    format: "Stationery printing",
+    width: 669,
+    height: 588,
+  },
+  {
+    name: "Large format banner production",
+    category: "Printing",
+    image: largeFormatPrinter.url,
+    description:
+      "A full-colour dessert banner coming off our large format printer, sharp and vibrant at full size.",
+    format: "Large format printing",
+    width: 543,
+    height: 724,
+  },
+  {
+    name: "Custom T-shirt printing",
+    category: "Merchandise",
+    image: tshirtPrinting.url,
+    description:
+      "Bold printed T-shirts for teams, campaigns and events, produced in our studio.",
+    format: "T-shirt printing",
+    width: 519,
+    height: 759,
+  },
+  {
+    name: "Gent's Hub shopfront signage",
+    category: "Signage",
+    image: gentsHubSignage.url,
+    description:
+      "Shopfront signage fabricated and installed on site for a clean, confident storefront.",
+    format: "Shopfront signage",
+    width: 836,
+    height: 471,
+  },
+  {
+    name: "School ICT laboratory signboard",
+    category: "Signage",
+    image: schoolSignboard.url,
+    description:
+      "A durable outdoor signboard for a school's ICT laboratory, built for clear, lasting identification.",
+    format: "Outdoor signboard",
+    width: 768,
+    height: 512,
+  },
+  {
+    name: "Glossy reception sign",
+    category: "Signage",
+    image: receptionSign.url,
+    description:
+      "A glossy branded reception sign that greets visitors with a polished first impression.",
+    format: "Reception signage",
+    width: 543,
+    height: 724,
+  },
+  {
+    name: "Premium takeaway packaging",
+    category: "Packaging",
+    image: takeawayPackaging.url,
+    description:
+      "Branded takeaway boxes, cups and bags that carry a restaurant's identity out the door.",
+    format: "Takeaway packaging",
+    width: 627,
+    height: 627,
+  },
+  {
+    name: "Pharmacy prescription bag",
+    category: "Packaging",
+    image: pharmacyBag.url,
+    description:
+      "Branded paper prescription bags for a pharmacy, practical and professional at the counter.",
+    format: "Paper bag branding",
+    width: 768,
+    height: 512,
+  },
+  {
+    name: "Yellow branded shopping bag",
+    category: "Packaging",
+    image: yellowBag.url,
+    description:
+      "A bright branded shopping bag that turns every purchase into a walking advert.",
+    format: "Paper bag branding",
+    width: 604,
+    height: 652,
+  },
   {
     name: "Global Paints fleet truck",
     category: "Branding",
