@@ -12,3 +12,8 @@
 - [x] Improve search metadata and business information for public pages.
 - [x] Install a router-derived sitemap and declare it to crawlers.
 - [x] Verify page metadata and sitemap; document the future domain update.
+
+- [x] Add owner positioning copy: bold statement band, Who we are, Why businesses choose us, Who we serve, hero slogan.
+
+## Open — waiting on the owner
+- [ ] Add IT & tech support as a service once the owner lists the exact IT services offered (owner will supply later).

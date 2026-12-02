@@ -437,3 +437,61 @@ export function pageHead(title: string, description: string, path: string) {
     links: [{ rel: "canonical", href: siteUrl(path) }],
   };
 }
+
+// Owner-supplied positioning copy (Dec 2026) — shared by the homepage and About page.
+export const slogan = "High Impact Quality. Everyday Reliability. Highly Affordable";
+
+export const statement = {
+  headline: "We Don’t Just Build Your Brand, We Dress It, Wrap It, Protect It, and Power It.",
+  body: "We believe a great business should look as sharp on the highway as it does in the boardroom and run just as smoothly behind the scenes. Why juggle five different vendors when one powerhouse partner can handle your entire business presence from start to finish?",
+};
+
+export const whoWeAre = {
+  headline: "Creators, builders and tech problem solvers.",
+  body: [
+    "We are a team of creators, builders, and tech problem solvers based in Kampala. We give businesses a single, reliable partner they can trust for quality, speed, and innovation.",
+    "Whether you are launching a new product, putting a fleet on the road, outfitting your crew, or upgrading your digital backbone, we bridge the gap between how your brand looks and how your business operates.",
+  ],
+};
+
+export const differentiators = [
+  {
+    title: "One Roof, Zero Headaches",
+    text: "Consistent colors, reliable timelines, and a single point of contact across your physical branding, gear, and tech.",
+  },
+  {
+    title: "Built for the Real World",
+    text: "From tough road conditions to busy work sites and demanding networks, everything we deliver is made to perform.",
+  },
+  {
+    title: "Results Over Fluff",
+    text: "We focus on practical quality — durable prints, comfortable fabrics, sturdy boxes, and uptime you can count on.",
+  },
+];
+
+export const audienceSegments = [
+  {
+    title: "Fleet Operators & Delivery Companies",
+    text: "Turn trucks and vans into high-impact moving billboards while keeping drivers sharp in branded uniforms.",
+  },
+  {
+    title: "Manufacturing, Construction & Engineering",
+    text: "Compliant, heavy-duty safety wear, durable workwear, and rock-solid IT infrastructure to keep operations running without downtime.",
+  },
+  {
+    title: "Product-Driven Businesses",
+    text: "Standout packaging, cohesive brand identity, and reliable tech systems from warehouse to checkout.",
+  },
+  {
+    title: "Growing Corporate Offices & Service Providers",
+    text: "Upgrade your visual identity, outfit front-line staff, and secure your networks and daily tech workflows.",
+  },
+  {
+    title: "Schools, Hotels & Organizations",
+    text: "Unified staff uniforms, clear signage, branded materials, and dependable IT support.",
+  },
+  {
+    title: "Startups & Emerging Entrepreneurs",
+    text: "Launch looking established from day one — without the stress of managing six separate suppliers.",
+  },
+];

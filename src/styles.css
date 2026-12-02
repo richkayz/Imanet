@@ -2559,3 +2559,23 @@ main { overflow-x: clip; }
 }
 .nav-link[data-active="true"] { background: var(--ink); }
 .contact-band-actions > a:first-child { background: var(--orange); color: var(--ink); }
+
+/* Owner positioning copy (Dec 2026): statement band, why-us list, who-we-serve list */
+.ed-statement { padding: 108px 0 20px; }
+.ed-statement-inner { display: grid; grid-template-columns: 1.12fr 0.88fr; gap: 72px; align-items: end; }
+.ed-statement-head {
+  font-size: clamp(31px, 4.5vw, 64px); line-height: 1.06; font-weight: 800;
+  letter-spacing: -0.04em; margin: 0; color: var(--ink);
+}
+.ed-statement-head em { color: var(--orange); }
+.ed-statement-body { font-size: 17px; line-height: 1.85; color: var(--muted-foreground); margin: 0; padding-bottom: 12px; }
+.pillar-list.stacked { grid-template-columns: 1fr; gap: 30px; }
+.serve-title { font-size: clamp(26px, 3.2vw, 44px); max-width: 26ch; margin-bottom: 8px; }
+.type-list.compact li { grid-template-columns: 1.15fr 0.85fr; padding: 22px 0; }
+.type-list.compact h3 { font-size: clamp(20px, 2.4vw, 30px); letter-spacing: -0.025em; }
+.ed-kicker-slogan { letter-spacing: 1.5px; }
+@media (max-width: 900px) {
+  .ed-statement { padding: 70px 0 10px; }
+  .ed-statement-inner { grid-template-columns: 1fr; gap: 24px; }
+  .type-list.compact li { grid-template-columns: 1fr; gap: 10px; }
+}

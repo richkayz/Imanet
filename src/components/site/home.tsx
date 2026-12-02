@@ -19,7 +19,17 @@ import {
   AccordionItem,
   AccordionTrigger,
 } from "@/components/ui/accordion";
-import { products, heroPhoto, bambooPhoto, workPhotos, whatsapp } from "@/lib/site-data";
+import {
+  audienceSegments,
+  bambooPhoto,
+  differentiators,
+  heroPhoto,
+  products,
+  slogan,
+  statement,
+  workPhotos,
+  whatsapp,
+} from "@/lib/site-data";
 import restaurantMenus from "@/assets/portfolio/restaurant-menus.asset.json";
 import wedding from "@/assets/portfolio/wedding-display.asset.json";
 import tumbler from "@/assets/portfolio/branded-tumbler.asset.json";
@@ -62,20 +72,6 @@ const services = [
   { name: "Corporate Uniforms", text: "Hospitality uniforms and workwear that bring your team’s identity together.", image: workPhotos.hospitalityUniforms },
 ];
 
-const pillars = [
-  { title: "Speed", text: "Realistic, reliable turnaround so your print arrives when you need it." },
-  { title: "Quality", text: "Premium materials and careful finishing at transparent prices." },
-  { title: "Expertise", text: "A Kampala team that knows print, packaging and branding inside out." },
-  { title: "Innovation", text: "Modern equipment and fresh ideas that help your brand stand out." },
-];
-
-const audiences = [
-  { title: "Hotels & Hospitality", text: "Room collateral, signage and guest amenities." },
-  { title: "Restaurants & Cafés", text: "Menus, cups, bags and boxes for every table." },
-  { title: "Events & Exhibitions", text: "Roll-ups, flags and displays for the big day." },
-  { title: "Corporate & Enterprises", text: "Stationery, profiles and gifts, consistently on-brand." },
-];
-
 const branding = [
   { title: "Logo Design", text: "A distinctive mark with variations ready for print and screen." },
   { title: "Brand Identity", text: "Colours, type and stationery brought together as one system." },
@@ -111,8 +107,8 @@ export function HomePage() {
       <section className="ed-hero">
         <div className="container ed-hero-grid">
           <div className="ed-hero-copy fade-in">
-            <span className="ed-kicker">
-              <span className="ed-dot" /> IMANET Concepts · Ideas made tangible
+            <span className="ed-kicker ed-kicker-slogan">
+              <span className="ed-dot" /> {slogan}
             </span>
             <h1>
               We make
@@ -181,6 +177,13 @@ export function HomePage() {
           ))}
         </div>
       </div>
+
+      <section className="ed-statement">
+        <div className="container ed-statement-inner">
+          <h2 className="ed-statement-head">{statement.headline}</h2>
+          <p className="ed-statement-body">{statement.body}</p>
+        </div>
+      </section>
 
       <section className="app-shortcuts container" aria-label="Service shortcuts">
         {shortcuts.map((s) => (
@@ -303,8 +306,8 @@ export function HomePage() {
             <h2 className="ed-title">
               Why businesses <em>choose us.</em>
             </h2>
-            <div className="pillar-list">
-              {pillars.map((p, i) => (
+            <div className="pillar-list stacked">
+              {differentiators.map((p, i) => (
                 <div key={p.title}>
                   <span>{String(i + 1).padStart(2, "0")}</span>
                   <h3>{p.title}</h3>
@@ -350,8 +353,12 @@ export function HomePage() {
       <section className="ed-section">
         <div className="container">
           <span className="eyebrow home-heading">Who we serve</span>
-          <ul className="type-list">
-            {audiences.map((a) => (
+          <h2 className="ed-title serve-title">
+            From fast-growing startups to heavy-duty industry leaders —{" "}
+            <em>if you’re building something real, we’re built for you.</em>
+          </h2>
+          <ul className="type-list compact">
+            {audienceSegments.map((a) => (
               <li key={a.title}>
                 <h3>{a.title}</h3>
                 <p>{a.text}</p>

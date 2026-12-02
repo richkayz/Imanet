@@ -2,15 +2,23 @@ import { Link } from "@tanstack/react-router";
 import {
   ArrowRight,
   ArrowUpRight,
+  Building2,
   Check,
-  HeartHandshake,
-  Palette,
-  ShieldCheck,
+  HardHat,
+  Target,
 } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import { services, studio } from "@/lib/site-data";
+import {
+  audienceSegments,
+  differentiators,
+  services,
+  studio,
+  whoWeAre,
+} from "@/lib/site-data";
 import { slugify } from "@/lib/details";
 import { ContactBand, PageIntro } from "./shared";
+
+const differentiatorIcons = [Building2, HardHat, Target];
 
 export function ServicesPage() {
   return (
@@ -50,9 +58,9 @@ export function ServicesPage() {
 export function AboutPage() {
   return (
     <>
-      <PageIntro label="About us" title="Good people. Beautiful print.">
-        We’re IMANET Concepts — your Kampala-based printing and branding partner. We care about your
-        business, your ideas and every little detail.
+      <PageIntro label="About us" title="We don’t just build your brand.">
+        We dress it, wrap it, protect it, and power it. One powerhouse partner for your entire
+        business presence, from start to finish.
       </PageIntro>
       <section className="section">
         <div className="container about-block">
@@ -65,22 +73,11 @@ export function AboutPage() {
             loading="lazy"
           />
           <div className="about-copy">
-            <span className="eyebrow">ROOTED IN KAMPALA</span>
-            <h2>
-              Built around your brand.
-              <br />
-              Finished with care.
-            </h2>
-            <p>
-              Behind every business is a story worth telling. Our role is to help you tell yours
-              through considered design, thoughtfully selected materials and beautifully produced
-              print.
-            </p>
-            <p>
-              Our team brings hands-on print and branding experience to projects of every size. We
-              combine commercial and digital printing with packaging, large-format graphics and
-              merchandise to keep your identity consistent.
-            </p>
+            <span className="eyebrow">WHO WE ARE</span>
+            <h2>{whoWeAre.headline}</h2>
+            {whoWeAre.body.map((para) => (
+              <p key={para}>{para}</p>
+            ))}
             <div className="about-points">
               <span>
                 <Check />
@@ -101,36 +98,39 @@ export function AboutPage() {
       </section>
       <section className="section section-soft">
         <div className="container">
-          <span className="eyebrow">WHAT MATTERS TO US</span>
-          <h2 className="section-title">The details make the difference.</h2>
+          <span className="eyebrow">WHY BUSINESSES CHOOSE US</span>
+          <h2 className="section-title">Results over fluff.</h2>
           <div className="value-grid">
-            {[
-              {
-                icon: ShieldCheck,
-                name: "A commitment to quality",
-                text: "We consider the paper, the colour, the feel and the finish. Every choice is made to reflect your brand at its best.",
-              },
-              {
-                icon: Palette,
-                name: "The right capabilities",
-                text: "From business stationery to retail packaging and visual displays, our production approach adapts to your project.",
-              },
-              {
-                icon: HeartHandshake,
-                name: "People-first partnerships",
-                text: "We listen before we print. Honest advice and clear conversations help turn your ideas into something you’re proud of.",
-              },
-            ].map((value) => (
-              <div key={value.name}>
-                <value.icon />
-                <h3>{value.name}</h3>
-                <p>{value.text}</p>
-              </div>
-            ))}
+            {differentiators.map((value, i) => {
+              const Icon = differentiatorIcons[i] ?? Building2;
+              return (
+                <div key={value.title}>
+                  <Icon />
+                  <h3>{value.title}</h3>
+                  <p>{value.text}</p>
+                </div>
+              );
+            })}
           </div>
         </div>
       </section>
       <section className="section">
+        <div className="container">
+          <span className="eyebrow">WHO WE SERVE</span>
+          <h2 className="section-title">
+            From fast-growing startups to heavy-duty industry leaders.
+          </h2>
+          <ul className="type-list compact">
+            {audienceSegments.map((a) => (
+              <li key={a.title}>
+                <h3>{a.title}</h3>
+                <p>{a.text}</p>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </section>
+      <section className="section section-soft">
         <div className="container">
           <span className="eyebrow">FROM FIRST IDEA TO FINAL FINISH</span>
           <h2 className="section-title">A considered process. A better result.</h2>
