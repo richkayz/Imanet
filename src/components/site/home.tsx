@@ -1,3 +1,4 @@
+import { useEffect, useState } from "react";
 import { Link } from "@tanstack/react-router";
 import {
   ArrowDown,
@@ -9,6 +10,8 @@ import {
   Gift,
   Palette,
   MessageCircle,
+  Pause,
+  Play,
   Printer,
   Truck,
 } from "lucide-react";
@@ -23,7 +26,6 @@ import {
   audienceSegments,
   bambooPhoto,
   differentiators,
-  heroPhoto,
   products,
   slogan,
   statement,
@@ -31,7 +33,6 @@ import {
   whatsapp,
 } from "@/lib/site-data";
 import restaurantMenus from "@/assets/portfolio/restaurant-menus.asset.json";
-import wedding from "@/assets/portfolio/wedding-display.asset.json";
 import tumbler from "@/assets/portfolio/branded-tumbler.asset.json";
 import { ContactBand, ProductCard } from "./shared";
 
@@ -62,13 +63,13 @@ const shortcuts = [
 ];
 
 const services = [
-  { name: "Corporate Branding", text: "One consistent identity across your stationery, uniforms, vehicles, merchandise and spaces.", image: workPhotos.corporateMerchandise },
-  { name: "Large Format Printing", text: "Roll-ups, billboards, backdrops and wall graphics printed big, bold and sharp.", image: wedding.url },
-  { name: "Custom Packaging", text: "Paper bags, boxes and cups that make every hand-over part of your brand story.", image: workPhotos.businessPackaging },
+  { name: "Corporate Branding", text: "One consistent identity across your stationery, uniforms, vehicles, merchandise and spaces.", image: workPhotos.stationerySuite },
+  { name: "Large Format Printing", text: "Roll-ups, billboards, backdrops and wall graphics printed big, bold and sharp.", image: workPhotos.largeFormatPrinter },
+  { name: "Custom Packaging", text: "Paper bags, boxes and cups that make every hand-over part of your brand story.", image: workPhotos.boxPyramid },
   { name: "Restaurant Menus", text: "Menus designed to be held, read and remembered, in durable finishes.", image: restaurantMenus.url },
-  { name: "Signage & Banners", text: "Flags, shopfront signs and lettering that get you noticed from afar.", image: workPhotos.energyStoreSignage },
+  { name: "Signage & Banners", text: "Flags, shopfront signs and lettering that get you noticed from afar.", image: workPhotos.bannersFlagsLineup },
   { name: "Vehicle Branding", text: "Large-format graphics that turn every journey into a moving advert.", image: workPhotos.tunafesTruck },
-  { name: "Promotional Merchandise", text: "Tumblers, pens and gifts that keep your brand in everyday use.", image: workPhotos.corporateMerchandise },
+  { name: "Promotional Merchandise", text: "Tumblers, pens and gifts that keep your brand in everyday use.", image: workPhotos.whiteGiftBags },
   { name: "Corporate Uniforms", text: "Hospitality uniforms and workwear that bring your team’s identity together.", image: workPhotos.hospitalityUniforms },
 ];
 
@@ -90,14 +91,14 @@ const faqs = [
 const showcase = [
   { name: "Elgon Bottling truck branding", image: workPhotos.elgonWaterTruck, className: "mosaic-wide" },
   { name: "On the go retail display", image: workPhotos.onTheGoWallDisplay, className: "mosaic-tall" },
-  { name: "Restaurant packaging set", image: workPhotos.restaurantPackagingSet, className: "" },
+  { name: "Astela neon sign", image: workPhotos.astelaNeon, className: "" },
   { name: "Tunafes advertising truck", image: workPhotos.tunafesTruck, className: "" },
   { name: "Splash Kachupa event tent", image: workPhotos.brandedEventTent, className: "mosaic-wide" },
-  { name: "Promotional banners and flags", image: workPhotos.bannersFlagsLineup, className: "" },
+  { name: "Premium takeaway packaging", image: workPhotos.takeawayPackaging, className: "" },
   { name: "Tile adhesive shop display", image: workPhotos.tileAdhesiveDisplay, className: "mosaic-tall" },
   { name: "Hospitality uniforms", image: workPhotos.hospitalityUniforms, className: "mosaic-wide" },
   { name: "Corporate waistcoats", image: workPhotos.corporateWaistcoats, className: "mosaic-tall" },
-  { name: "Branded paper bags", image: workPhotos.paperBags, className: "" },
+  { name: "FAMO Engineering safety gear", image: workPhotos.famoSafetyGear, className: "" },
   { name: "Branded safety gear", image: workPhotos.uipeSafetyGear, className: "" },
   { name: "Kwanjula gift packaging", image: workPhotos.kwanjulaPackaging, className: "mosaic-wide" },
   { name: "Beblu pizza boxes", image: workPhotos.pizzaBoxBranding, className: "" },
@@ -105,6 +106,10 @@ const showcase = [
 ];
 
 export function HomePage() {
+  const [ribbonPlaying, setRibbonPlaying] = useState(false);
+  useEffect(() => {
+    setRibbonPlaying(!window.matchMedia("(prefers-reduced-motion: reduce)").matches);
+  }, []);
   return (
     <>
       <section className="ed-hero">
@@ -149,13 +154,13 @@ export function HomePage() {
               ))}
             </dl>
           </div>
-          <div className="ed-hero-visual" aria-hidden="false">
-            <figure className="ed-frame ed-frame-main ed-frame-cut">
+          <div className="ed-hero-visual">
+            <figure className="ed-frame ed-frame-main ed-hero-photo">
               <img
-                src={heroPhoto}
-                alt="A Global Paints branded truck beside matching blue cups, a takeaway box and a paper bag printed Celebrating 50 Years"
-                width={1744}
-                height={1185}
+                src={workPhotos.concertTruck}
+                alt="A Spice Diana concert truck fully wrapped in bold branded graphics at dusk"
+                width={1600}
+                height={1000}
                 fetchPriority="high"
               />
             </figure>
@@ -170,21 +175,42 @@ export function HomePage() {
         </a>
       </section>
 
-      <div className="ed-ribbon" aria-hidden="true">
-        <div className="ed-ribbon-track">
-          {ribbon.map((r) => (
-            <span key={r}>
-              {r}
-              <i>✦</i>
-            </span>
+      <div className="ed-ribbon" aria-label="Our services">
+        <div className={`ed-ribbon-track${ribbonPlaying ? "" : " is-paused"}`}>
+          {[0, 1].map((copy) => (
+            <div className="ed-ribbon-group" key={copy} aria-hidden={copy === 1}>
+              {ribbon.map((r) => (
+                <span key={r}>
+                  {r}
+                  <i>✦</i>
+                </span>
+              ))}
+            </div>
           ))}
         </div>
+        <button
+          type="button"
+          className="ed-ribbon-toggle"
+          onClick={() => setRibbonPlaying((p) => !p)}
+          aria-label={ribbonPlaying ? "Pause scrolling services" : "Play scrolling services"}
+        >
+          {ribbonPlaying ? <Pause /> : <Play />}
+        </button>
       </div>
 
       <section className="ed-statement">
         <div className="container ed-statement-inner">
           <h2 className="ed-statement-head">{statement.headline}</h2>
-          <p className="ed-statement-body">{statement.body}</p>
+          <div className="ed-statement-side">
+            <p className="ed-statement-body">{statement.body}</p>
+            <figure className="ed-statement-photo">
+              <img
+                src={workPhotos.brandedEventTent}
+                alt="A fully branded Splash Kachupa event tent produced by IMANET Concepts"
+                loading="lazy"
+              />
+            </figure>
+          </div>
         </div>
       </section>
 

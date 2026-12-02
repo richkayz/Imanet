@@ -105,6 +105,12 @@ export const workPhotos = {
   bannersFlagsLineup: bannersFlagsLineup.url,
   tunafesTruck: tunafesTruck.url,
   uipeSafetyGear: uipeSafetyGear.url,
+  concertTruck: concertTruck.url,
+  stationerySuite: stationerySuite.url,
+  largeFormatPrinter: largeFormatPrinter.url,
+  boxPyramid: boxPyramid.url,
+  astelaNeon: astelaNeon.url,
+  takeawayPackaging: takeawayPackaging.url,
 };
 
 export const studio = signage.url;
