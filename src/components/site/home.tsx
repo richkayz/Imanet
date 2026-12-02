@@ -34,6 +34,7 @@ import {
 } from "@/lib/site-data";
 import restaurantMenus from "@/assets/portfolio/restaurant-menus.asset.json";
 import menuShowcase from "@/assets/portfolio/menu-book-showcase.jpg.asset.json";
+import statementPhoto from "@/assets/portfolio/tshirt-printing-studio.png.asset.json";
 import tumbler from "@/assets/portfolio/branded-tumbler.asset.json";
 import { ContactBand, ProductCard } from "./shared";
 
@@ -206,8 +207,8 @@ export function HomePage() {
             <p className="ed-statement-body">{statement.body}</p>
             <figure className="ed-statement-photo">
               <img
-                src={workPhotos.brandedEventTent}
-                alt="A fully branded Splash Kachupa event tent produced by IMANET Concepts"
+                src={statementPhoto.url}
+                alt="T-shirt printing in the IMANET Concepts studio"
                 loading="lazy"
               />
             </figure>
