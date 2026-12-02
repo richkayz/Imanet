@@ -2126,9 +2126,9 @@ em, .ed-hero em { font-family: var(--font-serif); font-style: italic; font-weigh
 
 /* Ribbon transition */
 .ed-ribbon {
-  position: relative; z-index: 2; margin-top: -46px; overflow: hidden;
+  position: relative; z-index: 2; margin-top: 0; overflow: hidden;
   background: var(--primary); color: var(--inverse);
-  transform: rotate(-2deg) scale(1.04); padding: 18px 0;
+  padding: 18px 0;
   box-shadow: 0 20px 40px -20px oklch(0.12 0.05 266 / 0.6);
 }
 .ed-ribbon-track { display: flex; gap: 36px; justify-content: center; white-space: nowrap; font-size: clamp(16px, 2vw, 24px); font-weight: 700; letter-spacing: -0.01em; }
