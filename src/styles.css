@@ -2598,3 +2598,27 @@ main { overflow-x: clip; }
 .ed-statement-side { display: grid; gap: 28px; }
 .ed-statement-photo { margin: 0; border-radius: 24px; overflow: hidden; aspect-ratio: 16 / 10; border-bottom: 4px solid var(--orange); }
 .ed-statement-photo img { width: 100%; height: 100%; object-fit: cover; display: block; }
+
+/* Homepage polish: tighter hero, richer image treatment */
+.ed-hero h1 { font-size: clamp(44px, 6vw, 88px); line-height: 0.98; margin: 22px 0 22px; }
+.ed-hero-grid { grid-template-columns: 0.9fr 1.3fr; gap: 56px; }
+.ed-hero-photo { inset: 2% 2% 6% 4%; border-radius: 32px; outline: 1px solid color-mix(in oklab, var(--orange) 40%, transparent); outline-offset: 10px; }
+.ed-hero-photo::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, transparent 60%, oklch(0 0 0 / 0.28)); pointer-events: none; }
+.ed-section { padding: 104px 0; }
+.numbered-row-with-photo { padding-block: 22px; transition: background 0.3s, padding 0.3s; border-radius: 18px; }
+.numbered-row-with-photo:hover { background: var(--paper); padding-inline: 16px; }
+.numbered-row-with-photo img { border-radius: 14px; box-shadow: 0 14px 30px -18px oklch(0 0 0 / 0.5); }
+.mosaic { grid-auto-rows: 260px; gap: 18px; }
+.mosaic-item { border-radius: 24px; box-shadow: 0 24px 48px -30px oklch(0 0 0 / 0.55); }
+.mosaic-item::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, transparent 55%, oklch(0 0 0 / 0.45)); pointer-events: none; }
+.mosaic-item span { z-index: 1; background: oklch(0 0 0 / 0.55); }
+.overlap-stack img { border-radius: 28px; }
+.overlap-front { border-color: var(--background); box-shadow: 0 30px 60px -30px oklch(0 0 0 / 0.6); }
+.ed-statement-photo { box-shadow: 0 30px 60px -34px oklch(0 0 0 / 0.55); }
+@media (max-width: 900px) {
+  .ed-hero-grid { grid-template-columns: 1fr; gap: 36px; }
+  .ed-hero-photo { outline-offset: 6px; border-radius: 22px; }
+  .ed-section { padding: 72px 0; }
+  .mosaic { grid-auto-rows: 170px; gap: 10px; }
+  .numbered-row-with-photo:hover { padding-inline: 0; background: none; }
+}
