@@ -41,6 +41,11 @@ import cafeShopfrontSignage from "@/assets/portfolio/cafe-shopfront-signage.asse
 import energyStoreSignage from "@/assets/portfolio/energy-store-signage.asset.json";
 import onTheGoWallDisplay from "@/assets/portfolio/on-the-go-wall-display.asset.json";
 import menuBookCollection from "@/assets/portfolio/menu-book-collection.asset.json";
+import popupBanner from "@/assets/portfolio/popup-display-banner.png.asset.json";
+import pharmacyTotem from "@/assets/portfolio/pharmacy-totem-sign.png.asset.json";
+import ivytusPackaging from "@/assets/portfolio/ivytus-syrup-packaging.png.asset.json";
+import travelRollups from "@/assets/portfolio/travel-rollup-banners.png.asset.json";
+import schoolDirectional from "@/assets/portfolio/school-directional-sign.png.asset.json";
 import astelaNeon from "@/assets/portfolio/astela-neon-sign.png.asset.json";
 import coughSyrup from "@/assets/portfolio/cough-syrup-packaging.png.asset.json";
 import boxPyramid from "@/assets/portfolio/packaging-box-pyramid.png.asset.json";
@@ -250,6 +255,56 @@ export const products = [
   },
 ];
 export const portfolioProjects = [
+  {
+    name: "Travel roll-up banners",
+    category: "Printing",
+    image: travelRollups.url,
+    description:
+      "A matching pair of pull-up banners for a travel company, sharing its vision, mission and values.",
+    format: "Roll-up banners",
+    width: 600,
+    height: 656,
+  },
+  {
+    name: "Pop-up event display",
+    category: "Printing",
+    image: popupBanner.url,
+    description:
+      "A portable pop-up display banner for a national clean cooking campaign, set up in minutes at any event.",
+    format: "Event display",
+    width: 610,
+    height: 645,
+  },
+  {
+    name: "Pharmacy totem sign",
+    category: "Signage",
+    image: pharmacyTotem.url,
+    description:
+      "A freestanding pharmacy totem sign listing its agent banking partners and welcoming customers in.",
+    format: "Totem signage",
+    width: 498,
+    height: 790,
+  },
+  {
+    name: "School directional sign",
+    category: "Signage",
+    image: schoolDirectional.url,
+    description:
+      "A lit directional sign that guides visitors to the school, day and night.",
+    format: "Directional signage",
+    width: 543,
+    height: 724,
+  },
+  {
+    name: "Ivytus syrup packaging",
+    category: "Packaging",
+    image: ivytusPackaging.url,
+    description:
+      "A printed carton and bottle label for a cough syrup, designed as one consistent product range.",
+    format: "Product packaging",
+    width: 768,
+    height: 512,
+  },
   {
     name: "Enkuuka promotional van",
     category: "Branding",
