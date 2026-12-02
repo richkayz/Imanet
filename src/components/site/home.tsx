@@ -33,6 +33,7 @@ import {
   whatsapp,
 } from "@/lib/site-data";
 import restaurantMenus from "@/assets/portfolio/restaurant-menus.asset.json";
+import menuShowcase from "@/assets/portfolio/menu-book-showcase.jpg.asset.json";
 import tumbler from "@/assets/portfolio/branded-tumbler.asset.json";
 import { ContactBand, ProductCard } from "./shared";
 
@@ -256,10 +257,10 @@ export function HomePage() {
             </div>
             <figure className="ed-showcase-frame">
               <img
-                src={workPhotos.menuBookCollection}
+                src={menuShowcase.url}
                 alt="An open restaurant menu book with gold corners and full-colour food photography, resting on a stack of bound menus"
                 width={720}
-                height={1280}
+                height={882}
                 loading="lazy"
               />
             </figure>
