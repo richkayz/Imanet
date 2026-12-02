@@ -36,6 +36,8 @@ import restaurantMenus from "@/assets/portfolio/restaurant-menus.asset.json";
 import menuShowcase from "@/assets/portfolio/menu-book-showcase.jpg.asset.json";
 import statementPhoto from "@/assets/portfolio/tshirt-printing-studio.png.asset.json";
 import tumbler from "@/assets/portfolio/branded-tumbler.asset.json";
+import heroTruck from "@/assets/portfolio/truck-branding-hero.png.asset.json";
+import heroTruckMobile from "@/assets/portfolio/truck-branding-hero-mobile.png.asset.json";
 import { ContactBand, ProductCard } from "./shared";
 
 const stats = [
@@ -115,6 +117,19 @@ export function HomePage() {
   return (
     <>
       <section className="ed-hero">
+        <div className="ed-hero-bg">
+          <picture>
+            <source media="(max-width: 900px)" srcSet={heroTruckMobile.url} />
+            <img
+              src={heroTruck.url}
+              alt="An IMANET Concepts installer applying a full branded wrap to the side of a delivery truck"
+              width={1774}
+              height={887}
+              fetchPriority="high"
+            />
+          </picture>
+        </div>
+        <div className="ed-hero-scrim" aria-hidden="true" />
         <div className="container ed-hero-grid">
           <div className="ed-hero-copy fade-in">
             <span className="ed-kicker ed-kicker-slogan">
@@ -140,7 +155,7 @@ export function HomePage() {
                   <ArrowUpRight />
                 </span>
               </Link>
-              <Button asChild variant="outline" size="lg">
+              <Button asChild variant="light" size="lg">
                 <a href={whatsapp()} target="_blank" rel="noreferrer">
                   <MessageCircle />
                   WhatsApp us
@@ -156,21 +171,10 @@ export function HomePage() {
               ))}
             </dl>
           </div>
-          <div className="ed-hero-visual">
-            <figure className="ed-frame ed-frame-main ed-hero-photo">
-              <img
-                src={workPhotos.concertTruck}
-                alt="A Spice Diana concert truck fully wrapped in bold branded graphics at dusk"
-                width={1600}
-                height={1000}
-                fetchPriority="high"
-              />
-            </figure>
-            <div className="ed-badge">
-              <strong>Free</strong>
-              <span>quotation &amp; design support</span>
-            </div>
-          </div>
+        </div>
+        <div className="ed-badge">
+          <strong>Free</strong>
+          <span>quotation &amp; design support</span>
         </div>
         <a href="#services" className="ed-scroll" aria-label="Scroll to services">
           <ArrowDown />
