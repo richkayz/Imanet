@@ -38,6 +38,7 @@ import statementPhoto from "@/assets/portfolio/tshirt-printing-studio.png.asset.
 import tumbler from "@/assets/portfolio/branded-tumbler.asset.json";
 import heroTruck from "@/assets/portfolio/truck-branding-hero.png.asset.json";
 import heroTruckMobile from "@/assets/portfolio/truck-branding-hero-mobile.png.asset.json";
+import heroTruckPhone from "@/assets/portfolio/truck-branding-hero-phone.png.asset.json";
 import { ContactBand, ProductCard } from "./shared";
 
 const stats = [
@@ -119,6 +120,7 @@ export function HomePage() {
       <section className="ed-hero">
         <div className="ed-hero-bg">
           <picture>
+            <source media="(max-width: 640px)" srcSet={heroTruckPhone.url} />
             <source media="(max-width: 900px)" srcSet={heroTruckMobile.url} />
             <img
               src={heroTruck.url}
