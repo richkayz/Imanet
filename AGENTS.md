@@ -36,5 +36,5 @@ use the editor.
 
 - Keep the public origin in src/lib/seo.ts shared by canonical URLs, Open Graph URLs, business schema and the router-derived sitemap; update the robots.txt sitemap declaration with domain changes to avoid conflicting search identities.
 - Every route must declare staticData.sitemap; derive public sitemap paths from the router and omit lastmod without authoritative page-specific dates.
-- Brand colours come from the IMANET logo: navy as primary and gold as the highlight (the --brand-blue token now holds gold); keep that pairing.
+- Brand colours: black (#000) text/headings and `--primary`, logo orange (`--orange`, also held by `--brand-blue`) for lines and numbers, blue (`--hover-blue`) only on hover, navy only in the footer; owner-requested palette.
 - Service and product detail pages live at /services/$slug and /products/$slug (non-nested `services_`/`products_` route files); long copy is in src/lib/details.ts keyed by item name, and the sitemap route appends their slugs because the router-derived list skips param routes.

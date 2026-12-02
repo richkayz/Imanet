@@ -4,7 +4,6 @@ import {
   ScanLine,
   Palette,
   Package,
-  ShoppingBag,
   BookOpen,
   Tags,
   Flag,
@@ -81,11 +80,18 @@ export const navigation = [
 ] as const;
 export const services = [
   {
-    name: "Commercial Printing",
+    name: "Corporate Branding",
+    icon: Palette,
+    image: corporateMerchandise.url,
+    imageAlt: "Branded pens and a personalised travel tumbler",
+    description: "A consistent identity, brought to life across every brand touchpoint.",
+  },
+  {
+    name: "Large Format Printing",
     icon: Printer,
-    image: brochure.url,
-    imageAlt: "A printed product information brochure",
-    description: "Brochures, company profiles and stationery with a finish that means business.",
+    image: wedding.url,
+    imageAlt: "A large printed roll-up banner at a wedding",
+    description: "Roll-up banners, billboards, wall graphics and backdrops printed big, bold and sharp.",
   },
   {
     name: "Digital Printing",
@@ -95,25 +101,11 @@ export const services = [
     description: "Vibrant, precise printing for short runs and everyday essentials.",
   },
   {
-    name: "Corporate Branding",
-    icon: Palette,
-    image: corporateMerchandise.url,
-    imageAlt: "Branded pens and a personalised travel tumbler",
-    description: "A consistent identity, brought to life across every brand touchpoint.",
-  },
-  {
     name: "Packaging",
     icon: Package,
     image: restaurantPackagingSet.url,
     imageAlt: "Bajuka Restaurant branded pizza box, paper bag and takeaway boxes",
-    description: "Thoughtfully made boxes that make the unboxing part of your story.",
-  },
-  {
-    name: "Paper Bags",
-    icon: ShoppingBag,
-    image: paperBags.url,
-    imageAlt: "A collection of printed paper shopping bags",
-    description: "Beautiful, sturdy bags tailored to your retail and hospitality brand.",
+    description: "Branded paper bags, boxes, cups and takeaway packaging that make every hand-over part of your story.",
   },
   {
     name: "Restaurant Menus",

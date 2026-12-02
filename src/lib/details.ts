@@ -20,84 +20,25 @@ const standardProcess = [
 ];
 
 export const serviceDetails: Record<string, DetailCopy> = {
-  "Commercial Printing": {
-    headline: "Print that carries the weight of your business.",
-    intro: "Company profiles, brochures, letterheads and annual reports produced with sharp detail, rich colour and finishes that feel as professional as you are.",
+  "Large Format Printing": {
+    headline: "Big prints that stop people in their tracks.",
+    intro: "Roll-up banners, billboards, wall graphics, backdrops and window displays printed large, sharp and colour-true — built to be seen from across the room or across the street.",
     story: [
-      "Your printed materials are often the first thing a client holds from your business. A thin, faded brochure says one thing; a crisp, well-bound company profile on quality stock says something entirely different. We help you make sure it says the right thing.",
-      "From the choice of paper weight to lamination, spot finishes and binding, every detail is considered. We handle large runs with consistent colour from the first copy to the last, so your brand looks the same in every hand it reaches.",
+      "When your brand needs to be noticed from a distance, size matters. A well-printed roll-up at an exhibition, a branded backdrop at a launch or a wall graphic in your reception turns an ordinary space into one that clearly belongs to you.",
+      "We print on banner vinyl, mesh, fabric, self-adhesive vinyl and rigid boards, with finishing and installation handled for you. Colours stay rich and text stays crisp at every size, so your brand looks just as strong up close as it does from afar.",
     ],
     features: [
-      { title: "Brochures & company profiles", text: "Folded, stapled or perfect-bound documents that present your story with confidence." },
-      { title: "Corporate stationery", text: "Letterheads, envelopes, invoice books and folders matched to your brand identity." },
-      { title: "Premium finishes", text: "Matte or gloss lamination, soft-touch, spot UV and foil to elevate key pieces." },
-      { title: "Consistent colour", text: "Careful colour management keeps your brand colours true across every run." },
+      { title: "Roll-ups & pull-up banners", text: "Portable displays for exhibitions, events, launches and receptions." },
+      { title: "Billboards & backdrops", text: "Large-scale prints for stages, press walls and outdoor visibility." },
+      { title: "Wall & window graphics", text: "Self-adhesive prints that brand offices, shops and glass frontages." },
+      { title: "Finishing & installation", text: "Eyelets, hemming, frames and on-site fitting so it goes up right." },
     ],
-    idealFor: ["Corporate companies", "NGOs & institutions", "Schools", "Banks & finance", "Event organisers"],
+    idealFor: ["Corporate companies", "Events & exhibitions", "Retail shops", "Churches & weddings", "Schools & institutions"],
     process: standardProcess,
     faqs: [
-      { q: "Can you help with the design?", a: "Yes. Our design team can create your layout from scratch or prepare your existing artwork for print." },
-      { q: "What is the minimum order?", a: "It depends on the item. Share your quantity with us and we’ll recommend the most cost-effective method." },
-    ],
-  },
-  "Digital Printing": {
-    headline: "Fast, vivid printing for when you need it now.",
-    intro: "Short runs, personalised pieces and everyday essentials printed in full colour with precision — without the waiting time of large-volume production.",
-    story: [
-      "Not every job needs thousands of copies. Event programmes, flyers for a weekend promotion, certificates, tickets and personalised invitations all benefit from digital printing’s speed and flexibility.",
-      "Digital printing also lets you test a design, print variable names or numbers, and update content often — ideal for businesses that move quickly and want their materials to keep up.",
-    ],
-    features: [
-      { title: "Short-run friendly", text: "Print exactly what you need, from a handful of copies upwards." },
-      { title: "Quick turnaround", text: "Ideal for urgent jobs, last-minute events and time-sensitive promotions." },
-      { title: "Personalisation", text: "Variable names, numbers and details for certificates, tickets and invitations." },
-      { title: "Vibrant full colour", text: "Bright, precise colour reproduction on a wide range of papers and cards." },
-    ],
-    idealFor: ["Event organisers", "Restaurants & cafés", "Retail shops", "Schools", "Start-ups"],
-    process: standardProcess,
-    faqs: [
-      { q: "How quickly can you print?", a: "Many digital jobs can be turned around quickly once artwork is approved. Tell us your deadline and we’ll confirm." },
-      { q: "Can each copy be different?", a: "Yes — variable data printing lets every piece carry a different name, number or detail." },
-    ],
-  },
-  "Corporate Branding": {
-    headline: "One identity. Every touchpoint. Unmistakably you.",
-    intro: "We bring your brand to life consistently — from logos and stationery to merchandise, signage, uniforms and vehicles — so customers recognise you wherever they meet you.",
-    story: [
-      "Strong brands are built on consistency. When your business card, shopfront, delivery truck and staff uniform all speak the same visual language, customers trust you faster and remember you longer.",
-      "IMANET Concepts acts as one partner for your entire brand rollout. Instead of coordinating multiple suppliers and fighting mismatched colours, you get one team that understands your identity and applies it with care on every surface.",
-    ],
-    features: [
-      { title: "Brand rollouts", text: "Apply your identity across print, signage, merchandise, uniforms and vehicles." },
-      { title: "Logo & identity support", text: "Refine or create logos, colour palettes and brand guidelines." },
-      { title: "Corporate gifts", text: "Branded pens, tumblers, mugs and gift sets for staff and clients." },
-      { title: "Launch & event kits", text: "Everything you need for a product launch, AGM or company anniversary." },
-    ],
-    idealFor: ["Corporate companies", "New businesses", "Banks & finance", "NGOs", "Hospitality groups"],
-    process: standardProcess,
-    faqs: [
-      { q: "Can you brand everything at once?", a: "Yes. We coordinate full rollouts so all items arrive consistent and on schedule." },
-      { q: "We don’t have a logo yet — can you help?", a: "Absolutely. We can develop your identity first, then apply it across your materials." },
-    ],
-  },
-  Packaging: {
-    headline: "Packaging that sells before it’s even opened.",
-    intro: "Custom boxes, takeaway packaging and product cartons designed to protect what’s inside and make the unboxing part of your brand story.",
-    story: [
-      "On a busy shelf or at a delivery handover, packaging is your silent salesperson. Customers judge quality by what they hold first, and well-designed packaging turns a simple purchase into a moment worth sharing.",
-      "We produce packaging for restaurants, bakeries, retailers and product brands — like the coordinated pizza boxes, takeaway boxes and kraft bags we created for Bajuka Restaurant — sized and printed to suit your products exactly.",
-    ],
-    features: [
-      { title: "Custom dimensions", text: "Boxes and cartons made to fit your products, not the other way round." },
-      { title: "Food & takeaway packaging", text: "Pizza boxes, burger boxes, cups and bags for restaurants and cafés." },
-      { title: "Retail & product boxes", text: "Presentation boxes that make products look premium on the shelf." },
-      { title: "Coordinated sets", text: "Matching boxes, bags, cups and stickers for a complete brand experience." },
-    ],
-    idealFor: ["Restaurants & cafés", "Bakeries", "Retail brands", "Cosmetics & beauty", "Manufacturers"],
-    process: standardProcess,
-    faqs: [
-      { q: "Can you make packaging for food?", a: "Yes — we produce takeaway boxes, bags and cups suitable for restaurants and cafés." },
-      { q: "Can I order a sample first?", a: "Ask us about sampling for your project so you can check size and finish before the full run." },
+      { q: "What sizes can you print?", a: "From A0 posters to multi-panel billboards. Share your space measurements and we’ll advise the best format." },
+      { q: "Is it suitable for outdoor use?", a: "Yes. We recommend weather-resistant materials and inks for prints that will live outside." },
+      { q: "Can you install it for us?", a: "Ask us about installation for your project and we’ll plan it with you." },
     ],
   },
   "Paper Bags": {

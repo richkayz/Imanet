@@ -16,7 +16,7 @@ import {
 import { Button } from "@/components/ui/button";
 import { navigation, whatsapp } from "@/lib/site-data";
 import { Assistant } from "./assistant";
-import logoAsset from "@/assets/brand/imanet-logo.webp.asset.json";
+import logoAsset from "@/assets/brand/imanet-logo-clean.webp.asset.json";
 
 export function Logo() {
   return (

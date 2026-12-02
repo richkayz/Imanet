@@ -7,6 +7,7 @@ import {
   Boxes,
   Flag,
   Gift,
+  Palette,
   MessageCircle,
   Printer,
   Truck,
@@ -21,7 +22,6 @@ import {
 import { products, heroPhoto, bambooPhoto, workPhotos, whatsapp } from "@/lib/site-data";
 import restaurantMenus from "@/assets/portfolio/restaurant-menus.asset.json";
 import wedding from "@/assets/portfolio/wedding-display.asset.json";
-import brochure from "@/assets/portfolio/product-brochure.asset.json";
 import tumbler from "@/assets/portfolio/branded-tumbler.asset.json";
 import { ContactBand, ProductCard } from "./shared";
 
@@ -32,7 +32,8 @@ const stats = [
 ];
 
 const ribbon = [
-  "Offset printing",
+  "Corporate branding",
+  "Large format printing",
   "Custom packaging",
   "Restaurant menus",
   "Signage & banners",
@@ -41,6 +42,7 @@ const ribbon = [
 ];
 
 const shortcuts = [
+  { icon: Palette, label: "Branding" },
   { icon: Printer, label: "Printing" },
   { icon: Boxes, label: "Packaging" },
   { icon: BookOpen, label: "Menus" },
@@ -50,10 +52,11 @@ const shortcuts = [
 ];
 
 const services = [
-  { name: "Commercial Printing", text: "Brochures, company profiles and stationery with a finish that means business.", image: brochure.url },
-  { name: "Custom Packaging", text: "Bags, boxes and cups that make every hand-over part of your brand story.", image: workPhotos.businessPackaging },
+  { name: "Corporate Branding", text: "One consistent identity across your stationery, uniforms, vehicles, merchandise and spaces.", image: workPhotos.corporateMerchandise },
+  { name: "Large Format Printing", text: "Roll-ups, billboards, backdrops and wall graphics printed big, bold and sharp.", image: wedding.url },
+  { name: "Custom Packaging", text: "Paper bags, boxes and cups that make every hand-over part of your brand story.", image: workPhotos.businessPackaging },
   { name: "Restaurant Menus", text: "Menus designed to be held, read and remembered, in durable finishes.", image: restaurantMenus.url },
-  { name: "Signage & Banners", text: "Roll-ups, flags and shopfront signs that get you noticed from afar.", image: wedding.url },
+  { name: "Signage & Banners", text: "Flags, shopfront signs and lettering that get you noticed from afar.", image: workPhotos.energyStoreSignage },
   { name: "Vehicle Branding", text: "Large-format graphics that turn every journey into a moving advert.", image: workPhotos.tileAdhesiveTruck },
   { name: "Promotional Merchandise", text: "Tumblers, pens and gifts that keep your brand in everyday use.", image: workPhotos.corporateMerchandise },
   { name: "Corporate Uniforms", text: "Hospitality uniforms and workwear that bring your team’s identity together.", image: workPhotos.hospitalityUniforms },
@@ -131,7 +134,7 @@ export function HomePage() {
                   <ArrowUpRight />
                 </span>
               </Link>
-              <Button asChild variant="light" size="lg">
+              <Button asChild variant="outline" size="lg">
                 <a href={whatsapp()} target="_blank" rel="noreferrer">
                   <MessageCircle />
                   WhatsApp us
@@ -193,7 +196,7 @@ export function HomePage() {
       <section id="services" className="ed-section">
         <div className="container">
           <div className="ed-head">
-            <span className="eyebrow">01 — What we do</span>
+            <span className="eyebrow home-heading">What we do</span>
             <h2>
               Everything your brand needs,
               <em> printed under one roof.</em>
@@ -212,7 +215,7 @@ export function HomePage() {
                 Hard-cover books, gold-trimmed corners and full-colour food photography — printed so
                 the first page a guest opens already feels worth ordering from.
               </p>
-              <Button asChild variant="light">
+              <Button asChild variant="default">
                 <Link to="/products/$slug" params={{ slug: "restaurant-menus" }}>
                   Explore menu printing
                   <ArrowRight />
@@ -270,7 +273,7 @@ export function HomePage() {
         <div className="container">
           <div className="rail-head">
             <div className="ed-head">
-              <span className="eyebrow">02 — Popular products</span>
+              <span className="eyebrow home-heading">Popular products</span>
               <h2>
                 Made to make <em>an impression.</em>
               </h2>
@@ -296,7 +299,7 @@ export function HomePage() {
             <span className="overlap-tag">Real work · Kampala</span>
           </div>
           <div>
-            <span className="eyebrow">03 — The IMANET Concepts difference</span>
+            <span className="eyebrow home-heading">The IMANET Concepts difference</span>
             <h2 className="ed-title">
               Why businesses <em>choose us.</em>
             </h2>
@@ -323,7 +326,7 @@ export function HomePage() {
         <div className="container">
           <div className="rail-head">
             <div className="ed-head">
-              <span className="eyebrow">04 — Selected work</span>
+              <span className="eyebrow home-heading">Selected work</span>
               <h2>
                 The print is <em>the proof.</em>
               </h2>
@@ -346,7 +349,7 @@ export function HomePage() {
 
       <section className="ed-section">
         <div className="container">
-          <span className="eyebrow">05 — Who we serve</span>
+          <span className="eyebrow home-heading">Who we serve</span>
           <ul className="type-list">
             {audiences.map((a) => (
               <li key={a.title}>
@@ -361,7 +364,7 @@ export function HomePage() {
       <section className="ed-section ed-paper">
         <div className="container branding-split">
           <div>
-            <span className="eyebrow">06 — Branding</span>
+            <span className="eyebrow home-heading">Branding</span>
             <h2 className="ed-title">
               Boost your brand with <em>thoughtful design.</em>
             </h2>
@@ -384,7 +387,7 @@ export function HomePage() {
       <section className="ed-section">
         <div className="container faq-split">
           <div>
-            <span className="eyebrow">07 — FAQ</span>
+            <span className="eyebrow home-heading">FAQ</span>
             <h2 className="ed-title">
               Good <em>questions.</em>
             </h2>
