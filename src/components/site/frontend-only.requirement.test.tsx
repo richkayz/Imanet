@@ -61,9 +61,9 @@ describe("The printing assistant is a frontend demonstration without a live AI c
     const storageSpy = vi.spyOn(Storage.prototype, "setItem");
     Element.prototype.scrollIntoView = vi.fn();
     render(<Assistant />);
-    fireEvent.click(screen.getByRole("button", { name: "Open printing assistant" }));
+    fireEvent.click(screen.getByRole("button", { name: "Open Imanet Assistant" }));
     fireEvent.click(screen.getByRole("button", { name: "Services" }));
-    expect(screen.getByText(/We offer commercial and digital printing/)).toBeInTheDocument();
+    expect(screen.getByText(/We offer corporate branding, large format printing/)).toBeInTheDocument();
     expect(fetchSpy).not.toHaveBeenCalled();
     expect(storageSpy).not.toHaveBeenCalled();
   });
