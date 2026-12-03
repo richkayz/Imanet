@@ -2709,3 +2709,5 @@ main { overflow-x: clip; }
 @media (max-width: 560px) { .detail-sections { grid-template-columns: 1fr; } }
 .ed-hero-scrim { background: linear-gradient(90deg, oklch(0.1 0 0 / 0.88) 0%, oklch(0.1 0 0 / 0.72) 38%, oklch(0.1 0 0 / 0.18) 70%, transparent 100%), linear-gradient(180deg, transparent 72%, var(--ink) 100%); }
 @media (max-width: 640px) { .ed-hero-scrim { background: linear-gradient(180deg, transparent 0, transparent 42svh, var(--ink) 62svh); } }
+.ed-statement-inner { align-items: center; }
+.ed-statement-side { align-content: center; }

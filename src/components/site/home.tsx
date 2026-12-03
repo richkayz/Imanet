@@ -267,9 +267,11 @@ export function HomePage() {
 
       <section className="ed-statement">
         <div className="container ed-statement-inner">
-          <h2 className="ed-statement-head">{statement.headline}</h2>
           <div className="ed-statement-side">
+            <h2 className="ed-statement-head">{statement.headline}</h2>
             <p className="ed-statement-body">{statement.body}</p>
+          </div>
+          <div>
             <figure className="ed-statement-photo">
               <img
                 src={statementPhoto.url}
