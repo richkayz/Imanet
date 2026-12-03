@@ -2687,3 +2687,25 @@ main { overflow-x: clip; }
 @media (max-width: 1150px) {
   .header-actions { display: none; }
 }
+
+/* Rotating hero slides */
+.ed-hero-bg img { transition: opacity 0.9s ease; opacity: 0; }
+.ed-hero-bg img.is-active { opacity: 1; }
+.ed-hero-bg img:not(:first-child) { position: absolute; inset: 0; }
+.ed-slide-label { display: block; margin-top: 18px; font-size: 13px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--orange); }
+.ed-slide-in { animation: ed-slide-in 0.6s ease both; }
+@keyframes ed-slide-in { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) { .ed-slide-in { animation: none; } .ed-hero-bg img { transition: none; } }
+.ed-slide-controls { display: flex; align-items: center; gap: 10px; margin-top: 28px; }
+.ed-slide-controls button { width: 32px; height: 6px; border-radius: 999px; border: 0; padding: 0; background: color-mix(in oklab, var(--inverse) 40%, transparent); cursor: pointer; }
+.ed-slide-controls button.is-active { background: var(--orange); width: 48px; }
+.ed-slide-controls .ed-slide-toggle { width: 36px; height: 36px; display: grid; place-items: center; background: color-mix(in oklab, var(--inverse) 18%, transparent); color: var(--inverse); }
+.ed-slide-controls .ed-slide-toggle svg { width: 16px; height: 16px; }
+.detail-sections { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; margin-top: 32px; }
+.detail-sections article { border-top: 2px solid var(--orange); padding-top: 14px; }
+.detail-sections img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 16px; display: block; margin-bottom: 14px; }
+.detail-sections h3 { font-size: 20px; font-weight: 700; margin: 0 0 6px; }
+@media (max-width: 900px) { .detail-sections { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 560px) { .detail-sections { grid-template-columns: 1fr; } }
+.ed-hero-scrim { background: linear-gradient(90deg, oklch(0.1 0 0 / 0.88) 0%, oklch(0.1 0 0 / 0.72) 38%, oklch(0.1 0 0 / 0.18) 70%, transparent 100%), linear-gradient(180deg, transparent 72%, var(--ink) 100%); }
+@media (max-width: 640px) { .ed-hero-scrim { background: linear-gradient(180deg, transparent 0, transparent 42svh, var(--ink) 62svh); } }

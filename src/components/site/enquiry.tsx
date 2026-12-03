@@ -231,7 +231,7 @@ export function ContactPage() {
                 <Mail />
                 <div>
                   <h3>Email us</h3>
-                  <a href="mailto:hello@imanetconcepts.ug">hello@imanetconcepts.ug</a>
+                  <a href="mailto:connect@imanetconcepts.com">connect@imanetconcepts.com</a>
                 </div>
               </div>
             </div>

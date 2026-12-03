@@ -36,15 +36,40 @@ import restaurantMenus from "@/assets/portfolio/restaurant-menus.asset.json";
 import menuShowcase from "@/assets/portfolio/menu-book-showcase.jpg.asset.json";
 import statementPhoto from "@/assets/portfolio/tshirt-printing-studio.png.asset.json";
 import tumbler from "@/assets/portfolio/branded-tumbler.asset.json";
-import heroTruck from "@/assets/portfolio/truck-branding-hero.png.asset.json";
-import heroTruckMobile from "@/assets/portfolio/truck-branding-hero-mobile.png.asset.json";
-import heroTruckPhone from "@/assets/portfolio/truck-branding-hero-phone.png.asset.json";
+import { slugify } from "@/lib/details";
 import { ContactBand, ProductCard } from "./shared";
 
 const stats = [
   { value: "24/7", label: "WhatsApp support" },
   { value: "500+", label: "Happy clients" },
   { value: "9+", label: "Years in business" },
+];
+
+const heroSlides = [
+  {
+    label: "Fleet Branding",
+    title: ["We make", "your brand", "impossible to ignore."],
+    text: "High-impact truck, van and car graphics that turn every journey into a moving advert — on the road, at every delivery and in every parking lot.",
+    image: workPhotos.globalPaintsTruck,
+    alt: "Global Paints delivery truck with full-body branding by IMANET Concepts",
+    slug: "fleet-branding",
+  },
+  {
+    label: "Packaging",
+    title: ["Packaging", "that carries", "your brand home."],
+    text: "Branded paper bags, food packaging and custom boxes that make every hand-over part of your brand story.",
+    image: workPhotos.restaurantPackagingSet,
+    alt: "Branded pizza box, paper bag and takeaway boxes",
+    slug: "packaging-solutions",
+  },
+  {
+    label: "Corporate Branding",
+    title: ["One identity,", "everywhere", "your team goes."],
+    text: "Uniforms, signage and branded merchandise that make your business look as sharp in the boardroom as it does on the job.",
+    image: workPhotos.hospitalityUniforms,
+    alt: "Branded hospitality uniforms produced by IMANET Concepts",
+    slug: "corporate-branding-and-3d-signages",
+  },
 ];
 
 const ribbon = [
@@ -68,14 +93,14 @@ const shortcuts = [
 ];
 
 const services = [
-  { name: "Corporate Branding", text: "One consistent identity across your stationery, uniforms, vehicles, merchandise and spaces.", image: workPhotos.stationerySuite },
-  { name: "Large Format Printing", text: "Roll-ups, billboards, backdrops and wall graphics printed big, bold and sharp.", image: workPhotos.largeFormatPrinter },
-  { name: "Custom Packaging", text: "Paper bags, boxes and cups that make every hand-over part of your brand story.", image: workPhotos.boxPyramid },
-  { name: "Restaurant Menus", text: "Menus designed to be held, read and remembered, in durable finishes.", image: restaurantMenus.url },
-  { name: "Signage & Banners", text: "Flags, shopfront signs and lettering that get you noticed from afar.", image: workPhotos.bannersFlagsLineup },
-  { name: "Vehicle Branding", text: "Large-format graphics that turn every journey into a moving advert.", image: workPhotos.tunafesTruck },
-  { name: "Promotional Merchandise", text: "Tumblers, pens and gifts that keep your brand in everyday use.", image: workPhotos.whiteGiftBags },
-  { name: "Corporate Uniforms", text: "Hospitality uniforms and workwear that bring your team’s identity together.", image: workPhotos.hospitalityUniforms },
+  { name: "Fleet Branding", text: "Large-format graphics that turn every truck, van and car into a moving advert.", image: workPhotos.tunafesTruck },
+  { name: "Corporate Branding & 3D Signages", text: "Indoor and outdoor branding, 3D letters and illuminated logos for your premises.", image: workPhotos.astelaNeon },
+  { name: "Packaging Solutions", text: "Food packaging, custom boxes, paper, non-woven, gift and Kwanjula bags.", image: workPhotos.boxPyramid },
+  { name: "Banners & Signages", text: "Roll-ups, teardrop flags and shopfront signs that get you noticed from afar.", image: workPhotos.bannersFlagsLineup },
+  { name: "Corporate Uniforms & Workwear", text: "Hospitality uniforms and workwear that bring your team’s identity together.", image: workPhotos.hospitalityUniforms },
+  { name: "Digital & Large Format Printing", text: "Stationery, brochures, billboards and backdrops printed big, bold and sharp.", image: workPhotos.largeFormatPrinter },
+  { name: "Corporate Gifts & Promotional Merchandise", text: "Mugs, pens, tumblers and gifts that keep your brand in everyday use.", image: workPhotos.whiteGiftBags },
+  { name: "Safetywear", text: "Reflective vests, coveralls and helmets branded with your logo.", image: workPhotos.uipeSafetyGear },
 ];
 
 const branding = [
@@ -112,44 +137,49 @@ const showcase = [
 
 export function HomePage() {
   const [ribbonPlaying, setRibbonPlaying] = useState(false);
+  const [slide, setSlide] = useState(0);
+  const [slidesPlaying, setSlidesPlaying] = useState(false);
   useEffect(() => {
-    setRibbonPlaying(!window.matchMedia("(prefers-reduced-motion: reduce)").matches);
+    const still = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    setRibbonPlaying(!still);
+    setSlidesPlaying(!still);
   }, []);
+  useEffect(() => {
+    if (!slidesPlaying) return;
+    const id = setInterval(() => setSlide((i) => (i + 1) % heroSlides.length), 7000);
+    return () => clearInterval(id);
+  }, [slidesPlaying]);
+  const current = heroSlides[slide]!;
   return (
     <>
       <section className="ed-hero">
         <div className="ed-hero-bg">
-          <picture>
-            <source media="(max-width: 640px)" srcSet={heroTruckPhone.url} />
-            <source media="(max-width: 900px)" srcSet={heroTruckMobile.url} />
+          {heroSlides.map((h, i) => (
             <img
-              src={heroTruck.url}
-              alt="An IMANET Concepts installer applying a full branded wrap to the side of a delivery truck"
-              width={1774}
-              height={887}
-              fetchPriority="high"
+              key={h.slug}
+              src={h.image}
+              alt={i === slide ? h.alt : ""}
+              aria-hidden={i !== slide}
+              className={i === slide ? "is-active" : ""}
+              fetchPriority={i === 0 ? "high" : "low"}
             />
-          </picture>
+          ))}
         </div>
         <div className="ed-hero-scrim" aria-hidden="true" />
         <div className="container ed-hero-grid">
-          <div className="ed-hero-copy fade-in">
+          <div className="ed-hero-copy fade-in" aria-live="polite">
             <span className="ed-kicker ed-kicker-slogan">
               <span className="ed-dot" /> {slogan}
             </span>
-            <h1>
-              We make
+            <span className="ed-slide-label">{current.label} · Made to make an impression.</span>
+            <h1 key={current.slug} className="ed-slide-in">
+              {current.title[0]}
               <br />
-              your brand
+              {current.title[1]}
               <br />
-              <em>impossible to ignore.</em>
+              <em>{current.title[2]}</em>
             </h1>
-            <p>
-              Give your business unmatched visibility everywhere, with bold corporate branding and
-              high-impact truck graphics, backed by custom packaging, promotional materials,
-              corporate uniforms and branded safety wear. Whether on the road, on the shelf or on
-              the job, let your brand do the talking.
-            </p>
+            <p>{current.text}</p>
             <div className="ed-hero-actions">
               <Link to="/quote" className="quote-cta">
                 <span>Request a quotation</span>
@@ -158,6 +188,12 @@ export function HomePage() {
                 </span>
               </Link>
               <Button asChild variant="light" size="lg">
+                <Link to="/services/$slug" params={{ slug: current.slug }}>
+                  Explore {current.label.toLowerCase()}
+                  <ArrowRight />
+                </Link>
+              </Button>
+              <Button asChild variant="whatsapp" size="lg">
                 <a href={whatsapp()} target="_blank" rel="noreferrer">
                   <MessageCircle />
                   WhatsApp us
@@ -172,6 +208,29 @@ export function HomePage() {
                 </div>
               ))}
             </dl>
+            <div className="ed-slide-controls">
+              {heroSlides.map((h, i) => (
+                <button
+                  key={h.slug}
+                  type="button"
+                  className={i === slide ? "is-active" : ""}
+                  aria-label={`Show ${h.label} slide`}
+                  aria-current={i === slide}
+                  onClick={() => {
+                    setSlide(i);
+                    setSlidesPlaying(false);
+                  }}
+                />
+              ))}
+              <button
+                type="button"
+                className="ed-slide-toggle"
+                onClick={() => setSlidesPlaying((p) => !p)}
+                aria-label={slidesPlaying ? "Pause hero slides" : "Play hero slides"}
+              >
+                {slidesPlaying ? <Pause /> : <Play />}
+              </button>
+            </div>
           </div>
         </div>
         <div className="ed-badge">
@@ -278,7 +337,7 @@ export function HomePage() {
           <ol className="numbered-services">
             {services.map((s, i) => (
               <li key={s.name}>
-                <Link to="/services" className="numbered-row numbered-row-with-photo">
+                <Link to="/services/$slug" params={{ slug: slugify(s.name) }} className="numbered-row numbered-row-with-photo">
                   <span className="num">{String(i + 1).padStart(2, "0")}</span>
                   <span className="numbered-title">{s.name}</span>
                   <span className="numbered-text">{s.text}</span>

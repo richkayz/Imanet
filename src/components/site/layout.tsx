@@ -39,7 +39,7 @@ export function SiteHeader() {
           <div className="flex gap-6">
             <span>
               <Mail />
-              hello@imanetconcepts.ug
+              connect@imanetconcepts.com
             </span>
             <span>
               <Phone />
@@ -161,9 +161,9 @@ export function SiteFooter() {
                 <Phone />
                 +256 703 779 656
               </a>
-              <a href="mailto:hello@imanetconcepts.ug">
+              <a href="mailto:connect@imanetconcepts.com">
                 <Mail />
-                hello@imanetconcepts.ug
+                connect@imanetconcepts.com
               </a>
             </div>
           </div>

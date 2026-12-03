@@ -20,7 +20,7 @@ const standardProcess = [
 ];
 
 export const serviceDetails: Record<string, DetailCopy> = {
-  "Large Format Printing": {
+  "Digital & Large Format Printing": {
     headline: "Big prints that stop people in their tracks.",
     intro: "Roll-up banners, billboards, wall graphics, backdrops and window displays printed large, sharp and colour-true — built to be seen from across the room or across the street.",
     story: [
@@ -101,7 +101,7 @@ export const serviceDetails: Record<string, DetailCopy> = {
       { q: "Can you print barcodes?", a: "Yes, include your barcode in the artwork and we’ll make sure it prints clearly." },
     ],
   },
-  "Signage & Banners": {
+  "Banners & Signages": {
     headline: "Be seen from across the street.",
     intro: "Shopfront signs, dimensional lettering, roll-up banners, flags and in-store graphics that turn attention into foot traffic.",
     story: [
@@ -121,7 +121,7 @@ export const serviceDetails: Record<string, DetailCopy> = {
       { q: "Will outdoor signs fade?", a: "We use weather-resistant materials and inks designed for outdoor conditions." },
     ],
   },
-  "Vehicle Branding": {
+  "Fleet Branding": {
     headline: "Turn every journey into an advertisement.",
     intro: "High-impact truck, van and car graphics — from partial wraps to full-body branding — that make your fleet impossible to miss on the road.",
     story: [
@@ -141,7 +141,7 @@ export const serviceDetails: Record<string, DetailCopy> = {
       { q: "Will it damage the paint?", a: "Quality vehicle vinyl, correctly applied and removed, protects rather than harms the paintwork." },
     ],
   },
-  "Promotional Merchandise": {
+  "Corporate Gifts & Promotional Merchandise": {
     headline: "Gifts people keep. Brands people remember.",
     intro: "Branded mugs, bottles, pens, tumblers, caps and gift sets that keep your name in your customers’ hands every single day.",
     story: [
@@ -181,9 +181,69 @@ export const serviceDetails: Record<string, DetailCopy> = {
       { q: "Can you supply different sizes?", a: "Yes — provide your team’s size breakdown and we’ll prepare the full order." },
     ],
   },
+  "Corporate Branding & 3D Signages": {
+    headline: "One identity, built to be seen in every space.",
+    intro: "Indoor and outdoor corporate branding, dimensional 3D letters, illuminated logos and reception signs that make your premises unmistakably yours.",
+    story: [
+      "Your offices, reception and shopfront tell visitors who you are before anyone says a word. Consistent branding across walls, glass, doors and signs builds confidence the moment people walk in.",
+      "We design and produce 3D lettering, acrylic and metal logos, neon and lightbox signs, wall graphics and full office branding, then install them cleanly so every surface carries the same strong identity.",
+    ],
+    features: [
+      { title: "3D letters & logos", text: "Acrylic, metal and built-up dimensional signage, lit or unlit." },
+      { title: "Reception & office branding", text: "Logo walls, glass frosting and wall graphics for interiors." },
+      { title: "Shopfront & outdoor branding", text: "Building signs and frontages that stand out from the street." },
+      { title: "Brand identity design", text: "Logos, colours and stationery brought together as one system." },
+    ],
+    idealFor: ["Corporate offices", "Banks & finance", "Clinics & pharmacies", "Hotels", "Retail shops"],
+    process: [...standardProcess.slice(0, 3), "Installation — our team mounts and finishes your signage on site."],
+    faqs: [
+      { q: "Can 3D signs be illuminated?", a: "Yes — we offer front-lit, back-lit (halo) and neon-style options." },
+      { q: "Do you brand whole offices?", a: "Yes. We can plan and deliver reception, wall, glass and door branding as one project." },
+    ],
+  },
+  "Packaging Solutions": {
+    headline: "Packaging that carries your brand home.",
+    intro: "Food packaging, custom boxes, paper bags, non-woven bags, shopping and gift bags and Kwanjula packaging — printed with your brand and built for real use.",
+    story: [
+      "Packaging is the part of your brand customers actually hold. A well-made box, bag or takeaway pack protects the product, tells your story and keeps advertising long after the sale.",
+      "We produce everything from pizza and burger boxes to corrugated cartons, kraft and laminated paper bags, reusable non-woven bags and elegant gift packaging for weddings and Kwanjula ceremonies.",
+    ],
+    features: [
+      { title: "Food packaging", text: "Pizza boxes, burger boxes, takeaway packs, cups and food-safe wraps." },
+      { title: "Custom boxes", text: "Printed product boxes and corrugated cartons in any size." },
+      { title: "Paper & non-woven bags", text: "Kraft, laminated and reusable fabric bags with your logo." },
+      { title: "Gift & Kwanjula packaging", text: "Premium bags and boxes for ceremonies, gifts and events." },
+    ],
+    idealFor: ["Restaurants & cafés", "Manufacturers", "Retail & boutiques", "Pharmacies", "Event planners"],
+    process: standardProcess,
+    faqs: [
+      { q: "Is your food packaging food-safe?", a: "Yes. We use food-grade boards and coatings for packaging that touches food." },
+      { q: "Can you make a box to my product’s size?", a: "Yes — share your product dimensions and we’ll design a box to fit." },
+    ],
+  },
+  "Safetywear": {
+    headline: "Protect your team. Show your brand.",
+    intro: "Reflective vests, high-visibility jackets, coveralls, helmets and safety gear branded with your logo for sites, fleets and factories.",
+    story: [
+      "On construction sites, roads and factory floors, safety gear is worn every day. Branding it means your team stays protected and your company stays visible wherever the work happens.",
+      "We supply and brand reflective vests, hi-vis jackets, coveralls, helmets and boots, matching your colours and printing or embroidering your logo so it lasts through hard work and washing.",
+    ],
+    features: [
+      { title: "Reflective vests", text: "High-visibility vests printed with your logo and team names." },
+      { title: "Coveralls & jackets", text: "Durable workwear for engineering, fuel and field teams." },
+      { title: "Helmets & accessories", text: "Branded hard hats, caps and accessories." },
+      { title: "Bulk team orders", text: "Full size runs prepared and packed per team or site." },
+    ],
+    idealFor: ["Construction", "Engineering", "Fuel stations", "Logistics & fleets", "Manufacturing"],
+    process: standardProcess,
+    faqs: [
+      { q: "Will the logo survive washing?", a: "Yes. We use print and embroidery methods suited to heavy-duty garments." },
+      { q: "Can you add names or numbers?", a: "Yes — individual names, numbers or roles can be added to each item." },
+    ],
+  },
 };
 
-const merchandiseFaq = { q: "Can you add our logo and colours?", a: "Yes. Every item is branded with your artwork, and we send a proof before production." };
+const merchandiseFaq = { q: "Can you add our logo and colours?", a: "Yes. Every item is branded with your artwork, and we send a proof before production."  };
 
 export const productDetails: Record<string, DetailCopy> = {
   "Branded paper bags": {

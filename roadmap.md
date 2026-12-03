@@ -17,3 +17,9 @@
 
 ## Open — waiting on the owner
 - [ ] Add IT & tech support as a service once the owner lists the exact IT services offered (owner will supply later).
+
+## Website refinement (Dec 2026 brief)
+- [x] Reorder services into the eight final categories with their own pages.
+- [x] Three rotating hero slides (Fleet, Packaging, Corporate Branding); drop the Mukwano photo.
+- [x] Packaging sub-sections (food, boxes, paper, non-woven, gift, Kwanjula).
+- [ ] Send quote enquiries to connect@imanetconcepts.com — needs an email sending domain set up first.

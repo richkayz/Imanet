@@ -10,6 +10,7 @@ import {
   Truck,
   Gift,
   Shirt,
+  HardHat,
 } from "lucide-react";
 import bamboo from "@/assets/portfolio/bamboo-bottles.asset.json";
 import restaurantMenus from "@/assets/portfolio/restaurant-menus.asset.json";
@@ -129,76 +130,84 @@ export const navigation = [
 ] as const;
 export const services = [
   {
-    name: "Corporate Branding",
-    icon: Palette,
-    image: corporateMerchandise.url,
-    imageAlt: "Branded pens and a personalised travel tumbler",
-    description: "A consistent identity, brought to life across every brand touchpoint.",
-  },
-  {
-    name: "Large Format Printing",
-    icon: Printer,
-    image: largeFormatPrinter.url,
-    imageAlt: "Large format printer producing a full-colour ice cream banner",
-    description: "Roll-up banners, billboards, wall graphics and backdrops printed big, bold and sharp.",
-  },
-  {
-    name: "Digital Printing",
-    icon: ScanLine,
-    image: printedMenu.url,
-    imageAlt: "Full-colour printed restaurant menu pages",
-    description: "Vibrant, precise printing for short runs and everyday essentials.",
-  },
-  {
-    name: "Packaging",
-    icon: Package,
-    image: restaurantPackagingSet.url,
-    imageAlt: "Bajuka Restaurant branded pizza box, paper bag and takeaway boxes",
-    description: "Branded paper bags, boxes, cups and takeaway packaging that make every hand-over part of your story.",
-  },
-  {
-    name: "Restaurant Menus",
-    icon: BookOpen,
-    image: restaurantMenus.url,
-    imageAlt: "Black-and-gold bound restaurant menus",
-    description: "Beautiful menus, designed to be held, read and remembered.",
-  },
-  {
-    name: "Labels & Stickers",
-    icon: Tags,
-    image: herbalDisplay.url,
-    imageAlt: "Printed labels and boxes for a herbal product range",
-    description: "Custom shapes, durable materials and colour that stands out.",
-  },
-  {
-    name: "Signage & Banners",
-    icon: Flag,
-    image: gentsHubSignage.url,
-    imageAlt: "Installing The Gent's Hub shopfront signage",
-    description: "Big ideas made visible, from shopfronts to event displays.",
-  },
-  {
-    name: "Vehicle Branding",
+    name: "Fleet Branding",
     icon: Truck,
     image: globalPaintsTruck.url,
     imageAlt: "Global Paints delivery truck with full-body branding",
-    description: "Turn every journey into an opportunity to get your brand noticed.",
+    description: "Truck, van and car graphics that turn every journey into an advert.",
   },
   {
-    name: "Promotional Merchandise",
-    icon: Gift,
-    image: ceramicMug.url,
-    imageAlt: "KPRA branded ceramic mug",
-    description: "Useful, memorable branded gifts for your team and customers.",
+    name: "Corporate Branding & 3D Signages",
+    icon: Palette,
+    image: receptionSign.url,
+    imageAlt: "Glossy branded reception sign",
+    description: "Indoor and outdoor branding, 3D letters and illuminated logos for your premises.",
+  },
+  {
+    name: "Packaging Solutions",
+    icon: Package,
+    image: restaurantPackagingSet.url,
+    imageAlt: "Bajuka Restaurant branded pizza box, paper bag and takeaway boxes",
+    description: "Food packaging, custom boxes, paper, non-woven, gift and Kwanjula bags.",
+    sections: [
+      { title: "Food packaging", text: "Pizza boxes, burger boxes and takeaway packs.", image: pizzaBoxBranding.url, alt: "Beblu branded pizza boxes" },
+      { title: "Custom boxes", text: "Printed product boxes and corrugated cartons.", image: boxPyramid.url, alt: "A pyramid of custom printed boxes" },
+      { title: "Paper bags", text: "Kraft and laminated bags with rope or flat handles.", image: paperBags.url, alt: "A collection of branded paper bags" },
+      { title: "Non-woven bags", text: "Reusable fabric bags printed with your logo.", image: gadgetBags.url, alt: "Branded gadget shop bags" },
+      { title: "Shopping & gift bags", text: "Retail and gift bags that customers keep.", image: whiteGiftBags.url, alt: "Branded white gift bags" },
+      { title: "Kwanjula packaging", text: "Elegant ceremony bags and gift packaging.", image: kwanjulaPackaging.url, alt: "Kwanjula gift packaging" },
+    ],
+  },
+  {
+    name: "Banners & Signages",
+    icon: Flag,
+    image: bannersFlagsLineup.url,
+    imageAlt: "Roll-up banners and teardrop flags lined up",
+    description: "Roll-ups, teardrop flags, shopfront signs and event displays.",
   },
   {
     name: "Corporate Uniforms & Workwear",
     icon: Shirt,
-    image: workwear.url,
-    imageAlt: "Company coveralls and branded work shirts",
-    description: "Branded uniforms, hospitality wear, workwear and safety wear for a team people recognise on the job.",
+    image: hospitalityUniforms.url,
+    imageAlt: "Branded hospitality uniforms",
+    description: "Hospitality wear, corporate shirts, waistcoats and workwear your team is proud to wear.",
+  },
+  {
+    name: "Digital & Large Format Printing",
+    icon: Printer,
+    image: largeFormatPrinter.url,
+    imageAlt: "Large format printer producing a full-colour ice cream banner",
+    description: "Brochures, stationery, billboards, wall graphics and backdrops printed sharp.",
+  },
+  {
+    name: "Corporate Gifts & Promotional Merchandise",
+    icon: Gift,
+    image: corporateMerchandise.url,
+    imageAlt: "Branded pens and a personalised travel tumbler",
+    description: "Mugs, pens, tumblers and gift sets that keep your brand in everyday use.",
+  },
+  {
+    name: "Safetywear",
+    icon: HardHat,
+    image: famoSafetyGear.url,
+    imageAlt: "FAMO Engineering branded safety gear",
+    description: "Reflective vests, coveralls and helmets branded with your logo.",
   },
 ];
+
+/** Old service URLs that moved when the services were reorganised. */
+export const serviceRedirects: Record<string, string> = {
+  "vehicle-branding": "fleet-branding",
+  "corporate-branding": "corporate-branding-and-3d-signages",
+  "packaging": "packaging-solutions",
+  "paper-bags": "packaging-solutions",
+  "signage-and-banners": "banners-and-signages",
+  "large-format-printing": "digital-and-large-format-printing",
+  "digital-printing": "digital-and-large-format-printing",
+  "restaurant-menus": "digital-and-large-format-printing",
+  "labels-and-stickers": "digital-and-large-format-printing",
+  "promotional-merchandise": "corporate-gifts-and-promotional-merchandise",
+};
 export const products = [
   {
     name: "Branded paper bags",

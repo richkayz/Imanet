@@ -13,6 +13,7 @@ export function DetailPage({
   imageAlt,
   copy,
   related,
+  sections,
 }: {
   kind: "Services" | "Products";
   name: string;
@@ -20,6 +21,7 @@ export function DetailPage({
   imageAlt?: string | undefined;
   copy: DetailCopy;
   related: Related[];
+  sections?: { title: string; text: string; image: string; alt: string }[] | undefined;
 }) {
   const parent = kind === "Services" ? "/services" : "/products";
   const message = `Hello IMANET Concepts, I’d like a quotation for ${name}.`;
@@ -72,6 +74,24 @@ export function DetailPage({
           </div>
         </div>
       </section>
+
+      {sections && sections.length > 0 && (
+        <section className="section">
+          <div className="container">
+            <span className="eyebrow">EXPLORE THE RANGE</span>
+            <h2 className="detail-h2">Every kind of {name.toLowerCase()}.</h2>
+            <div className="detail-sections">
+              {sections.map((sec) => (
+                <article key={sec.title}>
+                  <img src={sec.image} alt={sec.alt} loading="lazy" />
+                  <h3>{sec.title}</h3>
+                  <p>{sec.text}</p>
+                </article>
+              ))}
+            </div>
+          </div>
+        </section>
+      )}
 
       <section className="section detail-soft">
         <div className="container">
