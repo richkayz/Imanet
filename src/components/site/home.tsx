@@ -33,7 +33,7 @@ import {
   whatsapp,
 } from "@/lib/site-data";
 import restaurantMenus from "@/assets/portfolio/restaurant-menus.asset.json";
-import menuShowcase from "@/assets/portfolio/menu-book-showcase.jpg.asset.json";
+import menuShowcase from "@/assets/portfolio/menu-book-feature.png.asset.json";
 import statementPhoto from "@/assets/portfolio/tshirt-printing-studio.png.asset.json";
 import tumbler from "@/assets/portfolio/branded-tumbler.asset.json";
 import { slugify } from "@/lib/details";
