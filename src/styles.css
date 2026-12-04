@@ -2711,3 +2711,44 @@ main { overflow-x: clip; }
 @media (max-width: 640px) { .ed-hero-scrim { background: linear-gradient(180deg, transparent 0, transparent 42svh, var(--ink) 62svh); } }
 .ed-statement-inner { align-items: center; }
 .ed-statement-side { align-content: center; }
+
+/* Navy & blue palette (Dec 2026, owner request): deep navy replaces black, saturated blue
+   replaces orange accents, light blue/white surfaces, one shared navy→blue→light-blue gradient. */
+:root {
+  --navy-deep: oklch(0.24 0.09 262);
+  --blue-strong: oklch(0.55 0.21 258);
+  --blue-light: oklch(0.8 0.11 238);
+  --blue-wash: oklch(0.975 0.015 245);
+  --ink: var(--navy-deep);
+  --foreground: var(--navy-deep);
+  --primary: var(--blue-strong);
+  --navy: var(--navy-deep);
+  --orange: var(--blue-strong);
+  --brand-blue: var(--blue-strong);
+  --gold: var(--blue-light);
+  --hover-blue: oklch(0.47 0.2 260);
+  --paper: var(--blue-wash);
+  --secondary: oklch(0.96 0.02 245);
+  --accent: oklch(0.95 0.03 245);
+  --border: oklch(0.9 0.02 250);
+  --muted-foreground: oklch(0.45 0.04 258);
+  --gradient-brand: linear-gradient(90deg, var(--navy-deep) 0%, var(--blue-strong) 55%, var(--blue-light) 100%);
+  --shadow-brand: 0 10px 28px -10px color-mix(in oklab, var(--blue-strong) 55%, transparent);
+}
+.ed-hero .quote-cta, .quote-cta, .contact-band-actions > a:first-child,
+.section .detail-cta .detail-cta-primary, .nav-link[data-active="true"] {
+  background: var(--gradient-brand); color: #ffffff; box-shadow: var(--shadow-brand);
+}
+.ed-hero .quote-cta-icon, .quote-cta-icon { background: oklch(1 0 0 / 0.2); color: #ffffff; }
+.ed-hero h1 em, .ed-hero .ed-badge strong { color: var(--blue-light); }
+.ed-ribbon, .ed-ribbon-toggle { background: var(--gradient-brand); }
+.ed-ribbon-track i { color: #ffffff; }
+.ed-hero-scrim {
+  background:
+    linear-gradient(90deg, oklch(0.22 0.09 262 / 0.82) 0%, oklch(0.24 0.09 262 / 0.55) 36%, oklch(0.3 0.1 258 / 0.12) 64%, transparent 82%),
+    linear-gradient(180deg, transparent 78%, var(--navy-deep) 100%);
+}
+@media (max-width: 640px) {
+  .ed-hero-scrim { background: linear-gradient(180deg, transparent 0, transparent 46svh, var(--navy-deep) 62svh); }
+}
+.ed-hero .ed-slide-label, .ed-hero .ed-dot { color: var(--blue-light); } .ed-hero .ed-dot { background: var(--blue-light); }
