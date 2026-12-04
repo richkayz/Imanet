@@ -40,3 +40,4 @@ use the editor.
 - Service and product detail pages live at /services/$slug and /products/$slug (non-nested `services_`/`products_` route files); long copy is in src/lib/details.ts keyed by item name, and the sitemap route appends their slugs because the router-derived list skips param routes.
 - Services are the owner's eight final categories in site-data `services` order; renamed service slugs 301-redirect via `serviceRedirects` so old links keep working.
 - Homepage hero is a timed three-slide rotator with dot and pause controls and no autoplay under reduced motion (accessibility).
+- Scope footer and ContactBand colour roles locally in the shared stylesheet so footer refinements do not recolour other page sections.

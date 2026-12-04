@@ -1,4 +1,5 @@
 # Frontend website
+- [x] Refine the shared footer and contact buttons; verify desktop and mobile presentation.
 - [x] Build seven pages and shared mobile navigation.
 - [x] Add illustrative product imagery and catalogue enquiries.
 - [x] Add frontend-only quote, contact and receptionist demonstrations.

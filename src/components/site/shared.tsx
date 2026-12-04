@@ -40,14 +40,14 @@ export function ContactBand({ showQuote = true }: { showQuote?: boolean }) {
         </div>
         <div className="contact-band-actions">
           {showQuote && (
-            <Button asChild size="lg">
+            <Button asChild size="lg" className="contact-band-quote">
               <Link to="/quote">
                 Get a free quote
                 <ArrowUpRight />
               </Link>
             </Button>
           )}
-          <Button asChild variant="whatsapp" size="lg">
+          <Button asChild variant="light" size="lg" className="contact-band-whatsapp">
             <a href={whatsapp()} target="_blank" rel="noreferrer">
               <MessageCircle />
               Talk on WhatsApp
