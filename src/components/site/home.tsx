@@ -310,17 +310,18 @@ export function HomePage() {
         <div className="ed-showcase">
           <div className="container ed-showcase-inner">
             <div className="ed-showcase-copy">
-              <span className="eyebrow">Bound menu books</span>
+              <span className="eyebrow">Illuminated signage &amp; 3D branding</span>
               <h3>
-                Menus people <em>want to hold.</em>
+                Your brand, <em>brilliant after dark.</em>
               </h3>
               <p>
-                Hard-cover books, gold-trimmed corners and full-colour food photography — printed so
-                the first page a guest opens already feels worth ordering from.
+                From illuminated storefront lettering to freestanding signs, we turn your premises
+                into a landmark. Crisp detail, bold visibility and a professional finish help people
+                find you, recognise your brand and arrive with confidence — day or night.
               </p>
               <Button asChild variant="default">
-                <Link to="/products/$slug" params={{ slug: "restaurant-menus" }}>
-                  Explore menu printing
+                <Link to="/services/$slug" params={{ slug: "corporate-branding-and-3d-signages" }}>
+                  Explore signage &amp; branding
                   <ArrowRight />
                 </Link>
               </Button>
