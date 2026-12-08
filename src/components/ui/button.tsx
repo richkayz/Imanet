@@ -9,13 +9,12 @@ const buttonVariants = cva(
   {
     variants: {
       variant: {
-        hero: "bg-(image:--gradient-brand) text-primary-foreground shadow-(--shadow-brand) hover:opacity-90",
-        light: "border border-inverse/30 bg-inverse/5 text-inverse hover:bg-inverse/15",
-        whatsapp: "bg-whatsapp text-whatsapp-foreground hover:bg-whatsapp/90",
-        default: "bg-(image:--gradient-brand) text-primary-foreground shadow-(--shadow-brand) hover:opacity-90",
+        hero: "btn-brand border border-transparent bg-(image:--gradient-brand) text-primary-foreground shadow-(--shadow-brand) hover:opacity-90",
+        light: "btn-brand border border-transparent bg-(image:--gradient-brand) text-primary-foreground shadow-(--shadow-brand) hover:opacity-90",
+        whatsapp: "btn-brand border border-transparent bg-(image:--gradient-brand) text-primary-foreground shadow-(--shadow-brand) hover:opacity-90",
+        default: "btn-brand border border-transparent bg-(image:--gradient-brand) text-primary-foreground shadow-(--shadow-brand) hover:opacity-90",
         destructive: "bg-destructive text-destructive-foreground shadow-sm hover:bg-destructive/90",
-        outline:
-          "border border-input bg-background shadow-sm hover:bg-accent hover:text-accent-foreground",
+        outline: "btn-brand border border-transparent bg-(image:--gradient-brand) text-primary-foreground shadow-(--shadow-brand) hover:opacity-90",
         secondary: "bg-secondary text-secondary-foreground shadow-sm hover:bg-secondary/80",
         ghost: "hover:bg-accent hover:text-accent-foreground",
         link: "text-primary underline-offset-4 hover:underline",

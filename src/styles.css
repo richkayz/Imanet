@@ -2821,3 +2821,30 @@ main { overflow-x: clip; }
   .site-footer .footer-main h3 { margin-bottom: 16px; }
   .site-footer .footer-bottom { margin-top: 32px; text-align: center; align-items: center; gap: 8px; }
 }
+
+/* Deep navy buttons (Dec 2026, owner request): every filled button shares the header
+   "Get a quote" navy gradient, and the site blue returns to the original deep navy. */
+:root {
+  --navy-deep: oklch(0.2 0.08 270);
+  --blue-strong: oklch(0.36 0.14 268);
+  --hover-blue: oklch(0.42 0.16 266);
+  --whatsapp: var(--blue-strong);
+  --gradient-brand: linear-gradient(90deg, var(--navy-deep) 0%, var(--blue-strong) 100%);
+  --shadow-brand: 0 10px 28px -12px color-mix(in oklab, var(--navy-deep) 60%, transparent);
+}
+/* Accents inside dark areas stay light so they remain readable on navy. */
+.ed-hero, .bleed, .page-intro, .detail-hero, .detail-cta, .contact-band, .site-footer {
+  --orange: var(--blue-light);
+  --brand-blue: var(--blue-light);
+  --btn-edge: color-mix(in oklab, var(--blue-light) 55%, transparent);
+}
+.btn-brand { color: #ffffff; }
+.header-actions .header-whatsapp { color: #ffffff; background: var(--gradient-brand); border-color: transparent; }
+.ed-hero .quote-cta, .quote-cta, .ed-hero .btn-brand, .bleed .btn-brand, .page-intro .btn-brand, .detail-hero .btn-brand,
+.section .detail-cta .btn-brand, .section .detail-cta .detail-cta-primary,
+.contact-band .contact-band-actions > a, .contact-band .contact-band-actions .contact-band-quote,
+.contact-band .contact-band-whatsapp, .contact-band .contact-band-call {
+  background: var(--gradient-brand); color: #ffffff; border: 1px solid var(--btn-edge, transparent);
+}
+.contact-band .contact-band-actions > a:hover { background: var(--gradient-brand); opacity: 0.9; }
+.product-footer .whatsapp-icon { color: var(--blue-strong); }

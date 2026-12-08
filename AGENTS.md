@@ -36,7 +36,7 @@ use the editor.
 
 - Keep the public origin in src/lib/seo.ts shared by canonical URLs, Open Graph URLs, business schema and the router-derived sitemap; update the robots.txt sitemap declaration with domain changes to avoid conflicting search identities.
 - Every route must declare staticData.sitemap; derive public sitemap paths from the router and omit lastmod without authoritative page-specific dates.
-- Brand colours: deep navy (`--ink`/`--navy`) replaces black, saturated blue (`--primary`, also held by legacy `--orange`) for accents, white/light-blue surfaces, and one `--gradient-brand` (navy→blue→light blue) for primary buttons; owner-requested palette, overrides at the end of src/styles.css.
+- Brand colours: deep navy (`--ink`/`--navy`) replaces black, deeper royal navy (`--primary`, also held by legacy `--orange`) for accents with light blue inside dark areas, white/light-blue surfaces, and one `--gradient-brand` (deep navy→royal navy) shared by every filled Button variant including WhatsApp; owner-requested palette, overrides at the end of src/styles.css.
 - Service and product detail pages live at /services/$slug and /products/$slug (non-nested `services_`/`products_` route files); long copy is in src/lib/details.ts keyed by item name, and the sitemap route appends their slugs because the router-derived list skips param routes.
 - Services are the owner's eight final categories in site-data `services` order; renamed service slugs 301-redirect via `serviceRedirects` so old links keep working.
 - Homepage hero is a timed three-slide rotator with dot and pause controls and no autoplay under reduced motion (accessibility).
