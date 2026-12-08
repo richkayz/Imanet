@@ -33,8 +33,8 @@ import {
   whatsapp,
 } from "@/lib/site-data";
 import restaurantMenus from "@/assets/portfolio/restaurant-menus.asset.json";
-import menuShowcase from "@/assets/portfolio/menu-book-feature.png.asset.json";
-import statementPhoto from "@/assets/portfolio/tshirt-printing-studio.png.asset.json";
+import menuShowcase from "@/assets/portfolio/cyprus-medical-center-signage.png.asset.json";
+import statementPhoto from "@/assets/portfolio/confident-safety-team.png.asset.json";
 import tumbler from "@/assets/portfolio/branded-tumbler.asset.json";
 import { slugify } from "@/lib/details";
 import { ContactBand, ProductCard } from "./shared";
@@ -275,7 +275,9 @@ export function HomePage() {
             <figure className="ed-statement-photo">
               <img
                 src={statementPhoto.url}
-                alt="T-shirt printing in the IMANET Concepts studio"
+                alt="Two team members wearing blue reflective safety uniforms and hard hats in a modern office"
+                width={1147}
+                height={1372}
                 loading="lazy"
               />
             </figure>
@@ -326,9 +328,9 @@ export function HomePage() {
             <figure className="ed-showcase-frame">
               <img
                 src={menuShowcase.url}
-                alt="An open restaurant menu book with gold corners and full-colour food photography, resting on a stack of bound menus"
-                width={720}
-                height={882}
+                alt="Illuminated Cyprus Medical Center storefront and freestanding signage, with installers at work"
+                width={1086}
+                height={1448}
                 loading="lazy"
               />
             </figure>
