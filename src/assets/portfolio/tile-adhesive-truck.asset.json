@@ -1,11 +1,11 @@
-{
-  "version": 1,
-  "asset_id": "cfac7edf-02c3-48f1-9bbc-b689983eec7b",
-  "project_id": "175fb43c-a05f-4183-b9d7-f7411a210cdb",
-  "url": "/__l5e/assets-v1/cfac7edf-02c3-48f1-9bbc-b689983eec7b/tile-adhesive-truck.jpg",
-  "r2_key": "a/v1/175fb43c-a05f-4183-b9d7-f7411a210cdb/cfac7edf-02c3-48f1-9bbc-b689983eec7b/tile-adhesive-truck.jpg",
-  "original_filename": "tile-adhesive-truck.jpg",
-  "size": 609271,
-  "content_type": "image/jpeg",
-  "created_at": "2026-12-01T17:30:21Z"
+﻿{
+    "version":  1,
+    "asset_id":  "cfac7edf-02c3-48f1-9bbc-b689983eec7b",
+    "project_id":  "175fb43c-a05f-4183-b9d7-f7411a210cdb",
+    "url":  "/images/portfolio/tile-adhesive-truck.jpg",
+    "r2_key":  "a/v1/175fb43c-a05f-4183-b9d7-f7411a210cdb/cfac7edf-02c3-48f1-9bbc-b689983eec7b/tile-adhesive-truck.jpg",
+    "original_filename":  "tile-adhesive-truck.jpg",
+    "size":  609271,
+    "content_type":  "image/jpeg",
+    "created_at":  "2026-12-01T17:30:21Z"
 }

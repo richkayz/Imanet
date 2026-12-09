@@ -1,11 +1,11 @@
-{
-  "version": 1,
-  "asset_id": "d2fd5bb6-5856-47c7-80d6-5e94f4919dec",
-  "project_id": "175fb43c-a05f-4183-b9d7-f7411a210cdb",
-  "url": "/__l5e/assets-v1/d2fd5bb6-5856-47c7-80d6-5e94f4919dec/truck-branding-hero.png",
-  "r2_key": "a/v1/175fb43c-a05f-4183-b9d7-f7411a210cdb/d2fd5bb6-5856-47c7-80d6-5e94f4919dec/truck-branding-hero.png",
-  "original_filename": "truck-branding-hero.png",
-  "size": 2612353,
-  "content_type": "image/png",
-  "created_at": "2026-12-02T19:12:43Z"
+﻿{
+    "version":  1,
+    "asset_id":  "d2fd5bb6-5856-47c7-80d6-5e94f4919dec",
+    "project_id":  "175fb43c-a05f-4183-b9d7-f7411a210cdb",
+    "url":  "/images/portfolio/truck-branding-hero.png",
+    "r2_key":  "a/v1/175fb43c-a05f-4183-b9d7-f7411a210cdb/d2fd5bb6-5856-47c7-80d6-5e94f4919dec/truck-branding-hero.png",
+    "original_filename":  "truck-branding-hero.png",
+    "size":  2612353,
+    "content_type":  "image/png",
+    "created_at":  "2026-12-02T19:12:43Z"
 }

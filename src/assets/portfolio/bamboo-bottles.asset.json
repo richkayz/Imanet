@@ -1,11 +1,11 @@
-{
-  "version": 1,
-  "asset_id": "28474538-14c2-44d2-ae18-88b989b18e7c",
-  "project_id": "175fb43c-a05f-4183-b9d7-f7411a210cdb",
-  "url": "/__l5e/assets-v1/28474538-14c2-44d2-ae18-88b989b18e7c/bamboo-bottles.jpeg",
-  "r2_key": "a/v1/175fb43c-a05f-4183-b9d7-f7411a210cdb/28474538-14c2-44d2-ae18-88b989b18e7c/bamboo-bottles.jpeg",
-  "original_filename": "bamboo-bottles.jpeg",
-  "size": 33881,
-  "content_type": "image/jpeg",
-  "created_at": "2026-11-29T17:27:08Z"
+﻿{
+    "version":  1,
+    "asset_id":  "28474538-14c2-44d2-ae18-88b989b18e7c",
+    "project_id":  "175fb43c-a05f-4183-b9d7-f7411a210cdb",
+    "url":  "/images/portfolio/bamboo-bottles.jpeg",
+    "r2_key":  "a/v1/175fb43c-a05f-4183-b9d7-f7411a210cdb/28474538-14c2-44d2-ae18-88b989b18e7c/bamboo-bottles.jpeg",
+    "original_filename":  "bamboo-bottles.jpeg",
+    "size":  33881,
+    "content_type":  "image/jpeg",
+    "created_at":  "2026-11-29T17:27:08Z"
 }

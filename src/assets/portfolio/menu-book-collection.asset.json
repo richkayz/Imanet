@@ -1,11 +1,11 @@
-{
-  "version": 1,
-  "asset_id": "c7121d75-687e-4ed5-8d68-6c65fb38b103",
-  "project_id": "175fb43c-a05f-4183-b9d7-f7411a210cdb",
-  "url": "/__l5e/assets-v1/c7121d75-687e-4ed5-8d68-6c65fb38b103/menu-book-collection.jpg",
-  "r2_key": "a/v1/175fb43c-a05f-4183-b9d7-f7411a210cdb/c7121d75-687e-4ed5-8d68-6c65fb38b103/menu-book-collection.jpg",
-  "original_filename": "menu-book-collection.jpg",
-  "size": 78308,
-  "content_type": "image/jpeg",
-  "created_at": "2026-12-01T17:30:29Z"
+﻿{
+    "version":  1,
+    "asset_id":  "c7121d75-687e-4ed5-8d68-6c65fb38b103",
+    "project_id":  "175fb43c-a05f-4183-b9d7-f7411a210cdb",
+    "url":  "/images/portfolio/menu-book-collection.jpg",
+    "r2_key":  "a/v1/175fb43c-a05f-4183-b9d7-f7411a210cdb/c7121d75-687e-4ed5-8d68-6c65fb38b103/menu-book-collection.jpg",
+    "original_filename":  "menu-book-collection.jpg",
+    "size":  78308,
+    "content_type":  "image/jpeg",
+    "created_at":  "2026-12-01T17:30:29Z"
 }

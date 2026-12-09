@@ -1,11 +1,11 @@
-{
-  "version": 1,
-  "asset_id": "f8ceb9a4-2a92-409c-80fb-4aa29f89f391",
-  "project_id": "175fb43c-a05f-4183-b9d7-f7411a210cdb",
-  "url": "/__l5e/assets-v1/f8ceb9a4-2a92-409c-80fb-4aa29f89f391/elgon-water-truck.jpg",
-  "r2_key": "a/v1/175fb43c-a05f-4183-b9d7-f7411a210cdb/f8ceb9a4-2a92-409c-80fb-4aa29f89f391/elgon-water-truck.jpg",
-  "original_filename": "elgon-water-truck.jpg",
-  "size": 319611,
-  "content_type": "image/jpeg",
-  "created_at": "2026-12-01T17:30:23Z"
+﻿{
+    "version":  1,
+    "asset_id":  "f8ceb9a4-2a92-409c-80fb-4aa29f89f391",
+    "project_id":  "175fb43c-a05f-4183-b9d7-f7411a210cdb",
+    "url":  "/images/portfolio/elgon-water-truck.jpg",
+    "r2_key":  "a/v1/175fb43c-a05f-4183-b9d7-f7411a210cdb/f8ceb9a4-2a92-409c-80fb-4aa29f89f391/elgon-water-truck.jpg",
+    "original_filename":  "elgon-water-truck.jpg",
+    "size":  319611,
+    "content_type":  "image/jpeg",
+    "created_at":  "2026-12-01T17:30:23Z"
 }

@@ -1,11 +1,11 @@
-{
-  "version": 1,
-  "asset_id": "06008847-288b-44be-a48b-14e1ffff2648",
-  "project_id": "175fb43c-a05f-4183-b9d7-f7411a210cdb",
-  "url": "/__l5e/assets-v1/06008847-288b-44be-a48b-14e1ffff2648/restaurant-menus.jpeg",
-  "r2_key": "a/v1/175fb43c-a05f-4183-b9d7-f7411a210cdb/06008847-288b-44be-a48b-14e1ffff2648/restaurant-menus.jpeg",
-  "original_filename": "restaurant-menus.jpeg",
-  "size": 209082,
-  "content_type": "image/jpeg",
-  "created_at": "2026-11-29T16:56:18Z"
+﻿{
+    "version":  1,
+    "asset_id":  "06008847-288b-44be-a48b-14e1ffff2648",
+    "project_id":  "175fb43c-a05f-4183-b9d7-f7411a210cdb",
+    "url":  "/images/portfolio/restaurant-menus.jpeg",
+    "r2_key":  "a/v1/175fb43c-a05f-4183-b9d7-f7411a210cdb/06008847-288b-44be-a48b-14e1ffff2648/restaurant-menus.jpeg",
+    "original_filename":  "restaurant-menus.jpeg",
+    "size":  209082,
+    "content_type":  "image/jpeg",
+    "created_at":  "2026-11-29T16:56:18Z"
 }

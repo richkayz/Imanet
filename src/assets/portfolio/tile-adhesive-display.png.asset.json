@@ -1,11 +1,11 @@
-{
-  "version": 1,
-  "asset_id": "b9db7683-e874-4a96-8d33-bcc35f8969a8",
-  "project_id": "175fb43c-a05f-4183-b9d7-f7411a210cdb",
-  "url": "/__l5e/assets-v1/b9db7683-e874-4a96-8d33-bcc35f8969a8/tile-adhesive-display.png",
-  "r2_key": "a/v1/175fb43c-a05f-4183-b9d7-f7411a210cdb/b9db7683-e874-4a96-8d33-bcc35f8969a8/tile-adhesive-display.png",
-  "original_filename": "tile-adhesive-display.png",
-  "size": 665468,
-  "content_type": "image/png",
-  "created_at": "2026-12-02T18:23:35Z"
+﻿{
+    "version":  1,
+    "asset_id":  "b9db7683-e874-4a96-8d33-bcc35f8969a8",
+    "project_id":  "175fb43c-a05f-4183-b9d7-f7411a210cdb",
+    "url":  "/images/portfolio/tile-adhesive-display.png",
+    "r2_key":  "a/v1/175fb43c-a05f-4183-b9d7-f7411a210cdb/b9db7683-e874-4a96-8d33-bcc35f8969a8/tile-adhesive-display.png",
+    "original_filename":  "tile-adhesive-display.png",
+    "size":  665468,
+    "content_type":  "image/png",
+    "created_at":  "2026-12-02T18:23:35Z"
 }
