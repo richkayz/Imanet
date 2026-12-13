@@ -39,5 +39,5 @@ use the editor.
 - Brand colours: deep navy (`--ink`/`--navy`) replaces black, deeper royal navy (`--primary`, also held by legacy `--orange`) for accents with light blue inside dark areas, white/light-blue surfaces, and one `--gradient-brand` (deep navy→royal navy) shared by every filled Button variant including WhatsApp; owner-requested palette, overrides at the end of src/styles.css.
 - Service and product detail pages live at /services/$slug and /products/$slug (non-nested `services_`/`products_` route files); long copy is in src/lib/details.ts keyed by item name, and the sitemap route appends their slugs because the router-derived list skips param routes.
 - Services are the owner's eight final categories in site-data `services` order; renamed service slugs 301-redirect via `serviceRedirects` so old links keep working.
-- Homepage hero is a timed three-slide rotator with dot and pause controls and no autoplay under reduced motion (accessibility).
+- Homepage hero uses separate copy and contain-fit photo columns with staggered layer entrances; its three-slide timer, dot/pause controls and reduced-motion opt-out stay together so text and original photos remain synchronized.
 - Scope footer and ContactBand colour roles locally in the shared stylesheet so footer refinements do not recolour other page sections.

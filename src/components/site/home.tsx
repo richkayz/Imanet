@@ -146,36 +146,24 @@ export function HomePage() {
   }, []);
   useEffect(() => {
     if (!slidesPlaying) return;
-    const id = setInterval(() => setSlide((i) => (i + 1) % heroSlides.length), 7000);
+    const id = setInterval(() => setSlide((i) => (i + 1) % heroSlides.length), 9000);
     return () => clearInterval(id);
   }, [slidesPlaying]);
   const current = heroSlides[slide]!;
   return (
     <>
       <section className="ed-hero">
-        <div className="ed-hero-bg">
-          {heroSlides.map((h, i) => (
-            <img
-              key={h.slug}
-              src={h.image}
-              alt={i === slide ? h.alt : ""}
-              aria-hidden={i !== slide}
-              className={i === slide ? "is-active" : ""}
-              fetchPriority={i === 0 ? "high" : "low"}
-            />
-          ))}
-        </div>
-        <div className="ed-hero-scrim" aria-hidden="true" />
         <div className="container ed-hero-grid">
-          <div className="ed-hero-copy fade-in" aria-live="polite">
+          <div className="ed-hero-copy" aria-live="polite">
+            <div className="ed-slide-content" key={current.slug}>
             <span className="ed-kicker ed-kicker-slogan">
               <span className="ed-dot" /> {slogan}
             </span>
             <span className="ed-slide-label">{current.label} · Made to make an impression.</span>
-            <h1 key={current.slug} className="ed-slide-in">
-              {current.title[0]}
+            <h1>
+              {current.title[0]}{" "}
               <br />
-              {current.title[1]}
+              {current.title[1]}{" "}
               <br />
               <em>{current.title[2]}</em>
             </h1>
@@ -208,6 +196,7 @@ export function HomePage() {
                 </div>
               ))}
             </dl>
+            </div>
             <div className="ed-slide-controls">
               {heroSlides.map((h, i) => (
                 <button
@@ -232,10 +221,25 @@ export function HomePage() {
               </button>
             </div>
           </div>
-        </div>
-        <div className="ed-badge">
-          <strong>Free</strong>
-          <span>quotation &amp; design support</span>
+          <div className="ed-hero-visual" aria-live="off">
+            <div className="ed-hero-orbit" aria-hidden="true" />
+            <div className="ed-hero-bg">
+              {heroSlides.map((h, i) => (
+                <img
+                  key={h.slug}
+                  src={h.image}
+                  alt={i === slide ? h.alt : ""}
+                  aria-hidden={i !== slide}
+                  className={i === slide ? "is-active" : ""}
+                  fetchPriority={i === 0 ? "high" : "low"}
+                />
+              ))}
+            </div>
+            <div className="ed-badge">
+              <strong>Free</strong>
+              <span>quotation &amp; design support</span>
+            </div>
+          </div>
         </div>
         <a href="#services" className="ed-scroll" aria-label="Scroll to services">
           <ArrowDown />
