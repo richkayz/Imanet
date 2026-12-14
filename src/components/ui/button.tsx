@@ -11,7 +11,7 @@ const buttonVariants = cva(
       variant: {
         hero: "btn-brand border border-transparent bg-(image:--gradient-brand) text-primary-foreground shadow-(--shadow-brand) hover:opacity-90",
         light: "btn-brand border border-transparent bg-(image:--gradient-brand) text-primary-foreground shadow-(--shadow-brand) hover:opacity-90",
-        whatsapp: "btn-brand border border-transparent bg-(image:--gradient-brand) text-primary-foreground shadow-(--shadow-brand) hover:opacity-90",
+        whatsapp: "btn-brand border border-transparent bg-whatsapp text-whatsapp-foreground shadow-sm hover:opacity-90",
         default: "btn-brand border border-transparent bg-(image:--gradient-brand) text-primary-foreground shadow-(--shadow-brand) hover:opacity-90",
         destructive: "bg-destructive text-destructive-foreground shadow-sm hover:bg-destructive/90",
         outline: "btn-brand border border-transparent bg-(image:--gradient-brand) text-primary-foreground shadow-(--shadow-brand) hover:opacity-90",
