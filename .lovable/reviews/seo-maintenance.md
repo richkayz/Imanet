@@ -4,7 +4,7 @@ Implemented unique search titles and descriptions for all seven pages, self-refe
 
 ## Publishing
 
-The live website receives these changes only after publishing. The sitemap will then be available at https://www.prntx.xyz/sitemap.xml.
+The live website receives these changes only after publishing. The sitemap will then be available at https://imanetconcepts.com/sitemap.xml.
 
 ## When the domain changes
 
@@ -18,4 +18,4 @@ The live website receives these changes only after publishing. The sitemap will 
 
 Technical setup improves discoverability but cannot guarantee indexing or the highest ranking. Next, measure actual search queries in Search Console, build useful service-specific pages from the owner's real work and specifications, maintain an accurate Google Business Profile, and seek genuine client reviews and relevant local links. Do not buy links, invent reviews or manufacture client counts.
 
-Before using the existing support-hours, client-count and turnaround claims as evidence in future SEO content, ask the owner to verify them. Confirm the real business email before using it in structured data.
+Before using the existing support-hours, client-count and turnaround claims as evidence in future SEO content, ask the owner to verify them. The business email connect@imanetconcepts.com is confirmed and included in structured data.

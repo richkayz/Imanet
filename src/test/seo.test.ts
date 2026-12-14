@@ -3,7 +3,8 @@ import { QueryClient } from "@tanstack/react-query";
 import { createRouter } from "@tanstack/react-router";
 import { routeTree } from "@/routeTree.gen";
 import { sitemapStaticPaths, sitemapXML } from "@/lib/sitemap";
-import { pageHead } from "@/lib/site-data";
+import { pageHead, services } from "@/lib/site-data";
+import { serviceSearch } from "@/lib/seo";
 
 describe("Search discovery configuration", () => {
   it("Lists all seven public content pages without listing the sitemap itself", () => {
@@ -19,7 +20,13 @@ describe("Search discovery configuration", () => {
   });
   it("Gives each page a self-referencing canonical and Open Graph URL", () => {
     const head = pageHead("Printing Services", "Our printing services", "/services");
-    expect(head.links).toEqual([{ rel: "canonical", href: "https://www.prntx.xyz/services" }]);
-    expect(head.meta).toContainEqual({ property: "og:url", content: "https://www.prntx.xyz/services" });
+    expect(head.links).toEqual([{ rel: "canonical", href: "https://imanetconcepts.com/services" }]);
+    expect(head.meta).toContainEqual({ property: "og:url", content: "https://imanetconcepts.com/services" });
+  });
+  it("Gives every service its own search title and description", () => {
+    for (const service of services) {
+      expect(serviceSearch[service.name]?.title).toBeTruthy();
+      expect(serviceSearch[service.name]?.description.length).toBeLessThanOrEqual(170);
+    }
   });
 });

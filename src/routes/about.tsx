@@ -5,8 +5,8 @@ export const Route = createFileRoute("/about")({
   staticData: { sitemap: true },
   head: () =>
     pageHead(
-      "About Our Printing & Branding Studio",
-      "Meet IMANET Concepts and discover our approach to commercial printing, custom packaging and corporate branding, from artwork to the final finish.",
+      "About Our Kampala Printing & Branding Team",
+      "IMANET Concepts is a Kampala team handling branding, signage, packaging, uniforms and printing under one roof for businesses across Uganda.",
       "/about",
     ),
   component: AboutPage,

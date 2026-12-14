@@ -8,8 +8,8 @@ export const Route = createFileRoute("/")({
   staticData: { sitemap: true },
   head: () =>
     pageHead(
-      "Commercial Printing, Packaging & Branding",
-      "Standout commercial printing, custom packaging, corporate uniforms and branding from IMANET Concepts. Explore our work and request a tailored quotation.",
+      "Printing & Branding Company in Kampala, Uganda",
+      "Fleet branding, 3D signage, custom packaging, banners, corporate uniforms, safetywear and branded gifts from IMANET Concepts in Kampala, Uganda. Get a free quote.",
       "/",
     ),
   component: HomePage,

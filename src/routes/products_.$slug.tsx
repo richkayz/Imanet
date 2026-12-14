@@ -2,6 +2,7 @@ import { createFileRoute, Link, notFound } from "@tanstack/react-router";
 import { DetailPage } from "@/components/site/detail";
 import { productDetails, slugify } from "@/lib/details";
 import { pageHead, products } from "@/lib/site-data";
+import { breadcrumbSchema, productSearchTitle } from "@/lib/seo";
 
 export const Route = createFileRoute("/products_/$slug")({
   staticData: { sitemap: true },
@@ -13,7 +14,14 @@ export const Route = createFileRoute("/products_/$slug")({
   head: ({ loaderData, params }) => {
     const copy = loaderData ? productDetails[loaderData.name] : undefined;
     if (!loaderData || !copy) return { meta: [{ title: "Product | IMANET Concepts" }, { name: "robots", content: "noindex" }] };
-    return pageHead(loaderData.name, copy.intro, `/products/${params.slug}`);
+    const path = `/products/${params.slug}`;
+    return pageHead(productSearchTitle(loaderData.name), copy.intro, path, [
+      breadcrumbSchema([
+        { name: "Home", path: "/" },
+        { name: "Products", path: "/products" },
+        { name: loaderData.name, path },
+      ]),
+    ]);
   },
   component: ProductDetail,
   notFoundComponent: () => (

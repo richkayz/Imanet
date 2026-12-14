@@ -819,8 +819,9 @@ export const portfolioProjects = [
     height: 1200,
   },
 ];
-export function pageHead(title: string, description: string, path: string) {
+export function pageHead(title: string, description: string, path: string, schemas: object[] = []) {
   return {
+    scripts: schemas.map((schema) => ({ type: "application/ld+json", children: JSON.stringify(schema) })),
     meta: [
       { title: `${title} | IMANET Concepts` },
       { name: "description", content: description },

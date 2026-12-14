@@ -5,8 +5,8 @@ export const Route = createFileRoute("/services")({
   staticData: { sitemap: true },
   head: () =>
     pageHead(
-      "Printing, Packaging & Corporate Branding Services",
-      "Explore commercial and digital printing, custom packaging, signage, vehicle branding, uniforms and promotional merchandise from IMANET Concepts.",
+      "Printing, Branding & Signage Services in Uganda",
+      "Fleet branding, 3D signage, packaging, banners, uniforms, large format printing, corporate gifts and safetywear in Kampala, Uganda, all from IMANET Concepts.",
       "/services",
     ),
   component: ServicesPage,

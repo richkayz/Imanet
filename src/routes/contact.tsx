@@ -5,8 +5,8 @@ export const Route = createFileRoute("/contact")({
   staticData: { sitemap: true },
   head: () =>
     pageHead(
-      "Contact IMANET Concepts",
-      "Discuss your next print, packaging or branding project with IMANET Concepts. Call or WhatsApp +256 703 779 656, or prepare an enquiry online.",
+      "Contact Us in Kampala, Uganda",
+      "Call or WhatsApp IMANET Concepts on +256 703 779 656, or email connect@imanetconcepts.com, for printing, signage, packaging and branding in Kampala, Uganda.",
       "/contact",
     ),
   component: ContactPage,

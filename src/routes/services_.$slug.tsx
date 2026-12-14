@@ -2,6 +2,7 @@ import { createFileRoute, Link, notFound, redirect } from "@tanstack/react-route
 import { DetailPage } from "@/components/site/detail";
 import { serviceDetails, slugify } from "@/lib/details";
 import { pageHead, serviceRedirects, services } from "@/lib/site-data";
+import { breadcrumbSchema, serviceSchema, serviceSearch } from "@/lib/seo";
 
 export const Route = createFileRoute("/services_/$slug")({
   staticData: { sitemap: true },
@@ -15,7 +16,17 @@ export const Route = createFileRoute("/services_/$slug")({
   head: ({ loaderData, params }) => {
     const copy = loaderData ? serviceDetails[loaderData.name] : undefined;
     if (!loaderData || !copy) return { meta: [{ title: "Service | IMANET Concepts" }, { name: "robots", content: "noindex" }] };
-    return pageHead(loaderData.name, copy.intro, `/services/${params.slug}`);
+    const path = `/services/${params.slug}`;
+    const search = serviceSearch[loaderData.name];
+    const image = services.find((s) => s.name === loaderData.name)?.image;
+    return pageHead(search?.title ?? loaderData.name, search?.description ?? copy.intro, path, [
+      serviceSchema(loaderData.name, copy.intro, path, image),
+      breadcrumbSchema([
+        { name: "Home", path: "/" },
+        { name: "Services", path: "/services" },
+        { name: loaderData.name, path },
+      ]),
+    ]);
   },
   component: ServiceDetail,
   notFoundComponent: () => (

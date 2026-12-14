@@ -5,8 +5,8 @@ export const Route = createFileRoute("/portfolio")({
   staticData: { sitemap: true },
   head: () =>
     pageHead(
-      "Printing & Branding Portfolio",
-      "See IMANET Concepts’ printing and branding work: restaurant menus, vehicle graphics, retail packaging, business signage and promotional merchandise.",
+      "Our Work: Fleet Branding, Signage & Packaging",
+      "Real IMANET Concepts projects in Uganda: branded trucks, illuminated signage, product packaging, banners, safety gear and promotional merchandise.",
       "/portfolio",
     ),
   component: PortfolioPage,

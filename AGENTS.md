@@ -41,3 +41,4 @@ use the editor.
 - Services are the owner's eight final categories in site-data `services` order; renamed service slugs 301-redirect via `serviceRedirects` so old links keep working.
 - Homepage hero uses separate copy and contain-fit photo columns with staggered layer entrances; its three-slide timer, dot/pause controls and reduced-motion opt-out stay together so text and original photos remain synchronized.
 - Scope footer and ContactBand colour roles locally in the shared stylesheet so footer refinements do not recolour other page sections.
+- Search titles and descriptions for service pages live in `serviceSearch` in src/lib/seo.ts keyed by service name; add an entry with every new service so its page targets the searched term rather than the on-page slogan.

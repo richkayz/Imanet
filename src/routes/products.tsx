@@ -5,8 +5,8 @@ export const Route = createFileRoute("/products")({
   staticData: { sitemap: true },
   head: () =>
     pageHead(
-      "Custom Packaging, Uniforms & Branded Merchandise",
-      "Browse printed paper bags, custom boxes, restaurant menus, corporate uniforms, ceramic mugs and personalised gifts. Enquire with IMANET Concepts.",
+      "Branded Products, Packaging & Uniforms in Uganda",
+      "Branded paper bags, custom boxes, restaurant menus, business cards, uniforms, mugs and corporate gift sets made in Kampala, Uganda. Request a quote in UGX.",
       "/products",
     ),
   component: ProductsPage,

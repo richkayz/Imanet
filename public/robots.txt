@@ -13,4 +13,4 @@ Allow: /
 User-agent: *
 Allow: /
 
-Sitemap: https://www.prntx.xyz/sitemap.xml
+Sitemap: https://imanetconcepts.com/sitemap.xml

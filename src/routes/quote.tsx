@@ -7,8 +7,8 @@ export const Route = createFileRoute("/quote")({
     typeof search["product"] === "string" ? { product: search["product"] } : {},
   head: () =>
     pageHead(
-      "Request a Printing & Branding Quote",
-      "Request a tailored quotation for printing, packaging, signage, uniforms or branded merchandise. Share your requirements with IMANET Concepts.",
+      "Get a Free Printing & Branding Quote in Uganda",
+      "Request a free quotation in UGX for fleet branding, signage, packaging, banners, uniforms or branded merchandise from IMANET Concepts in Kampala.",
       "/quote",
     ),
   component: QuoteRoute,
