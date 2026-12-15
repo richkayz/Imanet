@@ -318,11 +318,10 @@ export function HomePage() {
         </div>
 
         <div className="container">
-          <ol className="numbered-services">
-            {services.map((s, i) => (
+          <ul className="numbered-services">
+            {services.map((s) => (
               <li key={s.name}>
                 <Link to="/services/$slug" params={{ slug: slugify(s.name) }} className="numbered-row numbered-row-with-photo">
-                  <span className="num">{String(i + 1).padStart(2, "0")}</span>
                   <span className="numbered-title">{s.name}</span>
                   <span className="numbered-text">{s.text}</span>
                   <img src={s.image} alt={s.name} loading="lazy" />
@@ -330,7 +329,7 @@ export function HomePage() {
                 </Link>
               </li>
             ))}
-          </ol>
+          </ul>
         </div>
       </section>
 
