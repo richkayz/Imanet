@@ -2926,7 +2926,7 @@ main { overflow-x: clip; }
 }
 
 /* Homepage audience labels: concise, icon-led and royal blue. */
-.home-audiences { --audience-blue: #2548B8; }
+.home-audiences { --audience-blue: var(--royal-blue); }
 .home-audiences .eyebrow, .home-audiences .serve-title, .home-audiences .serve-title em { color: var(--audience-blue); }
 .audience-icon-list { list-style: none; margin: 36px 0 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 48px; }
 .audience-icon-list li { display: grid; grid-template-columns: 64px minmax(0, 1fr); gap: 20px; align-items: center; padding: 26px 0; border-bottom: 1px solid var(--border); }
@@ -2938,4 +2938,25 @@ main { overflow-x: clip; }
   .audience-icon-list li { grid-template-columns: 52px minmax(0, 1fr); gap: 16px; padding: 20px 0; }
   .audience-icon { width: 52px; height: 52px; border-radius: 14px; }
   .audience-icon svg { width: 26px; height: 26px; }
+}
+
+/* Latest owner palette: one royal-blue identity throughout the site. */
+:root {
+  --royal-blue: #2548B8;
+  --navy-deep: var(--royal-blue);
+  --navy-soft: var(--royal-blue);
+  --blue-strong: var(--royal-blue);
+  --blue-light: color-mix(in oklab, var(--royal-blue) 28%, white);
+  --blue-wash: color-mix(in oklab, var(--royal-blue) 4%, white);
+  --hover-blue: var(--royal-blue);
+  --secondary: color-mix(in oklab, var(--royal-blue) 6%, white);
+  --accent: color-mix(in oklab, var(--royal-blue) 8%, white);
+  --border: color-mix(in oklab, var(--royal-blue) 16%, white);
+  --muted-foreground: color-mix(in oklab, var(--royal-blue) 55%, #555555);
+  --gradient-brand: linear-gradient(90deg, var(--royal-blue), color-mix(in oklab, var(--royal-blue) 90%, white));
+}
+.contact-band, .site-footer {
+  --footer-navy: var(--royal-blue);
+  --footer-blue: var(--royal-blue);
+  --footer-highlight: color-mix(in oklab, var(--royal-blue) 18%, white);
 }
