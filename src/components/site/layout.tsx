@@ -125,6 +125,7 @@ export function SiteFooter() {
         <div className="footer-main">
           <div className="footer-brand">
             <Logo />
+            <span className="footer-kicker">Branding, print & production</span>
             <p>
               From a first impression to a lasting identity. Quality printing and thoughtful
               branding, made in Kampala.
@@ -170,7 +171,7 @@ export function SiteFooter() {
         </div>
         <div className="footer-bottom">
           <span>© 2026 IMANET Concepts. All rights reserved.</span>
-          <span>Made with care. Printed with purpose.</span>
+          <span className="footer-bottom-note">Made with care. Printed with purpose.</span>
         </div>
       </div>
     </footer>

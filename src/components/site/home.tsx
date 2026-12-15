@@ -21,9 +21,9 @@ import wideFormatPrinter from "@/assets/portfolio/wide-format-banner-printer.jpe
 import printRoom from "@/assets/portfolio/large-format-print-room.jpeg";
 import packagingBag from "@/assets/portfolio/hima-cement-paper-bag.jpeg";
 import uniforms from "@/assets/portfolio/branded-uniform-aprons.jpeg";
-import signage from "@/assets/portfolio/fabricated-signage-installation.jpeg";
+import signage from "@/assets/portfolio/Fabrications.jpeg";
 import fabrication from "@/assets/portfolio/fabrication-workshop-sign.jpeg";
-import fleetTeam from "@/assets/portfolio/branded-fleet-team.jpeg";
+import fleetTeam from "@/assets/portfolio/fleet-branding-team.jpeg";
 import luxuryBags from "@/assets/portfolio/kiden-luxury-wear-bags.jpeg";
 import retailBags from "@/assets/portfolio/hayinza-estore-shopping-bags.jpeg";
 import hairBags from "@/assets/portfolio/amg-luxury-hair-bags.jpeg";
@@ -82,6 +82,12 @@ const marqueeServices = [
 
 const capabilities = [
   {
+    name: "Printing & production",
+    text: "Backdrops, banners, stationery and full-colour large-format work.",
+    image: printRoom,
+    slug: "digital-and-large-format-printing",
+  },
+  {
     name: "Signage & fabrication",
     text: "Dimensional letters, illuminated signs and fabricated brand structures.",
     image: signage,
@@ -92,12 +98,6 @@ const capabilities = [
     text: "Durable graphics that turn roads and work fleets into moving media.",
     image: fleetTeam,
     slug: "fleet-branding",
-  },
-  {
-    name: "Printing & production",
-    text: "Backdrops, banners, stationery and full-colour large-format work.",
-    image: printRoom,
-    slug: "digital-and-large-format-printing",
   },
   {
     name: "Uniforms & workwear",
@@ -330,7 +330,7 @@ export function HomePage() {
       <section id="services" className="art-capabilities">
         <div className="container">
           <header className="art-section-header">
-            <p>01 / Capabilities</p>
+            <p>Capabilities</p>
             <h2>One studio.<br /><em>Every brand touchpoint.</em></h2>
             <Link to="/services">
               View all services
@@ -339,7 +339,7 @@ export function HomePage() {
           </header>
 
           <div className="art-capability-list">
-            {capabilities.map((item, index) => (
+            {capabilities.map((item) => (
               <Link
                 key={item.name}
                 to="/services/$slug"
@@ -348,9 +348,6 @@ export function HomePage() {
               >
                 <div className="art-capability-media">
                   <img src={item.image} alt="" loading="lazy" />
-                  <span className="art-capability-number">
-                    {String(index + 1).padStart(2, "0")}
-                  </span>
                   <span className="art-capability-arrow-wrap" aria-hidden="true">
                     <ArrowUpRight className="art-capability-arrow" />
                   </span>
@@ -368,7 +365,7 @@ export function HomePage() {
       <section className="art-work">
         <div className="container">
           <header className="art-section-header art-work-header">
-            <p>02 / Selected work</p>
+            <p>Selected work</p>
             <h2>Built to be seen.<br /><em>Made to be remembered.</em></h2>
             <Link to="/portfolio">
               Open portfolio
@@ -398,7 +395,7 @@ export function HomePage() {
       <section className="art-products">
         <div className="container">
           <header className="art-section-header">
-            <p>03 / Popular products</p>
+            <p>Popular products</p>
             <h2>Small details.<br /><em>Big brand presence.</em></h2>
             <Link to="/products">
               Browse products
@@ -416,7 +413,7 @@ export function HomePage() {
       <section className="art-process">
         <div className="container">
           <header className="art-process-header">
-            <p>04 / The process</p>
+            <p>The process</p>
             <h2>Clear thinking.<br /><em>Careful making.</em></h2>
           </header>
           <ol>
