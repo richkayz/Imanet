@@ -2924,3 +2924,18 @@ main { overflow-x: clip; }
   .ed-slide-content > .ed-kicker, .ed-slide-content > .ed-slide-label, .ed-slide-content > h1, .ed-slide-content > p, .ed-slide-content > .ed-hero-actions, .ed-slide-content > .ed-stats { animation: none; }
   .ed-hero .ed-hero-bg img { transition: none; transform: none; }
 }
+
+/* Homepage audience labels: concise, icon-led and royal blue. */
+.home-audiences { --audience-blue: #2548B8; }
+.home-audiences .eyebrow, .home-audiences .serve-title, .home-audiences .serve-title em { color: var(--audience-blue); }
+.audience-icon-list { list-style: none; margin: 36px 0 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 48px; }
+.audience-icon-list li { display: grid; grid-template-columns: 64px minmax(0, 1fr); gap: 20px; align-items: center; padding: 26px 0; border-bottom: 1px solid var(--border); }
+.audience-icon { width: 64px; height: 64px; display: grid; place-items: center; border-radius: 18px; background: color-mix(in oklab, var(--audience-blue) 8%, var(--background)); color: var(--audience-blue); }
+.audience-icon svg { width: 30px; height: 30px; stroke-width: 1.7; }
+.audience-icon-list h3 { margin: 0; color: var(--audience-blue); font-size: clamp(18px, 2vw, 24px); font-weight: 700; line-height: 1.35; }
+@media (max-width: 700px) {
+  .audience-icon-list { grid-template-columns: minmax(0, 1fr); margin-top: 24px; }
+  .audience-icon-list li { grid-template-columns: 52px minmax(0, 1fr); gap: 16px; padding: 20px 0; }
+  .audience-icon { width: 52px; height: 52px; border-radius: 14px; }
+  .audience-icon svg { width: 26px; height: 26px; }
+}

@@ -6,6 +6,10 @@ import {
   ArrowUpRight,
   BookOpen,
   Boxes,
+  Building2,
+  Factory,
+  GraduationCap,
+  Rocket,
   Flag,
   Gift,
   Palette,
@@ -109,6 +113,8 @@ const faqs = [
   { q: "Do you deliver?", a: "We deliver across Kampala and can arrange delivery to other parts of Uganda." },
   { q: "How do I get a quote?", a: "Send us a message on WhatsApp or fill in the quote form with your product, quantity and deadline." },
 ];
+
+const audienceIcons = [Truck, Factory, Boxes, Building2, GraduationCap, Rocket];
 
 export function HomePage() {
   const [ribbonPlaying, setRibbonPlaying] = useState(false);
@@ -383,19 +389,22 @@ export function HomePage() {
       </section>
 
       <section className="ed-section">
-        <div className="container">
+        <div className="container home-audiences">
           <span className="eyebrow home-heading">Who we serve</span>
           <h2 className="ed-title serve-title">
             From fast-growing startups to heavy-duty industry leaders —{" "}
             <em>if you’re building something real, we’re built for you.</em>
           </h2>
-          <ul className="type-list compact">
-            {audienceSegments.map((a) => (
-              <li key={a.title}>
-                <h3>{a.title}</h3>
-                <p>{a.text}</p>
-              </li>
-            ))}
+          <ul className="audience-icon-list">
+            {audienceSegments.map((a, i) => {
+              const Icon = audienceIcons[i] ?? Building2;
+              return (
+                <li key={a.title}>
+                  <span className="audience-icon"><Icon aria-hidden="true" /></span>
+                  <h3>{a.title}</h3>
+                </li>
+              );
+            })}
           </ul>
         </div>
       </section>
