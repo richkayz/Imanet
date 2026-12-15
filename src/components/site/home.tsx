@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { Link } from "@tanstack/react-router";
 import {
   ArrowDown,
@@ -28,7 +28,6 @@ import luxuryBags from "@/assets/portfolio/kiden-luxury-wear-bags.jpeg";
 import retailBags from "@/assets/portfolio/hayinza-estore-shopping-bags.jpeg";
 import hairBags from "@/assets/portfolio/amg-luxury-hair-bags.jpeg";
 import satinBags from "@/assets/portfolio/black-satin-drawstring-bags.jpeg";
-import confidentSafetyTeam from "@/assets/portfolio/confident-safety-team.png.asset.json";
 import cyprusMedicalCenterSignage from "@/assets/portfolio/cyprus-medical-center-signage.png.asset.json";
 
 const heroSlides = [
@@ -143,7 +142,9 @@ const faqs = [
 
 export function HomePage() {
   const [slide, setSlide] = useState(0);
+  const [previousSlide, setPreviousSlide] = useState(0);
   const [playing, setPlaying] = useState(true);
+  const slideRef = useRef(slide);
 
   useEffect(() => {
     if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
@@ -153,29 +154,45 @@ export function HomePage() {
 
   useEffect(() => {
     if (!playing) return;
-    const timer = window.setInterval(
-      () => setSlide((current) => (current + 1) % heroSlides.length),
-      7000,
-    );
+    const timer = window.setInterval(() => {
+      const current = slideRef.current;
+      const next = (current + 1) % heroSlides.length;
+      setPreviousSlide(current);
+      slideRef.current = next;
+      setSlide(next);
+    }, 7000);
     return () => window.clearInterval(timer);
   }, [playing]);
 
+  useEffect(() => {
+    const nextSlide = (slide + 1) % heroSlides.length;
+    const image = new Image();
+    image.src = heroSlides[nextSlide]!.image;
+  }, [slide]);
+
   const current = heroSlides[slide]!;
+  const visibleSlides =
+    previousSlide === slide ? [slide] : [previousSlide, slide];
 
   return (
     <>
       <section className="art-hero" aria-label="Featured work">
         <div className="art-hero-photo" aria-live="off">
-          {heroSlides.map((item, index) => (
+          {visibleSlides.map((index) => {
+            const item = heroSlides[index]!;
+            return (
             <img
               key={item.slug}
               src={item.image}
               alt={index === slide ? item.alt : ""}
               aria-hidden={index !== slide}
               className={index === slide ? "is-active" : ""}
-              fetchPriority={index === 0 ? "high" : "low"}
+              fetchPriority={index === slide ? "high" : "low"}
+              loading={index === slide ? "eager" : "lazy"}
+              decoding="async"
             />
-          ))}
+            );
+          })}
           <span className="art-photo-rule" aria-hidden="true" />
         </div>
 
@@ -212,6 +229,8 @@ export function HomePage() {
                   aria-current={index === slide}
                   aria-label={`Show ${item.label} slide`}
                   onClick={() => {
+                    setPreviousSlide(slide);
+                    slideRef.current = index;
                     setSlide(index);
                     setPlaying(false);
                   }}
@@ -259,7 +278,7 @@ export function HomePage() {
       <section className="art-fleet-feature" aria-labelledby="fleet-feature-title">
         <div className="art-fleet-photo">
           <img
-            src={confidentSafetyTeam.url}
+            src="/images/portfolio/confident-safety-team.webp"
             alt="Two branded safety-team members standing confidently together"
             loading="eager"
           />
