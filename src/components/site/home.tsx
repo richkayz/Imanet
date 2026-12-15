@@ -111,23 +111,6 @@ const faqs = [
   { q: "How do I get a quote?", a: "Send us a message on WhatsApp or fill in the quote form with your product, quantity and deadline." },
 ];
 
-const showcase = [
-  { name: "Elgon Bottling truck branding", image: workPhotos.elgonWaterTruck, className: "mosaic-wide" },
-  { name: "On the go retail display", image: workPhotos.onTheGoWallDisplay, className: "mosaic-tall" },
-  { name: "Astela neon sign", image: workPhotos.astelaNeon, className: "" },
-  { name: "Tunafes advertising truck", image: workPhotos.tunafesTruck, className: "" },
-  { name: "Splash Kachupa event tent", image: workPhotos.brandedEventTent, className: "mosaic-wide" },
-  { name: "Premium takeaway packaging", image: workPhotos.takeawayPackaging, className: "" },
-  { name: "Tile adhesive shop display", image: workPhotos.tileAdhesiveDisplay, className: "mosaic-tall" },
-  { name: "Hospitality uniforms", image: workPhotos.hospitalityUniforms, className: "mosaic-wide" },
-  { name: "Corporate waistcoats", image: workPhotos.corporateWaistcoats, className: "mosaic-tall" },
-  { name: "FAMO Engineering safety gear", image: workPhotos.famoSafetyGear, className: "" },
-  { name: "Branded safety gear", image: workPhotos.uipeSafetyGear, className: "" },
-  { name: "Kwanjula gift packaging", image: workPhotos.kwanjulaPackaging, className: "mosaic-wide" },
-  { name: "Beblu pizza boxes", image: workPhotos.pizzaBoxBranding, className: "" },
-  { name: "Corporate merchandise", image: workPhotos.corporateMerchandise, className: "" },
-];
-
 export function HomePage() {
   const [ribbonPlaying, setRibbonPlaying] = useState(false);
   const [slide, setSlide] = useState(0);
@@ -419,31 +402,6 @@ export function HomePage() {
                 <ArrowUpRight />
               </Link>
             </Button>
-          </div>
-        </div>
-      </section>
-
-      <section className="ed-section ed-navy">
-        <div className="container">
-          <div className="rail-head">
-            <div className="ed-head">
-              <span className="eyebrow home-heading">Selected work</span>
-              <h2>
-                The print is <em>the proof.</em>
-              </h2>
-            </div>
-            <Link to="/portfolio" className="text-link">
-              Full portfolio
-              <ArrowRight />
-            </Link>
-          </div>
-          <div className="mosaic">
-            {showcase.map((s) => (
-              <Link key={s.name} to="/products" className={`mosaic-item work-mosaic-item ${s.className}`}>
-                <img src={s.image} alt={s.name} loading="lazy" />
-                <span>{s.name}</span>
-              </Link>
-            ))}
           </div>
         </div>
       </section>
