@@ -103,13 +103,6 @@ const services = [
   { name: "Safetywear", text: "Reflective vests, coveralls and helmets branded with your logo.", image: workPhotos.uipeSafetyGear },
 ];
 
-const branding = [
-  { title: "Logo Design", text: "A distinctive mark with variations ready for print and screen." },
-  { title: "Brand Identity", text: "Colours, type and stationery brought together as one system." },
-  { title: "Social Media Design", text: "On-brand artwork for posts, adverts and campaigns." },
-  { title: "Brand Consultancy", text: "Practical advice on how your brand should look and speak." },
-];
-
 const faqs = [
   { q: "How long does printing take?", a: "Most jobs are ready in 3 to 10 working days depending on the product, quantity and finish. Tell us your deadline and we will plan around it." },
   { q: "Do you help with design?", a: "Yes. Our team can design from scratch or refine your existing artwork so it prints perfectly." },
@@ -470,29 +463,6 @@ export function HomePage() {
               </li>
             ))}
           </ul>
-        </div>
-      </section>
-
-      <section className="ed-section ed-paper">
-        <div className="container branding-split">
-          <div>
-            <span className="eyebrow home-heading">Branding</span>
-            <h2 className="ed-title">
-              Boost your brand with <em>thoughtful design.</em>
-            </h2>
-            <p className="ed-lead">
-              Before anything is printed, it has to look right. Our designers shape identities that
-              work on paper, packaging and screen.
-            </p>
-          </div>
-          <div className="branding-grid">
-            {branding.map((b) => (
-              <div key={b.title}>
-                <h3>{b.title}</h3>
-                <p>{b.text}</p>
-              </div>
-            ))}
-          </div>
         </div>
       </section>
 
