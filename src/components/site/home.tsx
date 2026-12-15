@@ -26,7 +26,6 @@ import {
   audienceSegments,
   bambooPhoto,
   differentiators,
-  products,
   slogan,
   statement,
   workPhotos,
@@ -37,7 +36,7 @@ import menuShowcase from "@/assets/portfolio/cyprus-medical-center-signage.png.a
 import statementPhoto from "@/assets/portfolio/confident-safety-team.png.asset.json";
 import tumbler from "@/assets/portfolio/branded-tumbler.asset.json";
 import { slugify } from "@/lib/details";
-import { ContactBand, ProductCard } from "./shared";
+import { ContactBand } from "./shared";
 
 const stats = [
   { value: "24/7", label: "WhatsApp support" },
@@ -350,28 +349,6 @@ export function HomePage() {
               <ArrowUpRight />
             </Link>
           </Button>
-        </div>
-      </section>
-
-      <section className="ed-section ed-paper">
-        <div className="container">
-          <div className="rail-head">
-            <div className="ed-head">
-              <span className="eyebrow home-heading">Popular products</span>
-              <h2>
-                Made to make <em>an impression.</em>
-              </h2>
-            </div>
-            <Link to="/products" className="text-link">
-              View all products
-              <ArrowRight />
-            </Link>
-          </div>
-        </div>
-        <div className="product-rail">
-          {products.map((product) => (
-            <ProductCard key={product.name} product={product} />
-          ))}
         </div>
       </section>
 
