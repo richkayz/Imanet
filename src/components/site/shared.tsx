@@ -35,7 +35,9 @@ export function ContactBand({ showQuote = true }: { showQuote?: boolean }) {
       <div className="container">
         <div>
           <span className="eyebrow">BIG IDEAS START WITH A CONVERSATION</span>
-          <h2>Let’s bring your brand to life.</h2>
+          <h2>
+            Let’s bring your brand <em>to life.</em>
+          </h2>
           <p>A simple question. A fresh idea. Your next great project.</p>
         </div>
         <div className="contact-band-actions">
