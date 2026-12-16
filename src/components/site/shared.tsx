@@ -47,7 +47,7 @@ export function ContactBand({ showQuote = true }: { showQuote?: boolean }) {
               </Link>
             </Button>
           )}
-          <Button asChild variant="light" size="lg" className="contact-band-whatsapp">
+          <Button asChild variant="whatsapp" size="lg" className="contact-band-whatsapp">
             <a href={whatsapp()} target="_blank" rel="noreferrer">
               <MessageCircle />
               Talk on WhatsApp
@@ -92,7 +92,7 @@ export function ProductCard({
               <ArrowRight />
             </Link>
           </Button>
-          <Button asChild variant="ghost" size="icon" className="whatsapp-icon">
+          <Button asChild variant="whatsapp" size="icon" className="whatsapp-icon">
             <a
               href={whatsapp(
                 `Hello IMANET Concepts, I’m interested in ${product.name}. Please share a quotation in UGX.`,

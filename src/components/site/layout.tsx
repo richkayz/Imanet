@@ -64,7 +64,7 @@ export function SiteHeader() {
             ))}
           </nav>
           <div className="header-actions">
-            <Button asChild variant="outline" className="header-whatsapp">
+            <Button asChild variant="whatsapp" className="header-whatsapp">
               <a href={whatsapp()} target="_blank" rel="noreferrer">
                 <MessageCircle />
                 WhatsApp

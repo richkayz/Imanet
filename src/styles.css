@@ -2960,3 +2960,21 @@ main { overflow-x: clip; }
   --footer-blue: var(--royal-blue);
   --footer-highlight: color-mix(in oklab, var(--royal-blue) 18%, white);
 }
+
+/* WhatsApp controls retain their own green identity across all page sections. */
+:root { --whatsapp: #128c4a; --whatsapp-hover: #0e713b; }
+.btn-whatsapp,
+.header-actions .header-whatsapp,
+.product-footer .whatsapp-icon,
+.contact-band .contact-band-actions .contact-band-whatsapp {
+  background: var(--whatsapp);
+  color: #ffffff;
+  border-color: transparent;
+}
+.btn-whatsapp:hover,
+.header-actions .header-whatsapp:hover,
+.product-footer .whatsapp-icon:hover,
+.contact-band .contact-band-actions .contact-band-whatsapp:hover {
+  background: var(--whatsapp-hover);
+  color: #ffffff;
+}
