@@ -28,7 +28,6 @@ import {
 } from "@/components/ui/accordion";
 import {
   audienceSegments,
-  bambooPhoto,
   differentiators,
   slogan,
   statement,
@@ -39,6 +38,7 @@ import restaurantMenus from "@/assets/portfolio/restaurant-menus.asset.json";
 import menuShowcase from "@/assets/portfolio/cyprus-medical-center-signage.png.asset.json";
 import statementPhoto from "@/assets/portfolio/confident-safety-team.png.asset.json";
 import tumbler from "@/assets/portfolio/branded-tumbler.asset.json";
+import fabrication from "@/assets/portfolio/fabrication.jpeg.asset.json";
 import { slugify } from "@/lib/details";
 import { ContactBand } from "./shared";
 
@@ -360,7 +360,7 @@ export function HomePage() {
       <section className="ed-section">
         <div className="container split-editorial">
           <div className="overlap-stack">
-            <img className="overlap-back" src={bambooPhoto} alt="Personalised bamboo bottles printed by IMANET Concepts" loading="lazy" />
+            <img className="overlap-back" src={fabrication.url} alt="IMANET Concepts team fabricating signage on a blue truck" width={912} height={1600} loading="lazy" />
             <img className="overlap-front" src={tumbler.url} alt="A blue branded insulated tumbler" loading="lazy" />
             <span className="overlap-tag">Real work · Kampala</span>
           </div>
