@@ -39,6 +39,7 @@ import menuShowcase from "@/assets/portfolio/cyprus-medical-center-signage.png.a
 import statementPhoto from "@/assets/portfolio/confident-safety-team.png.asset.json";
 import tumbler from "@/assets/portfolio/branded-tumbler.asset.json";
 import fabrication from "@/assets/portfolio/fabrication.jpeg.asset.json";
+import largePrinter from "@/assets/portfolio/large-printer.jpeg.asset.json";
 import { slugify } from "@/lib/details";
 import { ContactBand } from "./shared";
 
@@ -336,6 +337,43 @@ export function HomePage() {
               </li>
             ))}
           </ul>
+        </div>
+        <div className="ed-showcase printer-showcase">
+          <div className="container ed-showcase-inner">
+            <div className="ed-showcase-copy">
+              <span className="eyebrow">Printer repair &amp; servicing</span>
+              <h3>
+                Keep your printers running. <em>Keep your business moving.</em>
+              </h3>
+              <p>
+                A printer problem shouldn’t bring your working day to a halt. From everyday office
+                printers to large-format equipment, we help identify faults, resolve printing
+                problems and keep your machines ready for the next job.
+              </p>
+              <p>
+                Whether you’re dealing with paper jams, uneven print quality or a machine that
+                needs attention, talk to us about repairs, routine servicing and practical
+                maintenance support. Tell us the model and what’s going wrong so we can advise
+                on the next step.
+              </p>
+              <Button asChild variant="whatsapp">
+                <a href={whatsapp("Hello IMANET Concepts, I need help with printer repair or servicing.")} target="_blank" rel="noreferrer">
+                  <MessageCircle />
+                  Ask about printer servicing
+                  <ArrowRight />
+                </a>
+              </Button>
+            </div>
+            <figure className="ed-showcase-frame">
+              <img
+                src={largePrinter.url}
+                alt="Large-format printers in a print workshop with servicing equipment beside the machine"
+                width={1122}
+                height={1402}
+                loading="lazy"
+              />
+            </figure>
+          </div>
         </div>
       </section>
 
