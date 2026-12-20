@@ -7,6 +7,10 @@ const BUSINESS_ID = `${SITE_ORIGIN}/#business`;
 // What people type into search for each service: the page keeps the owner's wording,
 // the search title and description name the service and where it is offered.
 export const serviceSearch: Record<string, { title: string; description: string }> = {
+  "Printer Repair & Servicing": {
+    title: "Printer Repair, Servicing, Cartridges & Inks in Kampala",
+    description: "Printer repair and servicing in Kampala, Uganda. Ask IMANET Concepts about fault diagnosis, maintenance, toner cartridges and inks matched to your printer.",
+  },
   "Fleet Branding": {
     title: "Fleet & Vehicle Branding in Kampala, Uganda",
     description:

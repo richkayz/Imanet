@@ -13,6 +13,7 @@ import {
   HardHat,
 } from "lucide-react";
 import bamboo from "@/assets/portfolio/bamboo-bottles.asset.json";
+import printerRepair from "@/assets/portfolio/printer-repair-technician.png.asset.json";
 import restaurantMenus from "@/assets/portfolio/restaurant-menus.asset.json";
 import tumbler from "@/assets/portfolio/branded-tumbler.asset.json";
 import vehicle from "@/assets/portfolio/vehicle-branding.asset.json";
@@ -192,6 +193,13 @@ export const services = [
     image: famoSafetyGear.url,
     imageAlt: "FAMO Engineering branded safety gear",
     description: "Reflective vests, coveralls and helmets branded with your logo.",
+  },
+  {
+    name: "Printer Repair & Servicing",
+    icon: Printer,
+    image: printerRepair.url,
+    imageAlt: "Technician servicing an open office printer with tools nearby",
+    description: "Printer fault diagnosis, repairs, preventive servicing, cartridges and inks matched to your machine.",
   },
 ];
 

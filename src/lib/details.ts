@@ -7,6 +7,11 @@ export type DetailCopy = {
   idealFor: string[];
   process: string[];
   faqs: { q: string; a: string }[];
+  storyHeading?: string;
+  featuresHeading?: string;
+  processHeading?: string;
+  ctaHeading?: string;
+  ctaText?: string;
 };
 
 export const slugify = (name: string) =>
@@ -20,6 +25,45 @@ const standardProcess = [
 ];
 
 export const serviceDetails: Record<string, DetailCopy> = {
+  "Printer Repair & Servicing": {
+    headline: "Reliable printers. Clear prints. Less downtime.",
+    intro: "Printer repairs, routine servicing and the right cartridges and inks — practical support to keep your office and print equipment ready for the next job.",
+    storyHeading: "Keep everyday printing dependable.",
+    featuresHeading: "Repairs, servicing and printer supplies.",
+    processHeading: "From printer problem to a practical solution.",
+    ctaHeading: "Let’s get your printer back to work.",
+    ctaText: "Send your printer model, the fault or the cartridge code. We’ll discuss compatibility, availability and the work needed before you decide how to proceed.",
+    story: [
+      "When a printer stops feeding paper, produces faded pages or displays an error, the interruption affects more than one document. Invoices, reports, school materials and customer orders all depend on equipment that works when you need it. We help you describe the problem clearly and work towards a sensible repair or servicing plan.",
+      "Our support brings together fault diagnosis, maintenance and consumables. Share whether you use an office inkjet, laser printer, multifunction copier or large-format machine. The repair options depend on the model, its condition and the parts available; we discuss these with you rather than promise a fix before the machine has been assessed.",
+      "Cartridges and inks are just as important as the machine itself. A similar-looking cartridge or bottle is not necessarily compatible. We use your printer model and supply code to help identify an appropriate option, with price and availability confirmed before an order is agreed.",
+    ],
+    features: [
+      { title: "Printer fault diagnosis", text: "Tell us about error messages, failed print jobs, unusual noises or feeding problems. Assessment helps establish whether the issue involves the machine, supplies, settings or connection." },
+      { title: "Repairs & replacement parts", text: "Support for recurring paper jams, worn feed components and other mechanical faults. Any replacement parts and repair costs are discussed after assessment and depend on model compatibility and availability." },
+      { title: "Routine servicing & maintenance", text: "Cleaning and inspection of accessible components, paper paths and consumable condition, followed by test prints where appropriate. Service intervals depend on your printer and how heavily it is used." },
+      { title: "Print-quality troubleshooting", text: "Help with faded output, streaks, smudging, missing colours or uneven results. We review the supply condition, paper and printer settings before recommending the next step." },
+      { title: "Toner cartridges", text: "Black and colour toner enquiries for laser printers and copiers. Send the machine model, cartridge code and required quantity; genuine or compatible options are discussed according to what is available." },
+      { title: "Ink cartridges & ink bottles", text: "Ink supplies for cartridge and refillable-tank printers, plus enquiries for large-format inks. The ink type must match the specific machine; do not mix inks or refill with an unconfirmed product." },
+      { title: "Drums & maintenance consumables", text: "Ask about imaging drums, maintenance boxes, waste-toner containers and other replaceable supplies. Not every printer uses the same system, so the exact model and part code matter." },
+      { title: "Setup & printing support", text: "Help identifying driver, print-setting and connection issues that can resemble hardware faults. Tell us how the printer is connected and which devices are affected so we can advise on suitable support." },
+    ],
+    idealFor: ["Offices & service providers", "Schools & institutions", "Retail & hospitality teams", "Print shops & production studios", "Small businesses & home offices"],
+    process: [
+      "Describe the issue — send the printer brand and model, error message, symptoms and a sample of the faulty print if available.",
+      "Assess the options — we discuss diagnosis, compatibility and any inspection needed. Repair scope, parts, price and timing are confirmed once the requirements are clear.",
+      "Agree the work or supplies — choose the repair, servicing or consumables option that suits your machine. No assumed parts compatibility or unconfirmed stock promises.",
+      "Check the result — after the agreed work, review print output and receive practical guidance on paper handling, supplies and ongoing care.",
+    ],
+    faqs: [
+      { q: "Which printers can you help with?", a: "Send the exact brand and model of your office inkjet, laser printer, copier or large-format machine. We confirm suitable support, parts and consumable availability for that model before you proceed." },
+      { q: "How do I order the right cartridge or ink?", a: "Share your printer model and the code on the existing cartridge or bottle. Include the colour and quantity you need. We confirm the proposed supply and compatibility before an order is agreed." },
+      { q: "Do you offer genuine and compatible cartridges?", a: "Ask about the available options for your machine. The product type, suitability, price and availability are confirmed for your enquiry; not every option is available for every printer." },
+      { q: "Can servicing prevent printer problems?", a: "Routine care can help identify worn parts, paper-path contamination and supply issues early, but cannot guarantee a printer will never fail. The recommended interval depends on the model, environment and printing volume." },
+      { q: "How much does a repair cost and how long does it take?", a: "Cost and timing depend on the fault, inspection findings and parts availability. Share the model and symptoms for initial guidance; a repair price and schedule are discussed once the work is understood." },
+      { q: "What should I do before asking for help?", a: "Note the error message and printer model. Follow the manufacturer’s safe shutdown instructions, avoid forcing jammed parts and do not open electrical assemblies. Tell us what happened and which troubleshooting steps you have already tried." },
+    ],
+  },
   "Digital & Large Format Printing": {
     headline: "Big prints that stop people in their tracks.",
     intro: "Roll-up banners, billboards, wall graphics, backdrops and window displays printed large, sharp and colour-true — built to be seen from across the room or across the street.",

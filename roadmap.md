@@ -1,4 +1,5 @@
 # Frontend website
+- [ ] Add the printer repair, servicing and consumables detail page, replace its homepage photo and verify discovery and enquiries.
 - [x] Refine the shared footer and contact buttons; verify desktop and mobile presentation.
 - [x] Build seven pages and shared mobile navigation.
 - [x] Add illustrative product imagery and catalogue enquiries.

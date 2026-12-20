@@ -65,7 +65,7 @@ export function DetailPage({
         <div className="container detail-story">
           <div>
             <span className="eyebrow">WHY IT MATTERS</span>
-            <h2>Crafted to make your brand stand out.</h2>
+            <h2>{copy.storyHeading ?? "Crafted to make your brand stand out."}</h2>
           </div>
           <div className="detail-story-copy">
             {copy.story.map((p) => (
@@ -96,7 +96,7 @@ export function DetailPage({
       <section className="section detail-soft">
         <div className="container">
           <span className="eyebrow">WHAT YOU GET</span>
-          <h2 className="detail-h2">Everything included, finished with care.</h2>
+          <h2 className="detail-h2">{copy.featuresHeading ?? "Everything included, finished with care."}</h2>
           <div className="detail-features">
             {copy.features.map((f, i) => (
               <article key={f.title}>
@@ -124,7 +124,7 @@ export function DetailPage({
           </div>
           <div>
             <span className="eyebrow">HOW IT WORKS</span>
-            <h2 className="detail-h2">From idea to finished piece.</h2>
+            <h2 className="detail-h2">{copy.processHeading ?? "From idea to finished piece."}</h2>
             <ol className="detail-steps">
               {copy.process.map((s) => (
                 <li key={s.slice(0, 20)}>{s}</li>
@@ -151,8 +151,8 @@ export function DetailPage({
         <div className="container detail-cta">
           <div>
             <span className="eyebrow">READY WHEN YOU ARE</span>
-            <h2>Let’s create your {name.toLowerCase()}.</h2>
-            <p>Tell us what you need and we’ll send a free, no-obligation quotation in UGX — with design support included.</p>
+            <h2>{copy.ctaHeading ?? `Let’s create your ${name.toLowerCase()}.`}</h2>
+            <p>{copy.ctaText ?? "Tell us what you need and we’ll send a free, no-obligation quotation in UGX — with design support included."}</p>
           </div>
           <div className="contact-band-actions">
             <Button asChild size="lg" className="detail-cta-primary">
